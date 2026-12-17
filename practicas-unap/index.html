@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sistema de Registro y Seguimiento de Prácticas Preprofesionales | UNA Puno</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Pantalla de inicio de sesión (CU-08) -->
+  <section id="login" class="login" hidden>
+    <div class="login-brand">
+      <div class="logo-slot logo-lg">
+        <img src="assets/logo-unap.png" alt="Logotipo UNA Puno" onerror="this.parentNode.textContent='UNA'">
+      </div>
+      <h1>Sistema de Registro y Seguimiento de Prácticas Preprofesionales</h1>
+      <div class="gold-rule"></div>
+      <p>Universidad Nacional del Altiplano – Escuela Profesional de Ingeniería de Sistemas</p>
+    </div>
+    <div class="login-panel">
+      <form id="login-form" class="login-card" novalidate>
+        <h2>Iniciar sesión</h2>
+        <p class="muted">Ingresa con tu cuenta. El sistema identificará tu rol.</p>
+        <label class="field">
+          <span>Correo electrónico</span>
+          <input type="email" id="login-correo" autocomplete="username" placeholder="usuario@unap.edu.pe">
+          <small class="err" data-err="correo"></small>
+        </label>
+        <label class="field">
+          <span>Contraseña</span>
+          <input type="password" id="login-pass" autocomplete="current-password" placeholder="••••••••">
+          <small class="err" data-err="password"></small>
+        </label>
+        <div id="login-msg" class="alert error" role="alert" hidden></div>
+        <button class="btn primary block" type="submit">Iniciar sesión</button>
+
+        <div class="demo">
+          <h3>Credenciales de demostración</h3>
+          <div id="demo-list"></div>
+          <p class="muted small">Haz clic en un rol para completar los campos.</p>
+          <button type="button" class="link" id="btn-reset">Restablecer datos de demostración</button>
+        </div>
+        <p class="sim-note"><b>Prototipo académico.</b> La autenticación y la persistencia son simuladas en este navegador.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Aplicación -->
+  <div id="app" class="app" hidden>
+    <aside id="sidebar" class="sidebar">
+      <div class="side-brand">
+        <div class="logo-slot"><img src="assets/logo-unap.png" alt="" onerror="this.parentNode.textContent='UNA'"></div>
+        <div><b>UNA Puno</b><span>Ing. de Sistemas</span></div>
+      </div>
+      <nav id="nav"></nav>
+      <div class="side-foot">
+        <span>Modo demostración</span>
+        <button id="btn-logout" class="btn ghost-light block"></button>
+      </div>
+    </aside>
+    <div id="backdrop" class="backdrop"></div>
+    <div class="main">
+      <header class="topbar">
+        <button id="btn-menu" class="icon-btn menu-btn" aria-label="Abrir menú"></button>
+        <div class="top-title">
+          <b>Sistema de Registro y Seguimiento de Prácticas Preprofesionales</b>
+          <span>Universidad Nacional del Altiplano – Escuela Profesional de Ingeniería de Sistemas</span>
+        </div>
+        <div class="top-actions">
+          <div class="dropdown">
+            <button id="btn-notif" class="icon-btn" aria-label="Notificaciones"></button>
+            <div id="notif-menu" class="menu" hidden></div>
+          </div>
+          <div class="profile">
+            <div class="avatar" id="avatar"></div>
+            <div class="profile-txt"><b id="user-name"></b><span id="user-role"></span></div>
+          </div>
+        </div>
+      </header>
+      <main id="view" class="view"></main>
+    </div>
+  </div>
+
+  <!-- Si el navegador bloquea la lectura de data.json (file://) -->
+  <section id="loader" class="loader" hidden>
+    <div class="login-card">
+      <h2>Carga los datos de prueba</h2>
+      <p>Abriste <code>index.html</code> con doble clic y el navegador no permite leer <code>data.json</code> automáticamente. Elige una opción:</p>
+      <p><b>1.</b> Selecciona el archivo <code>data.json</code> de esta carpeta (solo la primera vez):</p>
+      <input type="file" id="json-file" accept=".json,application/json">
+      <p><b>2.</b> O inicia un servidor local en esta carpeta:</p>
+      <pre>python -m http.server 8000</pre>
+      <p>y abre <code>http://localhost:8000</code></p>
+      <div id="loader-msg" class="alert error" hidden></div>
+    </div>
+  </section>
+
+  <dialog id="modal" class="modal"></dialog>
+  <div id="toasts" class="toasts" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>

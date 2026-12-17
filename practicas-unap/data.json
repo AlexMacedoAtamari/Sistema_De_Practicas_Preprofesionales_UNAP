@@ -1,0 +1,4787 @@
+{
+ "Usuario": [
+  {
+   "id": 1,
+   "nombre": "Luis Alberto Quispe Mamani",
+   "correo": "estudiante@unap.edu.pe",
+   "rol": "Estudiante",
+   "activo": true,
+   "salt": "unap-demo-1",
+   "password_hash": "34ae3292f097c7f04dbc291c47e94fc12e90533dfc204765104c8012c2a31aa6",
+   "codigo": "213456",
+   "carrera": "Ingeniería de Sistemas",
+   "empresa": ""
+  },
+  {
+   "id": 2,
+   "nombre": "María Fernanda Condori Apaza",
+   "correo": "maria.condori@unap.edu.pe",
+   "rol": "Estudiante",
+   "activo": true,
+   "salt": "unap-demo-2",
+   "password_hash": "b392705c5567aac04bc34ae3214cf53b105125671592d889d1b0000e069ba5b0",
+   "codigo": "213782",
+   "carrera": "Ingeniería de Sistemas",
+   "empresa": ""
+  },
+  {
+   "id": 3,
+   "nombre": "José Carlos Ticona Flores",
+   "correo": "jose.ticona@unap.edu.pe",
+   "rol": "Estudiante",
+   "activo": true,
+   "salt": "unap-demo-3",
+   "password_hash": "7b6974f07d3e6ef90865cefc1352ff509135ec7afcb6d72c4d1de41b7c8a8c73",
+   "codigo": "212990",
+   "carrera": "Ingeniería de Sistemas",
+   "empresa": ""
+  },
+  {
+   "id": 4,
+   "nombre": "Ana Lucía Chambi Cutipa",
+   "correo": "ana.chambi@unap.edu.pe",
+   "rol": "Estudiante",
+   "activo": true,
+   "salt": "unap-demo-4",
+   "password_hash": "b5ee8b6cab92ae6f077f4916327e4df04d7c960458391505ddd6cbab313771af",
+   "codigo": "214103",
+   "carrera": "Ingeniería de Sistemas",
+   "empresa": ""
+  },
+  {
+   "id": 5,
+   "nombre": "Diego Armando Coila Pari",
+   "correo": "diego.coila@unap.edu.pe",
+   "rol": "Estudiante",
+   "activo": true,
+   "salt": "unap-demo-5",
+   "password_hash": "61c1e214aa843492d14d0a3c64facf98e3e4d4757863a69c690b92356d8af440",
+   "codigo": "213215",
+   "carrera": "Ingeniería de Sistemas",
+   "empresa": ""
+  },
+  {
+   "id": 6,
+   "nombre": "Rocío del Pilar Huanca Ramos",
+   "correo": "rocio.huanca@unap.edu.pe",
+   "rol": "Estudiante",
+   "activo": true,
+   "salt": "unap-demo-6",
+   "password_hash": "049bbad7b599a5c0505be491e22963cd3109d70be1b5b1b954cd38d2746322af",
+   "codigo": "212874",
+   "carrera": "Ingeniería de Sistemas",
+   "empresa": ""
+  },
+  {
+   "id": 7,
+   "nombre": "Ing. Carlos Mendoza Vilca",
+   "correo": "supervisor@unap.edu.pe",
+   "rol": "Supervisor",
+   "activo": true,
+   "salt": "unap-demo-7",
+   "password_hash": "0f5bc2ef716e0184b46a3749c1919c0c55439e13f6cf3dad6ef473658abece83",
+   "codigo": "",
+   "carrera": "",
+   "empresa": "Electro Puno S.A.A."
+  },
+  {
+   "id": 8,
+   "nombre": "Ing. Patricia Salas Luque",
+   "correo": "patricia.salas@unap.edu.pe",
+   "rol": "Supervisor",
+   "activo": true,
+   "salt": "unap-demo-8",
+   "password_hash": "a4e9cb7ac04bb24d7038185b40f87aa95f0df9100bdce3217e3ca6e2bf149bf9",
+   "codigo": "",
+   "carrera": "",
+   "empresa": "Gobierno Regional de Puno"
+  },
+  {
+   "id": 9,
+   "nombre": "Dr. Juan Pablo Arpasi Choque",
+   "correo": "coordinador@unap.edu.pe",
+   "rol": "Coordinador",
+   "activo": true,
+   "salt": "unap-demo-9",
+   "password_hash": "3946ed411e5503b1987769b1dcce5b953470feffb1627020c0529bd28ab0b2fa",
+   "codigo": "",
+   "carrera": "",
+   "empresa": ""
+  },
+  {
+   "id": 10,
+   "nombre": "Dra. Elena Calsín Yucra",
+   "correo": "elena.calsin@unap.edu.pe",
+   "rol": "Coordinador",
+   "activo": true,
+   "salt": "unap-demo-10",
+   "password_hash": "069d1d591c79612bd4f7a891c84f471ce59850b8d1f76ffb85cb343ba9472a09",
+   "codigo": "",
+   "carrera": "",
+   "empresa": ""
+  },
+  {
+   "id": 11,
+   "nombre": "Administrador General",
+   "correo": "admin@unap.edu.pe",
+   "rol": "Administrador",
+   "activo": true,
+   "salt": "unap-demo-11",
+   "password_hash": "4b09c69032111aa1780c6e4e75233d6efced62f9bbed9f182950c78ec599224f",
+   "codigo": "",
+   "carrera": "",
+   "empresa": ""
+  }
+ ],
+ "PlanPractica": [
+  {
+   "id": 1,
+   "id_estudiante": 1,
+   "id_supervisor": 7,
+   "id_coordinador": 9,
+   "empresa": "Electro Puno S.A.A.",
+   "fecha_inicio": "2026-08-03",
+   "fecha_fin": "2027-07-31",
+   "horas_minimas": null,
+   "estado": "Activo"
+  },
+  {
+   "id": 2,
+   "id_estudiante": 2,
+   "id_supervisor": 7,
+   "id_coordinador": 9,
+   "empresa": "Electro Puno S.A.A.",
+   "fecha_inicio": "2026-08-03",
+   "fecha_fin": "2027-07-31",
+   "horas_minimas": null,
+   "estado": "Activo"
+  },
+  {
+   "id": 3,
+   "id_estudiante": 3,
+   "id_supervisor": 8,
+   "id_coordinador": 9,
+   "empresa": "Gobierno Regional de Puno",
+   "fecha_inicio": "2026-08-03",
+   "fecha_fin": "2027-07-31",
+   "horas_minimas": null,
+   "estado": "Activo"
+  },
+  {
+   "id": 4,
+   "id_estudiante": 4,
+   "id_supervisor": 8,
+   "id_coordinador": 9,
+   "empresa": "Gobierno Regional de Puno",
+   "fecha_inicio": "2026-08-03",
+   "fecha_fin": "2027-07-31",
+   "horas_minimas": null,
+   "estado": "Activo"
+  },
+  {
+   "id": 5,
+   "id_estudiante": 5,
+   "id_supervisor": 7,
+   "id_coordinador": 9,
+   "empresa": "Electro Puno S.A.A.",
+   "fecha_inicio": "2026-08-03",
+   "fecha_fin": "2027-07-31",
+   "horas_minimas": null,
+   "estado": "Activo"
+  },
+  {
+   "id": 6,
+   "id_estudiante": 6,
+   "id_supervisor": 8,
+   "id_coordinador": 10,
+   "empresa": "Gobierno Regional de Puno",
+   "fecha_inicio": "2026-08-03",
+   "fecha_fin": "2027-07-31",
+   "horas_minimas": null,
+   "estado": "Activo"
+  }
+ ],
+ "Actividad": [
+  {
+   "id": 1,
+   "id_plan": 1,
+   "fecha": "2026-08-10",
+   "horas": 8,
+   "descripcion": "Pruebas funcionales del sistema de control documentario",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 2,
+   "id_plan": 1,
+   "fecha": "2026-08-13",
+   "horas": 8,
+   "descripcion": "Elaboración de tablero de indicadores de atención",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 3,
+   "id_plan": 1,
+   "fecha": "2026-08-16",
+   "horas": 8,
+   "descripcion": "Soporte técnico y configuración de equipos de red en oficinas",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 4,
+   "id_plan": 1,
+   "fecha": "2026-08-19",
+   "horas": 8,
+   "descripcion": "Capacitación al personal en el uso del nuevo módulo",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 5,
+   "id_plan": 1,
+   "fecha": "2026-08-22",
+   "horas": 8,
+   "descripcion": "Diseño del modelo entidad-relación del inventario de equipos",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 6,
+   "id_plan": 1,
+   "fecha": "2026-08-25",
+   "horas": 8,
+   "descripcion": "Documentación técnica de procedimientos de respaldo",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 7,
+   "id_plan": 1,
+   "fecha": "2026-08-28",
+   "horas": 8,
+   "descripcion": "Mantenimiento preventivo de servidores locales",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 8,
+   "id_plan": 1,
+   "fecha": "2026-08-31",
+   "horas": 8,
+   "descripcion": "Implementación de formularios web para la mesa de partes",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 9,
+   "id_plan": 1,
+   "fecha": "2026-09-03",
+   "horas": 8,
+   "descripcion": "Corrección de errores reportados en la intranet",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 10,
+   "id_plan": 1,
+   "fecha": "2026-09-06",
+   "horas": 8,
+   "descripcion": "Desarrollo de consultas SQL para reportes mensuales",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 11,
+   "id_plan": 1,
+   "fecha": "2026-09-09",
+   "horas": 8,
+   "descripcion": "Migración de datos de hojas de cálculo a la base de datos",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 12,
+   "id_plan": 1,
+   "fecha": "2026-09-12",
+   "horas": 8,
+   "descripcion": "Levantamiento de requisitos para el módulo de atención de reclamos",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 13,
+   "id_plan": 1,
+   "fecha": "2026-09-15",
+   "horas": 8,
+   "descripcion": "Pruebas funcionales del sistema de control documentario",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 14,
+   "id_plan": 1,
+   "fecha": "2026-09-18",
+   "horas": 8,
+   "descripcion": "Elaboración de tablero de indicadores de atención",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 15,
+   "id_plan": 1,
+   "fecha": "2026-09-21",
+   "horas": 8,
+   "descripcion": "Soporte técnico y configuración de equipos de red en oficinas",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 16,
+   "id_plan": 1,
+   "fecha": "2026-09-24",
+   "horas": 8,
+   "descripcion": "Capacitación al personal en el uso del nuevo módulo",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 17,
+   "id_plan": 1,
+   "fecha": "2026-09-27",
+   "horas": 8,
+   "descripcion": "Diseño del modelo entidad-relación del inventario de equipos",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 18,
+   "id_plan": 1,
+   "fecha": "2026-09-30",
+   "horas": 8,
+   "descripcion": "Documentación técnica de procedimientos de respaldo",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 19,
+   "id_plan": 1,
+   "fecha": "2026-10-03",
+   "horas": 8,
+   "descripcion": "Mantenimiento preventivo de servidores locales",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 20,
+   "id_plan": 1,
+   "fecha": "2026-10-06",
+   "horas": 8,
+   "descripcion": "Implementación de formularios web para la mesa de partes",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 21,
+   "id_plan": 1,
+   "fecha": "2026-10-09",
+   "horas": 8,
+   "descripcion": "Corrección de errores reportados en la intranet",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 22,
+   "id_plan": 1,
+   "fecha": "2026-10-12",
+   "horas": 8,
+   "descripcion": "Desarrollo de consultas SQL para reportes mensuales",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 23,
+   "id_plan": 1,
+   "fecha": "2026-10-15",
+   "horas": 8,
+   "descripcion": "Migración de datos de hojas de cálculo a la base de datos",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 24,
+   "id_plan": 1,
+   "fecha": "2026-10-18",
+   "horas": 8,
+   "descripcion": "Levantamiento de requisitos para el módulo de atención de reclamos",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 25,
+   "id_plan": 1,
+   "fecha": "2026-10-21",
+   "horas": 6,
+   "descripcion": "Pruebas funcionales del sistema de control documentario",
+   "estado": "Rechazada",
+   "observacion": "La descripción no detalla el trabajo realizado. Especifica las tareas y adjunta evidencia."
+  },
+  {
+   "id": 26,
+   "id_plan": 1,
+   "fecha": "2026-10-24",
+   "horas": 6,
+   "descripcion": "Elaboración de tablero de indicadores de atención",
+   "estado": "Pendiente de validación",
+   "observacion": ""
+  },
+  {
+   "id": 27,
+   "id_plan": 1,
+   "fecha": "2026-10-27",
+   "horas": 6,
+   "descripcion": "Soporte técnico y configuración de equipos de red en oficinas",
+   "estado": "Pendiente de validación",
+   "observacion": ""
+  },
+  {
+   "id": 28,
+   "id_plan": 1,
+   "fecha": "2026-10-30",
+   "horas": 6,
+   "descripcion": "Capacitación al personal en el uso del nuevo módulo",
+   "estado": "Pendiente de validación",
+   "observacion": ""
+  },
+  {
+   "id": 29,
+   "id_plan": 2,
+   "fecha": "2026-08-10",
+   "horas": 8,
+   "descripcion": "Diseño del modelo entidad-relación del inventario de equipos",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 30,
+   "id_plan": 2,
+   "fecha": "2026-08-13",
+   "horas": 8,
+   "descripcion": "Documentación técnica de procedimientos de respaldo",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 31,
+   "id_plan": 2,
+   "fecha": "2026-08-16",
+   "horas": 8,
+   "descripcion": "Mantenimiento preventivo de servidores locales",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 32,
+   "id_plan": 2,
+   "fecha": "2026-08-19",
+   "horas": 8,
+   "descripcion": "Implementación de formularios web para la mesa de partes",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 33,
+   "id_plan": 2,
+   "fecha": "2026-08-22",
+   "horas": 8,
+   "descripcion": "Corrección de errores reportados en la intranet",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 34,
+   "id_plan": 2,
+   "fecha": "2026-08-25",
+   "horas": 8,
+   "descripcion": "Desarrollo de consultas SQL para reportes mensuales",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 35,
+   "id_plan": 2,
+   "fecha": "2026-08-28",
+   "horas": 8,
+   "descripcion": "Migración de datos de hojas de cálculo a la base de datos",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 36,
+   "id_plan": 2,
+   "fecha": "2026-08-31",
+   "horas": 8,
+   "descripcion": "Levantamiento de requisitos para el módulo de atención de reclamos",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 37,
+   "id_plan": 2,
+   "fecha": "2026-09-03",
+   "horas": 8,
+   "descripcion": "Pruebas funcionales del sistema de control documentario",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 38,
+   "id_plan": 2,
+   "fecha": "2026-09-06",
+   "horas": 8,
+   "descripcion": "Elaboración de tablero de indicadores de atención",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 39,
+   "id_plan": 2,
+   "fecha": "2026-09-09",
+   "horas": 8,
+   "descripcion": "Soporte técnico y configuración de equipos de red en oficinas",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 40,
+   "id_plan": 2,
+   "fecha": "2026-09-12",
+   "horas": 8,
+   "descripcion": "Capacitación al personal en el uso del nuevo módulo",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 41,
+   "id_plan": 2,
+   "fecha": "2026-09-15",
+   "horas": 8,
+   "descripcion": "Diseño del modelo entidad-relación del inventario de equipos",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 42,
+   "id_plan": 2,
+   "fecha": "2026-09-18",
+   "horas": 8,
+   "descripcion": "Documentación técnica de procedimientos de respaldo",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 43,
+   "id_plan": 2,
+   "fecha": "2026-09-21",
+   "horas": 8,
+   "descripcion": "Mantenimiento preventivo de servidores locales",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 44,
+   "id_plan": 2,
+   "fecha": "2026-09-24",
+   "horas": 8,
+   "descripcion": "Implementación de formularios web para la mesa de partes",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 45,
+   "id_plan": 2,
+   "fecha": "2026-09-27",
+   "horas": 8,
+   "descripcion": "Corrección de errores reportados en la intranet",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 46,
+   "id_plan": 2,
+   "fecha": "2026-09-30",
+   "horas": 8,
+   "descripcion": "Desarrollo de consultas SQL para reportes mensuales",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 47,
+   "id_plan": 2,
+   "fecha": "2026-10-03",
+   "horas": 8,
+   "descripcion": "Migración de datos de hojas de cálculo a la base de datos",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 48,
+   "id_plan": 2,
+   "fecha": "2026-10-06",
+   "horas": 8,
+   "descripcion": "Levantamiento de requisitos para el módulo de atención de reclamos",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 49,
+   "id_plan": 2,
+   "fecha": "2026-10-09",
+   "horas": 8,
+   "descripcion": "Pruebas funcionales del sistema de control documentario",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 50,
+   "id_plan": 2,
+   "fecha": "2026-10-12",
+   "horas": 8,
+   "descripcion": "Elaboración de tablero de indicadores de atención",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 51,
+   "id_plan": 2,
+   "fecha": "2026-10-15",
+   "horas": 8,
+   "descripcion": "Soporte técnico y configuración de equipos de red en oficinas",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 52,
+   "id_plan": 2,
+   "fecha": "2026-10-18",
+   "horas": 8,
+   "descripcion": "Capacitación al personal en el uso del nuevo módulo",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 53,
+   "id_plan": 2,
+   "fecha": "2026-10-21",
+   "horas": 8,
+   "descripcion": "Diseño del modelo entidad-relación del inventario de equipos",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 54,
+   "id_plan": 2,
+   "fecha": "2026-10-24",
+   "horas": 8,
+   "descripcion": "Documentación técnica de procedimientos de respaldo",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 55,
+   "id_plan": 2,
+   "fecha": "2026-10-27",
+   "horas": 8,
+   "descripcion": "Mantenimiento preventivo de servidores locales",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 56,
+   "id_plan": 2,
+   "fecha": "2026-10-30",
+   "horas": 8,
+   "descripcion": "Implementación de formularios web para la mesa de partes",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 57,
+   "id_plan": 2,
+   "fecha": "2026-11-02",
+   "horas": 8,
+   "descripcion": "Corrección de errores reportados en la intranet",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 58,
+   "id_plan": 2,
+   "fecha": "2026-11-05",
+   "horas": 8,
+   "descripcion": "Desarrollo de consultas SQL para reportes mensuales",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 59,
+   "id_plan": 2,
+   "fecha": "2026-11-08",
+   "horas": 8,
+   "descripcion": "Migración de datos de hojas de cálculo a la base de datos",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 60,
+   "id_plan": 2,
+   "fecha": "2026-11-11",
+   "horas": 6,
+   "descripcion": "Levantamiento de requisitos para el módulo de atención de reclamos",
+   "estado": "Pendiente de validación",
+   "observacion": ""
+  },
+  {
+   "id": 61,
+   "id_plan": 2,
+   "fecha": "2026-11-14",
+   "horas": 6,
+   "descripcion": "Pruebas funcionales del sistema de control documentario",
+   "estado": "Pendiente de validación",
+   "observacion": ""
+  },
+  {
+   "id": 62,
+   "id_plan": 3,
+   "fecha": "2026-08-10",
+   "horas": 8,
+   "descripcion": "Elaboración de tablero de indicadores de atención",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 63,
+   "id_plan": 3,
+   "fecha": "2026-08-13",
+   "horas": 8,
+   "descripcion": "Soporte técnico y configuración de equipos de red en oficinas",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 64,
+   "id_plan": 3,
+   "fecha": "2026-08-16",
+   "horas": 8,
+   "descripcion": "Capacitación al personal en el uso del nuevo módulo",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 65,
+   "id_plan": 3,
+   "fecha": "2026-08-19",
+   "horas": 8,
+   "descripcion": "Diseño del modelo entidad-relación del inventario de equipos",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 66,
+   "id_plan": 3,
+   "fecha": "2026-08-22",
+   "horas": 8,
+   "descripcion": "Documentación técnica de procedimientos de respaldo",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 67,
+   "id_plan": 3,
+   "fecha": "2026-08-25",
+   "horas": 8,
+   "descripcion": "Mantenimiento preventivo de servidores locales",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 68,
+   "id_plan": 3,
+   "fecha": "2026-08-28",
+   "horas": 8,
+   "descripcion": "Implementación de formularios web para la mesa de partes",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 69,
+   "id_plan": 3,
+   "fecha": "2026-08-31",
+   "horas": 8,
+   "descripcion": "Corrección de errores reportados en la intranet",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 70,
+   "id_plan": 3,
+   "fecha": "2026-09-03",
+   "horas": 8,
+   "descripcion": "Desarrollo de consultas SQL para reportes mensuales",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 71,
+   "id_plan": 3,
+   "fecha": "2026-09-06",
+   "horas": 8,
+   "descripcion": "Migración de datos de hojas de cálculo a la base de datos",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 72,
+   "id_plan": 3,
+   "fecha": "2026-09-09",
+   "horas": 8,
+   "descripcion": "Levantamiento de requisitos para el módulo de atención de reclamos",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 73,
+   "id_plan": 3,
+   "fecha": "2026-09-12",
+   "horas": 8,
+   "descripcion": "Pruebas funcionales del sistema de control documentario",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 74,
+   "id_plan": 3,
+   "fecha": "2026-09-15",
+   "horas": 8,
+   "descripcion": "Elaboración de tablero de indicadores de atención",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 75,
+   "id_plan": 3,
+   "fecha": "2026-09-18",
+   "horas": 8,
+   "descripcion": "Soporte técnico y configuración de equipos de red en oficinas",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 76,
+   "id_plan": 3,
+   "fecha": "2026-09-21",
+   "horas": 6,
+   "descripcion": "Capacitación al personal en el uso del nuevo módulo",
+   "estado": "Rechazada",
+   "observacion": "La descripción no detalla el trabajo realizado. Especifica las tareas y adjunta evidencia."
+  },
+  {
+   "id": 77,
+   "id_plan": 3,
+   "fecha": "2026-09-24",
+   "horas": 6,
+   "descripcion": "Diseño del modelo entidad-relación del inventario de equipos",
+   "estado": "Rechazada",
+   "observacion": "La descripción no detalla el trabajo realizado. Especifica las tareas y adjunta evidencia."
+  },
+  {
+   "id": 78,
+   "id_plan": 3,
+   "fecha": "2026-09-27",
+   "horas": 6,
+   "descripcion": "Documentación técnica de procedimientos de respaldo",
+   "estado": "Pendiente de validación",
+   "observacion": ""
+  },
+  {
+   "id": 79,
+   "id_plan": 3,
+   "fecha": "2026-09-30",
+   "horas": 6,
+   "descripcion": "Mantenimiento preventivo de servidores locales",
+   "estado": "Pendiente de validación",
+   "observacion": ""
+  },
+  {
+   "id": 80,
+   "id_plan": 3,
+   "fecha": "2026-10-03",
+   "horas": 6,
+   "descripcion": "Implementación de formularios web para la mesa de partes",
+   "estado": "Pendiente de validación",
+   "observacion": ""
+  },
+  {
+   "id": 81,
+   "id_plan": 3,
+   "fecha": "2026-10-06",
+   "horas": 6,
+   "descripcion": "Corrección de errores reportados en la intranet",
+   "estado": "Pendiente de validación",
+   "observacion": ""
+  },
+  {
+   "id": 82,
+   "id_plan": 4,
+   "fecha": "2026-08-10",
+   "horas": 8,
+   "descripcion": "Desarrollo de consultas SQL para reportes mensuales",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 83,
+   "id_plan": 4,
+   "fecha": "2026-08-13",
+   "horas": 8,
+   "descripcion": "Migración de datos de hojas de cálculo a la base de datos",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 84,
+   "id_plan": 4,
+   "fecha": "2026-08-16",
+   "horas": 8,
+   "descripcion": "Levantamiento de requisitos para el módulo de atención de reclamos",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 85,
+   "id_plan": 4,
+   "fecha": "2026-08-19",
+   "horas": 8,
+   "descripcion": "Pruebas funcionales del sistema de control documentario",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 86,
+   "id_plan": 4,
+   "fecha": "2026-08-22",
+   "horas": 8,
+   "descripcion": "Elaboración de tablero de indicadores de atención",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 87,
+   "id_plan": 4,
+   "fecha": "2026-08-25",
+   "horas": 8,
+   "descripcion": "Soporte técnico y configuración de equipos de red en oficinas",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 88,
+   "id_plan": 4,
+   "fecha": "2026-08-28",
+   "horas": 8,
+   "descripcion": "Capacitación al personal en el uso del nuevo módulo",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 89,
+   "id_plan": 4,
+   "fecha": "2026-08-31",
+   "horas": 8,
+   "descripcion": "Diseño del modelo entidad-relación del inventario de equipos",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 90,
+   "id_plan": 4,
+   "fecha": "2026-09-03",
+   "horas": 8,
+   "descripcion": "Documentación técnica de procedimientos de respaldo",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 91,
+   "id_plan": 4,
+   "fecha": "2026-09-06",
+   "horas": 8,
+   "descripcion": "Mantenimiento preventivo de servidores locales",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 92,
+   "id_plan": 4,
+   "fecha": "2026-09-09",
+   "horas": 8,
+   "descripcion": "Implementación de formularios web para la mesa de partes",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 93,
+   "id_plan": 4,
+   "fecha": "2026-09-12",
+   "horas": 8,
+   "descripcion": "Corrección de errores reportados en la intranet",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 94,
+   "id_plan": 4,
+   "fecha": "2026-09-15",
+   "horas": 8,
+   "descripcion": "Desarrollo de consultas SQL para reportes mensuales",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 95,
+   "id_plan": 4,
+   "fecha": "2026-09-18",
+   "horas": 8,
+   "descripcion": "Migración de datos de hojas de cálculo a la base de datos",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 96,
+   "id_plan": 4,
+   "fecha": "2026-09-21",
+   "horas": 8,
+   "descripcion": "Levantamiento de requisitos para el módulo de atención de reclamos",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 97,
+   "id_plan": 4,
+   "fecha": "2026-09-24",
+   "horas": 8,
+   "descripcion": "Pruebas funcionales del sistema de control documentario",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 98,
+   "id_plan": 4,
+   "fecha": "2026-09-27",
+   "horas": 8,
+   "descripcion": "Elaboración de tablero de indicadores de atención",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 99,
+   "id_plan": 4,
+   "fecha": "2026-09-30",
+   "horas": 8,
+   "descripcion": "Soporte técnico y configuración de equipos de red en oficinas",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 100,
+   "id_plan": 4,
+   "fecha": "2026-10-03",
+   "horas": 8,
+   "descripcion": "Capacitación al personal en el uso del nuevo módulo",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 101,
+   "id_plan": 4,
+   "fecha": "2026-10-06",
+   "horas": 8,
+   "descripcion": "Diseño del modelo entidad-relación del inventario de equipos",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 102,
+   "id_plan": 4,
+   "fecha": "2026-10-09",
+   "horas": 8,
+   "descripcion": "Documentación técnica de procedimientos de respaldo",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 103,
+   "id_plan": 4,
+   "fecha": "2026-10-12",
+   "horas": 8,
+   "descripcion": "Mantenimiento preventivo de servidores locales",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 104,
+   "id_plan": 4,
+   "fecha": "2026-10-15",
+   "horas": 8,
+   "descripcion": "Implementación de formularios web para la mesa de partes",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 105,
+   "id_plan": 4,
+   "fecha": "2026-10-18",
+   "horas": 8,
+   "descripcion": "Corrección de errores reportados en la intranet",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 106,
+   "id_plan": 4,
+   "fecha": "2026-10-21",
+   "horas": 8,
+   "descripcion": "Desarrollo de consultas SQL para reportes mensuales",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 107,
+   "id_plan": 4,
+   "fecha": "2026-10-24",
+   "horas": 8,
+   "descripcion": "Migración de datos de hojas de cálculo a la base de datos",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 108,
+   "id_plan": 4,
+   "fecha": "2026-10-27",
+   "horas": 8,
+   "descripcion": "Levantamiento de requisitos para el módulo de atención de reclamos",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 109,
+   "id_plan": 4,
+   "fecha": "2026-10-30",
+   "horas": 8,
+   "descripcion": "Pruebas funcionales del sistema de control documentario",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 110,
+   "id_plan": 4,
+   "fecha": "2026-11-02",
+   "horas": 8,
+   "descripcion": "Elaboración de tablero de indicadores de atención",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 111,
+   "id_plan": 4,
+   "fecha": "2026-11-05",
+   "horas": 8,
+   "descripcion": "Soporte técnico y configuración de equipos de red en oficinas",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 112,
+   "id_plan": 4,
+   "fecha": "2026-11-08",
+   "horas": 8,
+   "descripcion": "Capacitación al personal en el uso del nuevo módulo",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 113,
+   "id_plan": 4,
+   "fecha": "2026-11-11",
+   "horas": 8,
+   "descripcion": "Diseño del modelo entidad-relación del inventario de equipos",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 114,
+   "id_plan": 4,
+   "fecha": "2026-11-14",
+   "horas": 8,
+   "descripcion": "Documentación técnica de procedimientos de respaldo",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 115,
+   "id_plan": 4,
+   "fecha": "2026-11-17",
+   "horas": 8,
+   "descripcion": "Mantenimiento preventivo de servidores locales",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 116,
+   "id_plan": 4,
+   "fecha": "2026-11-20",
+   "horas": 8,
+   "descripcion": "Implementación de formularios web para la mesa de partes",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 117,
+   "id_plan": 4,
+   "fecha": "2026-11-23",
+   "horas": 8,
+   "descripcion": "Corrección de errores reportados en la intranet",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 118,
+   "id_plan": 4,
+   "fecha": "2026-11-26",
+   "horas": 8,
+   "descripcion": "Desarrollo de consultas SQL para reportes mensuales",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 119,
+   "id_plan": 4,
+   "fecha": "2026-11-29",
+   "horas": 8,
+   "descripcion": "Migración de datos de hojas de cálculo a la base de datos",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 120,
+   "id_plan": 4,
+   "fecha": "2026-12-02",
+   "horas": 6,
+   "descripcion": "Levantamiento de requisitos para el módulo de atención de reclamos",
+   "estado": "Rechazada",
+   "observacion": "La descripción no detalla el trabajo realizado. Especifica las tareas y adjunta evidencia."
+  },
+  {
+   "id": 121,
+   "id_plan": 4,
+   "fecha": "2026-12-05",
+   "horas": 6,
+   "descripcion": "Pruebas funcionales del sistema de control documentario",
+   "estado": "Pendiente de validación",
+   "observacion": ""
+  },
+  {
+   "id": 122,
+   "id_plan": 5,
+   "fecha": "2026-08-10",
+   "horas": 8,
+   "descripcion": "Elaboración de tablero de indicadores de atención",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 123,
+   "id_plan": 5,
+   "fecha": "2026-08-13",
+   "horas": 8,
+   "descripcion": "Soporte técnico y configuración de equipos de red en oficinas",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 124,
+   "id_plan": 5,
+   "fecha": "2026-08-16",
+   "horas": 8,
+   "descripcion": "Capacitación al personal en el uso del nuevo módulo",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 125,
+   "id_plan": 5,
+   "fecha": "2026-08-19",
+   "horas": 8,
+   "descripcion": "Diseño del modelo entidad-relación del inventario de equipos",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 126,
+   "id_plan": 5,
+   "fecha": "2026-08-22",
+   "horas": 8,
+   "descripcion": "Documentación técnica de procedimientos de respaldo",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 127,
+   "id_plan": 5,
+   "fecha": "2026-08-25",
+   "horas": 8,
+   "descripcion": "Mantenimiento preventivo de servidores locales",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 128,
+   "id_plan": 5,
+   "fecha": "2026-08-28",
+   "horas": 6,
+   "descripcion": "Implementación de formularios web para la mesa de partes",
+   "estado": "Rechazada",
+   "observacion": "La descripción no detalla el trabajo realizado. Especifica las tareas y adjunta evidencia."
+  },
+  {
+   "id": 129,
+   "id_plan": 5,
+   "fecha": "2026-08-31",
+   "horas": 6,
+   "descripcion": "Corrección de errores reportados en la intranet",
+   "estado": "Pendiente de validación",
+   "observacion": ""
+  },
+  {
+   "id": 130,
+   "id_plan": 5,
+   "fecha": "2026-09-03",
+   "horas": 6,
+   "descripcion": "Desarrollo de consultas SQL para reportes mensuales",
+   "estado": "Pendiente de validación",
+   "observacion": ""
+  },
+  {
+   "id": 131,
+   "id_plan": 6,
+   "fecha": "2026-08-10",
+   "horas": 8,
+   "descripcion": "Migración de datos de hojas de cálculo a la base de datos",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 132,
+   "id_plan": 6,
+   "fecha": "2026-08-13",
+   "horas": 8,
+   "descripcion": "Levantamiento de requisitos para el módulo de atención de reclamos",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 133,
+   "id_plan": 6,
+   "fecha": "2026-08-16",
+   "horas": 8,
+   "descripcion": "Pruebas funcionales del sistema de control documentario",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 134,
+   "id_plan": 6,
+   "fecha": "2026-08-19",
+   "horas": 8,
+   "descripcion": "Elaboración de tablero de indicadores de atención",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 135,
+   "id_plan": 6,
+   "fecha": "2026-08-22",
+   "horas": 8,
+   "descripcion": "Soporte técnico y configuración de equipos de red en oficinas",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 136,
+   "id_plan": 6,
+   "fecha": "2026-08-25",
+   "horas": 8,
+   "descripcion": "Capacitación al personal en el uso del nuevo módulo",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 137,
+   "id_plan": 6,
+   "fecha": "2026-08-28",
+   "horas": 8,
+   "descripcion": "Diseño del modelo entidad-relación del inventario de equipos",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 138,
+   "id_plan": 6,
+   "fecha": "2026-08-31",
+   "horas": 8,
+   "descripcion": "Documentación técnica de procedimientos de respaldo",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 139,
+   "id_plan": 6,
+   "fecha": "2026-09-03",
+   "horas": 8,
+   "descripcion": "Mantenimiento preventivo de servidores locales",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 140,
+   "id_plan": 6,
+   "fecha": "2026-09-06",
+   "horas": 8,
+   "descripcion": "Implementación de formularios web para la mesa de partes",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 141,
+   "id_plan": 6,
+   "fecha": "2026-09-09",
+   "horas": 8,
+   "descripcion": "Corrección de errores reportados en la intranet",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 142,
+   "id_plan": 6,
+   "fecha": "2026-09-12",
+   "horas": 8,
+   "descripcion": "Desarrollo de consultas SQL para reportes mensuales",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 143,
+   "id_plan": 6,
+   "fecha": "2026-09-15",
+   "horas": 8,
+   "descripcion": "Migración de datos de hojas de cálculo a la base de datos",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 144,
+   "id_plan": 6,
+   "fecha": "2026-09-18",
+   "horas": 8,
+   "descripcion": "Levantamiento de requisitos para el módulo de atención de reclamos",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 145,
+   "id_plan": 6,
+   "fecha": "2026-09-21",
+   "horas": 8,
+   "descripcion": "Pruebas funcionales del sistema de control documentario",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 146,
+   "id_plan": 6,
+   "fecha": "2026-09-24",
+   "horas": 8,
+   "descripcion": "Elaboración de tablero de indicadores de atención",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 147,
+   "id_plan": 6,
+   "fecha": "2026-09-27",
+   "horas": 8,
+   "descripcion": "Soporte técnico y configuración de equipos de red en oficinas",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 148,
+   "id_plan": 6,
+   "fecha": "2026-09-30",
+   "horas": 8,
+   "descripcion": "Capacitación al personal en el uso del nuevo módulo",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 149,
+   "id_plan": 6,
+   "fecha": "2026-10-03",
+   "horas": 8,
+   "descripcion": "Diseño del modelo entidad-relación del inventario de equipos",
+   "estado": "Aprobada",
+   "observacion": ""
+  },
+  {
+   "id": 150,
+   "id_plan": 6,
+   "fecha": "2026-10-06",
+   "horas": 6,
+   "descripcion": "Documentación técnica de procedimientos de respaldo",
+   "estado": "Pendiente de validación",
+   "observacion": ""
+  },
+  {
+   "id": 151,
+   "id_plan": 6,
+   "fecha": "2026-10-09",
+   "horas": 6,
+   "descripcion": "Mantenimiento preventivo de servidores locales",
+   "estado": "Pendiente de validación",
+   "observacion": ""
+  }
+ ],
+ "Evidencia": [
+  {
+   "id": 1,
+   "id_actividad": 1,
+   "nombre_archivo": "informe_actividad_1.pdf",
+   "formato": "pdf",
+   "tamano_kb": 1,
+   "ruta": "data:application/pdf;base64,JVBERi0xLjQKMSAwIG9iago8PC9UeXBlL0NhdGFsb2cvUGFnZXMgMiAwIFI+PgplbmRvYmoKMiAwIG9iago8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PgplbmRvYmoKMyAwIG9iago8PC9UeXBlL1BhZ2UvUGFyZW50IDIgMCBSL01lZGlhQm94WzAgMCA1OTUgODQyXS9Db250ZW50cyA0IDAgUi9SZXNvdXJjZXM8PC9Gb250PDwvRjEgNSAwIFI+Pj4+Pj4KZW5kb2JqCjQgMCBvYmoKPDwvTGVuZ3RoIDEwNT4+c3RyZWFtCkJUIC9GMSAxNiBUZiA2MCA3NjAgVGQgKEV2aWRlbmNpYSBkZSBkZW1vc3RyYWNpb24pIFRqIDAgLTMwIFRkIC9GMSAxMSBUZiAoQWN0aXZpZGFkIDEgLSAyMDI2LTA4LTEwKSBUaiBFVAplbmRzdHJlYW0KZW5kb2JqCjUgMCBvYmoKPDwvVHlwZS9Gb250L1N1YnR5cGUvVHlwZTEvQmFzZUZvbnQvSGVsdmV0aWNhPj4KZW5kb2JqCnhyZWYKMCA2CjAwMDAwMDAwMDAgNjU1MzUgZiAKMDAwMDAwMDAwOSAwMDAwMCBuIAowMDAwMDAwMDU0IDAwMDAwIG4gCjAwMDAwMDAxMDUgMDAwMDAgbiAKMDAwMDAwMDIxNyAwMDAwMCBuIAowMDAwMDAwMzcwIDAwMDAwIG4gCnRyYWlsZXI8PC9TaXplIDYvUm9vdCAxIDAgUj4+CnN0YXJ0eHJlZgo0MzMKJSVFT0Y="
+  },
+  {
+   "id": 2,
+   "id_actividad": 3,
+   "nombre_archivo": "informe_actividad_3.pdf",
+   "formato": "pdf",
+   "tamano_kb": 1,
+   "ruta": "data:application/pdf;base64,JVBERi0xLjQKMSAwIG9iago8PC9UeXBlL0NhdGFsb2cvUGFnZXMgMiAwIFI+PgplbmRvYmoKMiAwIG9iago8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PgplbmRvYmoKMyAwIG9iago8PC9UeXBlL1BhZ2UvUGFyZW50IDIgMCBSL01lZGlhQm94WzAgMCA1OTUgODQyXS9Db250ZW50cyA0IDAgUi9SZXNvdXJjZXM8PC9Gb250PDwvRjEgNSAwIFI+Pj4+Pj4KZW5kb2JqCjQgMCBvYmoKPDwvTGVuZ3RoIDEwNT4+c3RyZWFtCkJUIC9GMSAxNiBUZiA2MCA3NjAgVGQgKEV2aWRlbmNpYSBkZSBkZW1vc3RyYWNpb24pIFRqIDAgLTMwIFRkIC9GMSAxMSBUZiAoQWN0aXZpZGFkIDMgLSAyMDI2LTA4LTE2KSBUaiBFVAplbmRzdHJlYW0KZW5kb2JqCjUgMCBvYmoKPDwvVHlwZS9Gb250L1N1YnR5cGUvVHlwZTEvQmFzZUZvbnQvSGVsdmV0aWNhPj4KZW5kb2JqCnhyZWYKMCA2CjAwMDAwMDAwMDAgNjU1MzUgZiAKMDAwMDAwMDAwOSAwMDAwMCBuIAowMDAwMDAwMDU0IDAwMDAwIG4gCjAwMDAwMDAxMDUgMDAwMDAgbiAKMDAwMDAwMDIxNyAwMDAwMCBuIAowMDAwMDAwMzcwIDAwMDAwIG4gCnRyYWlsZXI8PC9TaXplIDYvUm9vdCAxIDAgUj4+CnN0YXJ0eHJlZgo0MzMKJSVFT0Y="
+  },
+  {
+   "id": 3,
+   "id_actividad": 5,
+   "nombre_archivo": "informe_actividad_5.pdf",
+   "formato": "pdf",
+   "tamano_kb": 1,
+   "ruta": "data:application/pdf;base64,JVBERi0xLjQKMSAwIG9iago8PC9UeXBlL0NhdGFsb2cvUGFnZXMgMiAwIFI+PgplbmRvYmoKMiAwIG9iago8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PgplbmRvYmoKMyAwIG9iago8PC9UeXBlL1BhZ2UvUGFyZW50IDIgMCBSL01lZGlhQm94WzAgMCA1OTUgODQyXS9Db250ZW50cyA0IDAgUi9SZXNvdXJjZXM8PC9Gb250PDwvRjEgNSAwIFI+Pj4+Pj4KZW5kb2JqCjQgMCBvYmoKPDwvTGVuZ3RoIDEwNT4+c3RyZWFtCkJUIC9GMSAxNiBUZiA2MCA3NjAgVGQgKEV2aWRlbmNpYSBkZSBkZW1vc3RyYWNpb24pIFRqIDAgLTMwIFRkIC9GMSAxMSBUZiAoQWN0aXZpZGFkIDUgLSAyMDI2LTA4LTIyKSBUaiBFVAplbmRzdHJlYW0KZW5kb2JqCjUgMCBvYmoKPDwvVHlwZS9Gb250L1N1YnR5cGUvVHlwZTEvQmFzZUZvbnQvSGVsdmV0aWNhPj4KZW5kb2JqCnhyZWYKMCA2CjAwMDAwMDAwMDAgNjU1MzUgZiAKMDAwMDAwMDAwOSAwMDAwMCBuIAowMDAwMDAwMDU0IDAwMDAwIG4gCjAwMDAwMDAxMDUgMDAwMDAgbiAKMDAwMDAwMDIxNyAwMDAwMCBuIAowMDAwMDAwMzcwIDAwMDAwIG4gCnRyYWlsZXI8PC9TaXplIDYvUm9vdCAxIDAgUj4+CnN0YXJ0eHJlZgo0MzMKJSVFT0Y="
+  },
+  {
+   "id": 4,
+   "id_actividad": 7,
+   "nombre_archivo": "informe_actividad_7.pdf",
+   "formato": "pdf",
+   "tamano_kb": 1,
+   "ruta": "data:application/pdf;base64,JVBERi0xLjQKMSAwIG9iago8PC9UeXBlL0NhdGFsb2cvUGFnZXMgMiAwIFI+PgplbmRvYmoKMiAwIG9iago8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PgplbmRvYmoKMyAwIG9iago8PC9UeXBlL1BhZ2UvUGFyZW50IDIgMCBSL01lZGlhQm94WzAgMCA1OTUgODQyXS9Db250ZW50cyA0IDAgUi9SZXNvdXJjZXM8PC9Gb250PDwvRjEgNSAwIFI+Pj4+Pj4KZW5kb2JqCjQgMCBvYmoKPDwvTGVuZ3RoIDEwNT4+c3RyZWFtCkJUIC9GMSAxNiBUZiA2MCA3NjAgVGQgKEV2aWRlbmNpYSBkZSBkZW1vc3RyYWNpb24pIFRqIDAgLTMwIFRkIC9GMSAxMSBUZiAoQWN0aXZpZGFkIDcgLSAyMDI2LTA4LTI4KSBUaiBFVAplbmRzdHJlYW0KZW5kb2JqCjUgMCBvYmoKPDwvVHlwZS9Gb250L1N1YnR5cGUvVHlwZTEvQmFzZUZvbnQvSGVsdmV0aWNhPj4KZW5kb2JqCnhyZWYKMCA2CjAwMDAwMDAwMDAgNjU1MzUgZiAKMDAwMDAwMDAwOSAwMDAwMCBuIAowMDAwMDAwMDU0IDAwMDAwIG4gCjAwMDAwMDAxMDUgMDAwMDAgbiAKMDAwMDAwMDIxNyAwMDAwMCBuIAowMDAwMDAwMzcwIDAwMDAwIG4gCnRyYWlsZXI8PC9TaXplIDYvUm9vdCAxIDAgUj4+CnN0YXJ0eHJlZgo0MzMKJSVFT0Y="
+  },
+  {
+   "id": 5,
+   "id_actividad": 9,
+   "nombre_archivo": "informe_actividad_9.pdf",
+   "formato": "pdf",
+   "tamano_kb": 1,
+   "ruta": "data:application/pdf;base64,JVBERi0xLjQKMSAwIG9iago8PC9UeXBlL0NhdGFsb2cvUGFnZXMgMiAwIFI+PgplbmRvYmoKMiAwIG9iago8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PgplbmRvYmoKMyAwIG9iago8PC9UeXBlL1BhZ2UvUGFyZW50IDIgMCBSL01lZGlhQm94WzAgMCA1OTUgODQyXS9Db250ZW50cyA0IDAgUi9SZXNvdXJjZXM8PC9Gb250PDwvRjEgNSAwIFI+Pj4+Pj4KZW5kb2JqCjQgMCBvYmoKPDwvTGVuZ3RoIDEwNT4+c3RyZWFtCkJUIC9GMSAxNiBUZiA2MCA3NjAgVGQgKEV2aWRlbmNpYSBkZSBkZW1vc3RyYWNpb24pIFRqIDAgLTMwIFRkIC9GMSAxMSBUZiAoQWN0aXZpZGFkIDkgLSAyMDI2LTA5LTAzKSBUaiBFVAplbmRzdHJlYW0KZW5kb2JqCjUgMCBvYmoKPDwvVHlwZS9Gb250L1N1YnR5cGUvVHlwZTEvQmFzZUZvbnQvSGVsdmV0aWNhPj4KZW5kb2JqCnhyZWYKMCA2CjAwMDAwMDAwMDAgNjU1MzUgZiAKMDAwMDAwMDAwOSAwMDAwMCBuIAowMDAwMDAwMDU0IDAwMDAwIG4gCjAwMDAwMDAxMDUgMDAwMDAgbiAKMDAwMDAwMDIxNyAwMDAwMCBuIAowMDAwMDAwMzcwIDAwMDAwIG4gCnRyYWlsZXI8PC9TaXplIDYvUm9vdCAxIDAgUj4+CnN0YXJ0eHJlZgo0MzMKJSVFT0Y="
+  },
+  {
+   "id": 6,
+   "id_actividad": 11,
+   "nombre_archivo": "informe_actividad_11.pdf",
+   "formato": "pdf",
+   "tamano_kb": 1,
+   "ruta": "data:application/pdf;base64,JVBERi0xLjQKMSAwIG9iago8PC9UeXBlL0NhdGFsb2cvUGFnZXMgMiAwIFI+PgplbmRvYmoKMiAwIG9iago8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PgplbmRvYmoKMyAwIG9iago8PC9UeXBlL1BhZ2UvUGFyZW50IDIgMCBSL01lZGlhQm94WzAgMCA1OTUgODQyXS9Db250ZW50cyA0IDAgUi9SZXNvdXJjZXM8PC9Gb250PDwvRjEgNSAwIFI+Pj4+Pj4KZW5kb2JqCjQgMCBvYmoKPDwvTGVuZ3RoIDEwNj4+c3RyZWFtCkJUIC9GMSAxNiBUZiA2MCA3NjAgVGQgKEV2aWRlbmNpYSBkZSBkZW1vc3RyYWNpb24pIFRqIDAgLTMwIFRkIC9GMSAxMSBUZiAoQWN0aXZpZGFkIDExIC0gMjAyNi0wOS0wOSkgVGogRVQKZW5kc3RyZWFtCmVuZG9iago1IDAgb2JqCjw8L1R5cGUvRm9udC9TdWJ0eXBlL1R5cGUxL0Jhc2VGb250L0hlbHZldGljYT4+CmVuZG9iagp4cmVmCjAgNgowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAwMDkgMDAwMDAgbiAKMDAwMDAwMDA1NCAwMDAwMCBuIAowMDAwMDAwMTA1IDAwMDAwIG4gCjAwMDAwMDAyMTcgMDAwMDAgbiAKMDAwMDAwMDM3MSAwMDAwMCBuIAp0cmFpbGVyPDwvU2l6ZSA2L1Jvb3QgMSAwIFI+PgpzdGFydHhyZWYKNDM0CiUlRU9G"
+  },
+  {
+   "id": 7,
+   "id_actividad": 13,
+   "nombre_archivo": "informe_actividad_13.pdf",
+   "formato": "pdf",
+   "tamano_kb": 1,
+   "ruta": "data:application/pdf;base64,JVBERi0xLjQKMSAwIG9iago8PC9UeXBlL0NhdGFsb2cvUGFnZXMgMiAwIFI+PgplbmRvYmoKMiAwIG9iago8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PgplbmRvYmoKMyAwIG9iago8PC9UeXBlL1BhZ2UvUGFyZW50IDIgMCBSL01lZGlhQm94WzAgMCA1OTUgODQyXS9Db250ZW50cyA0IDAgUi9SZXNvdXJjZXM8PC9Gb250PDwvRjEgNSAwIFI+Pj4+Pj4KZW5kb2JqCjQgMCBvYmoKPDwvTGVuZ3RoIDEwNj4+c3RyZWFtCkJUIC9GMSAxNiBUZiA2MCA3NjAgVGQgKEV2aWRlbmNpYSBkZSBkZW1vc3RyYWNpb24pIFRqIDAgLTMwIFRkIC9GMSAxMSBUZiAoQWN0aXZpZGFkIDEzIC0gMjAyNi0wOS0xNSkgVGogRVQKZW5kc3RyZWFtCmVuZG9iago1IDAgb2JqCjw8L1R5cGUvRm9udC9TdWJ0eXBlL1R5cGUxL0Jhc2VGb250L0hlbHZldGljYT4+CmVuZG9iagp4cmVmCjAgNgowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAwMDkgMDAwMDAgbiAKMDAwMDAwMDA1NCAwMDAwMCBuIAowMDAwMDAwMTA1IDAwMDAwIG4gCjAwMDAwMDAyMTcgMDAwMDAgbiAKMDAwMDAwMDM3MSAwMDAwMCBuIAp0cmFpbGVyPDwvU2l6ZSA2L1Jvb3QgMSAwIFI+PgpzdGFydHhyZWYKNDM0CiUlRU9G"
+  },
+  {
+   "id": 8,
+   "id_actividad": 15,
+   "nombre_archivo": "informe_actividad_15.pdf",
+   "formato": "pdf",
+   "tamano_kb": 1,
+   "ruta": "data:application/pdf;base64,JVBERi0xLjQKMSAwIG9iago8PC9UeXBlL0NhdGFsb2cvUGFnZXMgMiAwIFI+PgplbmRvYmoKMiAwIG9iago8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PgplbmRvYmoKMyAwIG9iago8PC9UeXBlL1BhZ2UvUGFyZW50IDIgMCBSL01lZGlhQm94WzAgMCA1OTUgODQyXS9Db250ZW50cyA0IDAgUi9SZXNvdXJjZXM8PC9Gb250PDwvRjEgNSAwIFI+Pj4+Pj4KZW5kb2JqCjQgMCBvYmoKPDwvTGVuZ3RoIDEwNj4+c3RyZWFtCkJUIC9GMSAxNiBUZiA2MCA3NjAgVGQgKEV2aWRlbmNpYSBkZSBkZW1vc3RyYWNpb24pIFRqIDAgLTMwIFRkIC9GMSAxMSBUZiAoQWN0aXZpZGFkIDE1IC0gMjAyNi0wOS0yMSkgVGogRVQKZW5kc3RyZWFtCmVuZG9iago1IDAgb2JqCjw8L1R5cGUvRm9udC9TdWJ0eXBlL1R5cGUxL0Jhc2VGb250L0hlbHZldGljYT4+CmVuZG9iagp4cmVmCjAgNgowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAwMDkgMDAwMDAgbiAKMDAwMDAwMDA1NCAwMDAwMCBuIAowMDAwMDAwMTA1IDAwMDAwIG4gCjAwMDAwMDAyMTcgMDAwMDAgbiAKMDAwMDAwMDM3MSAwMDAwMCBuIAp0cmFpbGVyPDwvU2l6ZSA2L1Jvb3QgMSAwIFI+PgpzdGFydHhyZWYKNDM0CiUlRU9G"
+  },
+  {
+   "id": 9,
+   "id_actividad": 17,
+   "nombre_archivo": "informe_actividad_17.pdf",
+   "formato": "pdf",
+   "tamano_kb": 1,
+   "ruta": "data:application/pdf;base64,JVBERi0xLjQKMSAwIG9iago8PC9UeXBlL0NhdGFsb2cvUGFnZXMgMiAwIFI+PgplbmRvYmoKMiAwIG9iago8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PgplbmRvYmoKMyAwIG9iago8PC9UeXBlL1BhZ2UvUGFyZW50IDIgMCBSL01lZGlhQm94WzAgMCA1OTUgODQyXS9Db250ZW50cyA0IDAgUi9SZXNvdXJjZXM8PC9Gb250PDwvRjEgNSAwIFI+Pj4+Pj4KZW5kb2JqCjQgMCBvYmoKPDwvTGVuZ3RoIDEwNj4+c3RyZWFtCkJUIC9GMSAxNiBUZiA2MCA3NjAgVGQgKEV2aWRlbmNpYSBkZSBkZW1vc3RyYWNpb24pIFRqIDAgLTMwIFRkIC9GMSAxMSBUZiAoQWN0aXZpZGFkIDE3IC0gMjAyNi0wOS0yNykgVGogRVQKZW5kc3RyZWFtCmVuZG9iago1IDAgb2JqCjw8L1R5cGUvRm9udC9TdWJ0eXBlL1R5cGUxL0Jhc2VGb250L0hlbHZldGljYT4+CmVuZG9iagp4cmVmCjAgNgowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAwMDkgMDAwMDAgbiAKMDAwMDAwMDA1NCAwMDAwMCBuIAowMDAwMDAwMTA1IDAwMDAwIG4gCjAwMDAwMDAyMTcgMDAwMDAgbiAKMDAwMDAwMDM3MSAwMDAwMCBuIAp0cmFpbGVyPDwvU2l6ZSA2L1Jvb3QgMSAwIFI+PgpzdGFydHhyZWYKNDM0CiUlRU9G"
+  },
+  {
+   "id": 10,
+   "id_actividad": 19,
+   "nombre_archivo": "informe_actividad_19.pdf",
+   "formato": "pdf",
+   "tamano_kb": 1,
+   "ruta": "data:application/pdf;base64,JVBERi0xLjQKMSAwIG9iago8PC9UeXBlL0NhdGFsb2cvUGFnZXMgMiAwIFI+PgplbmRvYmoKMiAwIG9iago8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PgplbmRvYmoKMyAwIG9iago8PC9UeXBlL1BhZ2UvUGFyZW50IDIgMCBSL01lZGlhQm94WzAgMCA1OTUgODQyXS9Db250ZW50cyA0IDAgUi9SZXNvdXJjZXM8PC9Gb250PDwvRjEgNSAwIFI+Pj4+Pj4KZW5kb2JqCjQgMCBvYmoKPDwvTGVuZ3RoIDEwNj4+c3RyZWFtCkJUIC9GMSAxNiBUZiA2MCA3NjAgVGQgKEV2aWRlbmNpYSBkZSBkZW1vc3RyYWNpb24pIFRqIDAgLTMwIFRkIC9GMSAxMSBUZiAoQWN0aXZpZGFkIDE5IC0gMjAyNi0xMC0wMykgVGogRVQKZW5kc3RyZWFtCmVuZG9iago1IDAgb2JqCjw8L1R5cGUvRm9udC9TdWJ0eXBlL1R5cGUxL0Jhc2VGb250L0hlbHZldGljYT4+CmVuZG9iagp4cmVmCjAgNgowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAwMDkgMDAwMDAgbiAKMDAwMDAwMDA1NCAwMDAwMCBuIAowMDAwMDAwMTA1IDAwMDAwIG4gCjAwMDAwMDAyMTcgMDAwMDAgbiAKMDAwMDAwMDM3MSAwMDAwMCBuIAp0cmFpbGVyPDwvU2l6ZSA2L1Jvb3QgMSAwIFI+PgpzdGFydHhyZWYKNDM0CiUlRU9G"
+  },
+  {
+   "id": 11,
+   "id_actividad": 21,
+   "nombre_archivo": "informe_actividad_21.pdf",
+   "formato": "pdf",
+   "tamano_kb": 1,
+   "ruta": "data:application/pdf;base64,JVBERi0xLjQKMSAwIG9iago8PC9UeXBlL0NhdGFsb2cvUGFnZXMgMiAwIFI+PgplbmRvYmoKMiAwIG9iago8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PgplbmRvYmoKMyAwIG9iago8PC9UeXBlL1BhZ2UvUGFyZW50IDIgMCBSL01lZGlhQm94WzAgMCA1OTUgODQyXS9Db250ZW50cyA0IDAgUi9SZXNvdXJjZXM8PC9Gb250PDwvRjEgNSAwIFI+Pj4+Pj4KZW5kb2JqCjQgMCBvYmoKPDwvTGVuZ3RoIDEwNj4+c3RyZWFtCkJUIC9GMSAxNiBUZiA2MCA3NjAgVGQgKEV2aWRlbmNpYSBkZSBkZW1vc3RyYWNpb24pIFRqIDAgLTMwIFRkIC9GMSAxMSBUZiAoQWN0aXZpZGFkIDIxIC0gMjAyNi0xMC0wOSkgVGogRVQKZW5kc3RyZWFtCmVuZG9iago1IDAgb2JqCjw8L1R5cGUvRm9udC9TdWJ0eXBlL1R5cGUxL0Jhc2VGb250L0hlbHZldGljYT4+CmVuZG9iagp4cmVmCjAgNgowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAwMDkgMDAwMDAgbiAKMDAwMDAwMDA1NCAwMDAwMCBuIAowMDAwMDAwMTA1IDAwMDAwIG4gCjAwMDAwMDAyMTcgMDAwMDAgbiAKMDAwMDAwMDM3MSAwMDAwMCBuIAp0cmFpbGVyPDwvU2l6ZSA2L1Jvb3QgMSAwIFI+PgpzdGFydHhyZWYKNDM0CiUlRU9G"
+  },
+  {
+   "id": 12,
+   "id_actividad": 23,
+   "nombre_archivo": "informe_actividad_23.pdf",
+   "formato": "pdf",
+   "tamano_kb": 1,
+   "ruta": "data:application/pdf;base64,JVBERi0xLjQKMSAwIG9iago8PC9UeXBlL0NhdGFsb2cvUGFnZXMgMiAwIFI+PgplbmRvYmoKMiAwIG9iago8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PgplbmRvYmoKMyAwIG9iago8PC9UeXBlL1BhZ2UvUGFyZW50IDIgMCBSL01lZGlhQm94WzAgMCA1OTUgODQyXS9Db250ZW50cyA0IDAgUi9SZXNvdXJjZXM8PC9Gb250PDwvRjEgNSAwIFI+Pj4+Pj4KZW5kb2JqCjQgMCBvYmoKPDwvTGVuZ3RoIDEwNj4+c3RyZWFtCkJUIC9GMSAxNiBUZiA2MCA3NjAgVGQgKEV2aWRlbmNpYSBkZSBkZW1vc3RyYWNpb24pIFRqIDAgLTMwIFRkIC9GMSAxMSBUZiAoQWN0aXZpZGFkIDIzIC0gMjAyNi0xMC0xNSkgVGogRVQKZW5kc3RyZWFtCmVuZG9iago1IDAgb2JqCjw8L1R5cGUvRm9udC9TdWJ0eXBlL1R5cGUxL0Jhc2VGb250L0hlbHZldGljYT4+CmVuZG9iagp4cmVmCjAgNgowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAwMDkgMDAwMDAgbiAKMDAwMDAwMDA1NCAwMDAwMCBuIAowMDAwMDAwMTA1IDAwMDAwIG4gCjAwMDAwMDAyMTcgMDAwMDAgbiAKMDAwMDAwMDM3MSAwMDAwMCBuIAp0cmFpbGVyPDwvU2l6ZSA2L1Jvb3QgMSAwIFI+PgpzdGFydHhyZWYKNDM0CiUlRU9G"
+  },
+  {
+   "id": 13,
+   "id_actividad": 25,
+   "nombre_archivo": "informe_actividad_25.pdf",
+   "formato": "pdf",
+   "tamano_kb": 1,
+   "ruta": "data:application/pdf;base64,JVBERi0xLjQKMSAwIG9iago8PC9UeXBlL0NhdGFsb2cvUGFnZXMgMiAwIFI+PgplbmRvYmoKMiAwIG9iago8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PgplbmRvYmoKMyAwIG9iago8PC9UeXBlL1BhZ2UvUGFyZW50IDIgMCBSL01lZGlhQm94WzAgMCA1OTUgODQyXS9Db250ZW50cyA0IDAgUi9SZXNvdXJjZXM8PC9Gb250PDwvRjEgNSAwIFI+Pj4+Pj4KZW5kb2JqCjQgMCBvYmoKPDwvTGVuZ3RoIDEwNj4+c3RyZWFtCkJUIC9GMSAxNiBUZiA2MCA3NjAgVGQgKEV2aWRlbmNpYSBkZSBkZW1vc3RyYWNpb24pIFRqIDAgLTMwIFRkIC9GMSAxMSBUZiAoQWN0aXZpZGFkIDI1IC0gMjAyNi0xMC0yMSkgVGogRVQKZW5kc3RyZWFtCmVuZG9iago1IDAgb2JqCjw8L1R5cGUvRm9udC9TdWJ0eXBlL1R5cGUxL0Jhc2VGb250L0hlbHZldGljYT4+CmVuZG9iagp4cmVmCjAgNgowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAwMDkgMDAwMDAgbiAKMDAwMDAwMDA1NCAwMDAwMCBuIAowMDAwMDAwMTA1IDAwMDAwIG4gCjAwMDAwMDAyMTcgMDAwMDAgbiAKMDAwMDAwMDM3MSAwMDAwMCBuIAp0cmFpbGVyPDwvU2l6ZSA2L1Jvb3QgMSAwIFI+PgpzdGFydHhyZWYKNDM0CiUlRU9G"
+  },
+  {
+   "id": 14,
+   "id_actividad": 27,
+   "nombre_archivo": "informe_actividad_27.pdf",
+   "formato": "pdf",
+   "tamano_kb": 1,
+   "ruta": "data:application/pdf;base64,JVBERi0xLjQKMSAwIG9iago8PC9UeXBlL0NhdGFsb2cvUGFnZXMgMiAwIFI+PgplbmRvYmoKMiAwIG9iago8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PgplbmRvYmoKMyAwIG9iago8PC9UeXBlL1BhZ2UvUGFyZW50IDIgMCBSL01lZGlhQm94WzAgMCA1OTUgODQyXS9Db250ZW50cyA0IDAgUi9SZXNvdXJjZXM8PC9Gb250PDwvRjEgNSAwIFI+Pj4+Pj4KZW5kb2JqCjQgMCBvYmoKPDwvTGVuZ3RoIDEwNj4+c3RyZWFtCkJUIC9GMSAxNiBUZiA2MCA3NjAgVGQgKEV2aWRlbmNpYSBkZSBkZW1vc3RyYWNpb24pIFRqIDAgLTMwIFRkIC9GMSAxMSBUZiAoQWN0aXZpZGFkIDI3IC0gMjAyNi0xMC0yNykgVGogRVQKZW5kc3RyZWFtCmVuZG9iago1IDAgb2JqCjw8L1R5cGUvRm9udC9TdWJ0eXBlL1R5cGUxL0Jhc2VGb250L0hlbHZldGljYT4+CmVuZG9iagp4cmVmCjAgNgowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAwMDkgMDAwMDAgbiAKMDAwMDAwMDA1NCAwMDAwMCBuIAowMDAwMDAwMTA1IDAwMDAwIG4gCjAwMDAwMDAyMTcgMDAwMDAgbiAKMDAwMDAwMDM3MSAwMDAwMCBuIAp0cmFpbGVyPDwvU2l6ZSA2L1Jvb3QgMSAwIFI+PgpzdGFydHhyZWYKNDM0CiUlRU9G"
+  },
+  {
+   "id": 15,
+   "id_actividad": 29,
+   "nombre_archivo": "informe_actividad_29.pdf",
+   "formato": "pdf",
+   "tamano_kb": 1,
+   "ruta": "data:application/pdf;base64,JVBERi0xLjQKMSAwIG9iago8PC9UeXBlL0NhdGFsb2cvUGFnZXMgMiAwIFI+PgplbmRvYmoKMiAwIG9iago8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PgplbmRvYmoKMyAwIG9iago8PC9UeXBlL1BhZ2UvUGFyZW50IDIgMCBSL01lZGlhQm94WzAgMCA1OTUgODQyXS9Db250ZW50cyA0IDAgUi9SZXNvdXJjZXM8PC9Gb250PDwvRjEgNSAwIFI+Pj4+Pj4KZW5kb2JqCjQgMCBvYmoKPDwvTGVuZ3RoIDEwNj4+c3RyZWFtCkJUIC9GMSAxNiBUZiA2MCA3NjAgVGQgKEV2aWRlbmNpYSBkZSBkZW1vc3RyYWNpb24pIFRqIDAgLTMwIFRkIC9GMSAxMSBUZiAoQWN0aXZpZGFkIDI5IC0gMjAyNi0wOC0xMCkgVGogRVQKZW5kc3RyZWFtCmVuZG9iago1IDAgb2JqCjw8L1R5cGUvRm9udC9TdWJ0eXBlL1R5cGUxL0Jhc2VGb250L0hlbHZldGljYT4+CmVuZG9iagp4cmVmCjAgNgowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAwMDkgMDAwMDAgbiAKMDAwMDAwMDA1NCAwMDAwMCBuIAowMDAwMDAwMTA1IDAwMDAwIG4gCjAwMDAwMDAyMTcgMDAwMDAgbiAKMDAwMDAwMDM3MSAwMDAwMCBuIAp0cmFpbGVyPDwvU2l6ZSA2L1Jvb3QgMSAwIFI+PgpzdGFydHhyZWYKNDM0CiUlRU9G"
+  },
+  {
+   "id": 16,
+   "id_actividad": 31,
+   "nombre_archivo": "informe_actividad_31.pdf",
+   "formato": "pdf",
+   "tamano_kb": 1,
+   "ruta": "data:application/pdf;base64,JVBERi0xLjQKMSAwIG9iago8PC9UeXBlL0NhdGFsb2cvUGFnZXMgMiAwIFI+PgplbmRvYmoKMiAwIG9iago8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PgplbmRvYmoKMyAwIG9iago8PC9UeXBlL1BhZ2UvUGFyZW50IDIgMCBSL01lZGlhQm94WzAgMCA1OTUgODQyXS9Db250ZW50cyA0IDAgUi9SZXNvdXJjZXM8PC9Gb250PDwvRjEgNSAwIFI+Pj4+Pj4KZW5kb2JqCjQgMCBvYmoKPDwvTGVuZ3RoIDEwNj4+c3RyZWFtCkJUIC9GMSAxNiBUZiA2MCA3NjAgVGQgKEV2aWRlbmNpYSBkZSBkZW1vc3RyYWNpb24pIFRqIDAgLTMwIFRkIC9GMSAxMSBUZiAoQWN0aXZpZGFkIDMxIC0gMjAyNi0wOC0xNikgVGogRVQKZW5kc3RyZWFtCmVuZG9iago1IDAgb2JqCjw8L1R5cGUvRm9udC9TdWJ0eXBlL1R5cGUxL0Jhc2VGb250L0hlbHZldGljYT4+CmVuZG9iagp4cmVmCjAgNgowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAwMDkgMDAwMDAgbiAKMDAwMDAwMDA1NCAwMDAwMCBuIAowMDAwMDAwMTA1IDAwMDAwIG4gCjAwMDAwMDAyMTcgMDAwMDAgbiAKMDAwMDAwMDM3MSAwMDAwMCBuIAp0cmFpbGVyPDwvU2l6ZSA2L1Jvb3QgMSAwIFI+PgpzdGFydHhyZWYKNDM0CiUlRU9G"
+  },
+  {
+   "id": 17,
+   "id_actividad": 33,
+   "nombre_archivo": "informe_actividad_33.pdf",
+   "formato": "pdf",
+   "tamano_kb": 1,
+   "ruta": "data:application/pdf;base64,JVBERi0xLjQKMSAwIG9iago8PC9UeXBlL0NhdGFsb2cvUGFnZXMgMiAwIFI+PgplbmRvYmoKMiAwIG9iago8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PgplbmRvYmoKMyAwIG9iago8PC9UeXBlL1BhZ2UvUGFyZW50IDIgMCBSL01lZGlhQm94WzAgMCA1OTUgODQyXS9Db250ZW50cyA0IDAgUi9SZXNvdXJjZXM8PC9Gb250PDwvRjEgNSAwIFI+Pj4+Pj4KZW5kb2JqCjQgMCBvYmoKPDwvTGVuZ3RoIDEwNj4+c3RyZWFtCkJUIC9GMSAxNiBUZiA2MCA3NjAgVGQgKEV2aWRlbmNpYSBkZSBkZW1vc3RyYWNpb24pIFRqIDAgLTMwIFRkIC9GMSAxMSBUZiAoQWN0aXZpZGFkIDMzIC0gMjAyNi0wOC0yMikgVGogRVQKZW5kc3RyZWFtCmVuZG9iago1IDAgb2JqCjw8L1R5cGUvRm9udC9TdWJ0eXBlL1R5cGUxL0Jhc2VGb250L0hlbHZldGljYT4+CmVuZG9iagp4cmVmCjAgNgowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAwMDkgMDAwMDAgbiAKMDAwMDAwMDA1NCAwMDAwMCBuIAowMDAwMDAwMTA1IDAwMDAwIG4gCjAwMDAwMDAyMTcgMDAwMDAgbiAKMDAwMDAwMDM3MSAwMDAwMCBuIAp0cmFpbGVyPDwvU2l6ZSA2L1Jvb3QgMSAwIFI+PgpzdGFydHhyZWYKNDM0CiUlRU9G"
+  },
+  {
+   "id": 18,
+   "id_actividad": 35,
+   "nombre_archivo": "informe_actividad_35.pdf",
+   "formato": "pdf",
+   "tamano_kb": 1,
+   "ruta": "data:application/pdf;base64,JVBERi0xLjQKMSAwIG9iago8PC9UeXBlL0NhdGFsb2cvUGFnZXMgMiAwIFI+PgplbmRvYmoKMiAwIG9iago8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PgplbmRvYmoKMyAwIG9iago8PC9UeXBlL1BhZ2UvUGFyZW50IDIgMCBSL01lZGlhQm94WzAgMCA1OTUgODQyXS9Db250ZW50cyA0IDAgUi9SZXNvdXJjZXM8PC9Gb250PDwvRjEgNSAwIFI+Pj4+Pj4KZW5kb2JqCjQgMCBvYmoKPDwvTGVuZ3RoIDEwNj4+c3RyZWFtCkJUIC9GMSAxNiBUZiA2MCA3NjAgVGQgKEV2aWRlbmNpYSBkZSBkZW1vc3RyYWNpb24pIFRqIDAgLTMwIFRkIC9GMSAxMSBUZiAoQWN0aXZpZGFkIDM1IC0gMjAyNi0wOC0yOCkgVGogRVQKZW5kc3RyZWFtCmVuZG9iago1IDAgb2JqCjw8L1R5cGUvRm9udC9TdWJ0eXBlL1R5cGUxL0Jhc2VGb250L0hlbHZldGljYT4+CmVuZG9iagp4cmVmCjAgNgowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAwMDkgMDAwMDAgbiAKMDAwMDAwMDA1NCAwMDAwMCBuIAowMDAwMDAwMTA1IDAwMDAwIG4gCjAwMDAwMDAyMTcgMDAwMDAgbiAKMDAwMDAwMDM3MSAwMDAwMCBuIAp0cmFpbGVyPDwvU2l6ZSA2L1Jvb3QgMSAwIFI+PgpzdGFydHhyZWYKNDM0CiUlRU9G"
+  },
+  {
+   "id": 19,
+   "id_actividad": 37,
+   "nombre_archivo": "informe_actividad_37.pdf",
+   "formato": "pdf",
+   "tamano_kb": 1,
+   "ruta": "data:application/pdf;base64,JVBERi0xLjQKMSAwIG9iago8PC9UeXBlL0NhdGFsb2cvUGFnZXMgMiAwIFI+PgplbmRvYmoKMiAwIG9iago8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PgplbmRvYmoKMyAwIG9iago8PC9UeXBlL1BhZ2UvUGFyZW50IDIgMCBSL01lZGlhQm94WzAgMCA1OTUgODQyXS9Db250ZW50cyA0IDAgUi9SZXNvdXJjZXM8PC9Gb250PDwvRjEgNSAwIFI+Pj4+Pj4KZW5kb2JqCjQgMCBvYmoKPDwvTGVuZ3RoIDEwNj4+c3RyZWFtCkJUIC9GMSAxNiBUZiA2MCA3NjAgVGQgKEV2aWRlbmNpYSBkZSBkZW1vc3RyYWNpb24pIFRqIDAgLTMwIFRkIC9GMSAxMSBUZiAoQWN0aXZpZGFkIDM3IC0gMjAyNi0wOS0wMykgVGogRVQKZW5kc3RyZWFtCmVuZG9iago1IDAgb2JqCjw8L1R5cGUvRm9udC9TdWJ0eXBlL1R5cGUxL0Jhc2VGb250L0hlbHZldGljYT4+CmVuZG9iagp4cmVmCjAgNgowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAwMDkgMDAwMDAgbiAKMDAwMDAwMDA1NCAwMDAwMCBuIAowMDAwMDAwMTA1IDAwMDAwIG4gCjAwMDAwMDAyMTcgMDAwMDAgbiAKMDAwMDAwMDM3MSAwMDAwMCBuIAp0cmFpbGVyPDwvU2l6ZSA2L1Jvb3QgMSAwIFI+PgpzdGFydHhyZWYKNDM0CiUlRU9G"
+  },
+  {
+   "id": 20,
+   "id_actividad": 39,
+   "nombre_archivo": "informe_actividad_39.pdf",
+   "formato": "pdf",
+   "tamano_kb": 1,
+   "ruta": "data:application/pdf;base64,JVBERi0xLjQKMSAwIG9iago8PC9UeXBlL0NhdGFsb2cvUGFnZXMgMiAwIFI+PgplbmRvYmoKMiAwIG9iago8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PgplbmRvYmoKMyAwIG9iago8PC9UeXBlL1BhZ2UvUGFyZW50IDIgMCBSL01lZGlhQm94WzAgMCA1OTUgODQyXS9Db250ZW50cyA0IDAgUi9SZXNvdXJjZXM8PC9Gb250PDwvRjEgNSAwIFI+Pj4+Pj4KZW5kb2JqCjQgMCBvYmoKPDwvTGVuZ3RoIDEwNj4+c3RyZWFtCkJUIC9GMSAxNiBUZiA2MCA3NjAgVGQgKEV2aWRlbmNpYSBkZSBkZW1vc3RyYWNpb24pIFRqIDAgLTMwIFRkIC9GMSAxMSBUZiAoQWN0aXZpZGFkIDM5IC0gMjAyNi0wOS0wOSkgVGogRVQKZW5kc3RyZWFtCmVuZG9iago1IDAgb2JqCjw8L1R5cGUvRm9udC9TdWJ0eXBlL1R5cGUxL0Jhc2VGb250L0hlbHZldGljYT4+CmVuZG9iagp4cmVmCjAgNgowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAwMDkgMDAwMDAgbiAKMDAwMDAwMDA1NCAwMDAwMCBuIAowMDAwMDAwMTA1IDAwMDAwIG4gCjAwMDAwMDAyMTcgMDAwMDAgbiAKMDAwMDAwMDM3MSAwMDAwMCBuIAp0cmFpbGVyPDwvU2l6ZSA2L1Jvb3QgMSAwIFI+PgpzdGFydHhyZWYKNDM0CiUlRU9G"
+  },
+  {
+   "id": 21,
+   "id_actividad": 41,
+   "nombre_archivo": "informe_actividad_41.pdf",
+   "formato": "pdf",
+   "tamano_kb": 1,
+   "ruta": "data:application/pdf;base64,JVBERi0xLjQKMSAwIG9iago8PC9UeXBlL0NhdGFsb2cvUGFnZXMgMiAwIFI+PgplbmRvYmoKMiAwIG9iago8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PgplbmRvYmoKMyAwIG9iago8PC9UeXBlL1BhZ2UvUGFyZW50IDIgMCBSL01lZGlhQm94WzAgMCA1OTUgODQyXS9Db250ZW50cyA0IDAgUi9SZXNvdXJjZXM8PC9Gb250PDwvRjEgNSAwIFI+Pj4+Pj4KZW5kb2JqCjQgMCBvYmoKPDwvTGVuZ3RoIDEwNj4+c3RyZWFtCkJUIC9GMSAxNiBUZiA2MCA3NjAgVGQgKEV2aWRlbmNpYSBkZSBkZW1vc3RyYWNpb24pIFRqIDAgLTMwIFRkIC9GMSAxMSBUZiAoQWN0aXZpZGFkIDQxIC0gMjAyNi0wOS0xNSkgVGogRVQKZW5kc3RyZWFtCmVuZG9iago1IDAgb2JqCjw8L1R5cGUvRm9udC9TdWJ0eXBlL1R5cGUxL0Jhc2VGb250L0hlbHZldGljYT4+CmVuZG9iagp4cmVmCjAgNgowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAwMDkgMDAwMDAgbiAKMDAwMDAwMDA1NCAwMDAwMCBuIAowMDAwMDAwMTA1IDAwMDAwIG4gCjAwMDAwMDAyMTcgMDAwMDAgbiAKMDAwMDAwMDM3MSAwMDAwMCBuIAp0cmFpbGVyPDwvU2l6ZSA2L1Jvb3QgMSAwIFI+PgpzdGFydHhyZWYKNDM0CiUlRU9G"
+  },
+  {
+   "id": 22,
+   "id_actividad": 43,
+   "nombre_archivo": "informe_actividad_43.pdf",
+   "formato": "pdf",
+   "tamano_kb": 1,
+   "ruta": "data:application/pdf;base64,JVBERi0xLjQKMSAwIG9iago8PC9UeXBlL0NhdGFsb2cvUGFnZXMgMiAwIFI+PgplbmRvYmoKMiAwIG9iago8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PgplbmRvYmoKMyAwIG9iago8PC9UeXBlL1BhZ2UvUGFyZW50IDIgMCBSL01lZGlhQm94WzAgMCA1OTUgODQyXS9Db250ZW50cyA0IDAgUi9SZXNvdXJjZXM8PC9Gb250PDwvRjEgNSAwIFI+Pj4+Pj4KZW5kb2JqCjQgMCBvYmoKPDwvTGVuZ3RoIDEwNj4+c3RyZWFtCkJUIC9GMSAxNiBUZiA2MCA3NjAgVGQgKEV2aWRlbmNpYSBkZSBkZW1vc3RyYWNpb24pIFRqIDAgLTMwIFRkIC9GMSAxMSBUZiAoQWN0aXZpZGFkIDQzIC0gMjAyNi0wOS0yMSkgVGogRVQKZW5kc3RyZWFtCmVuZG9iago1IDAgb2JqCjw8L1R5cGUvRm9udC9TdWJ0eXBlL1R5cGUxL0Jhc2VGb250L0hlbHZldGljYT4+CmVuZG9iagp4cmVmCjAgNgowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAwMDkgMDAwMDAgbiAKMDAwMDAwMDA1NCAwMDAwMCBuIAowMDAwMDAwMTA1IDAwMDAwIG4gCjAwMDAwMDAyMTcgMDAwMDAgbiAKMDAwMDAwMDM3MSAwMDAwMCBuIAp0cmFpbGVyPDwvU2l6ZSA2L1Jvb3QgMSAwIFI+PgpzdGFydHhyZWYKNDM0CiUlRU9G"
+  },
+  {
+   "id": 23,
+   "id_actividad": 45,
+   "nombre_archivo": "informe_actividad_45.pdf",
+   "formato": "pdf",
+   "tamano_kb": 1,
+   "ruta": "data:application/pdf;base64,JVBERi0xLjQKMSAwIG9iago8PC9UeXBlL0NhdGFsb2cvUGFnZXMgMiAwIFI+PgplbmRvYmoKMiAwIG9iago8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PgplbmRvYmoKMyAwIG9iago8PC9UeXBlL1BhZ2UvUGFyZW50IDIgMCBSL01lZGlhQm94WzAgMCA1OTUgODQyXS9Db250ZW50cyA0IDAgUi9SZXNvdXJjZXM8PC9Gb250PDwvRjEgNSAwIFI+Pj4+Pj4KZW5kb2JqCjQgMCBvYmoKPDwvTGVuZ3RoIDEwNj4+c3RyZWFtCkJUIC9GMSAxNiBUZiA2MCA3NjAgVGQgKEV2aWRlbmNpYSBkZSBkZW1vc3RyYWNpb24pIFRqIDAgLTMwIFRkIC9GMSAxMSBUZiAoQWN0aXZpZGFkIDQ1IC0gMjAyNi0wOS0yNykgVGogRVQKZW5kc3RyZWFtCmVuZG9iago1IDAgb2JqCjw8L1R5cGUvRm9udC9TdWJ0eXBlL1R5cGUxL0Jhc2VGb250L0hlbHZldGljYT4+CmVuZG9iagp4cmVmCjAgNgowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAwMDkgMDAwMDAgbiAKMDAwMDAwMDA1NCAwMDAwMCBuIAowMDAwMDAwMTA1IDAwMDAwIG4gCjAwMDAwMDAyMTcgMDAwMDAgbiAKMDAwMDAwMDM3MSAwMDAwMCBuIAp0cmFpbGVyPDwvU2l6ZSA2L1Jvb3QgMSAwIFI+PgpzdGFydHhyZWYKNDM0CiUlRU9G"
+  },
+  {
+   "id": 24,
+   "id_actividad": 47,
+   "nombre_archivo": "informe_actividad_47.pdf",
+   "formato": "pdf",
+   "tamano_kb": 1,
+   "ruta": "data:application/pdf;base64,JVBERi0xLjQKMSAwIG9iago8PC9UeXBlL0NhdGFsb2cvUGFnZXMgMiAwIFI+PgplbmRvYmoKMiAwIG9iago8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PgplbmRvYmoKMyAwIG9iago8PC9UeXBlL1BhZ2UvUGFyZW50IDIgMCBSL01lZGlhQm94WzAgMCA1OTUgODQyXS9Db250ZW50cyA0IDAgUi9SZXNvdXJjZXM8PC9Gb250PDwvRjEgNSAwIFI+Pj4+Pj4KZW5kb2JqCjQgMCBvYmoKPDwvTGVuZ3RoIDEwNj4+c3RyZWFtCkJUIC9GMSAxNiBUZiA2MCA3NjAgVGQgKEV2aWRlbmNpYSBkZSBkZW1vc3RyYWNpb24pIFRqIDAgLTMwIFRkIC9GMSAxMSBUZiAoQWN0aXZpZGFkIDQ3IC0gMjAyNi0xMC0wMykgVGogRVQKZW5kc3RyZWFtCmVuZG9iago1IDAgb2JqCjw8L1R5cGUvRm9udC9TdWJ0eXBlL1R5cGUxL0Jhc2VGb250L0hlbHZldGljYT4+CmVuZG9iagp4cmVmCjAgNgowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAwMDkgMDAwMDAgbiAKMDAwMDAwMDA1NCAwMDAwMCBuIAowMDAwMDAwMTA1IDAwMDAwIG4gCjAwMDAwMDAyMTcgMDAwMDAgbiAKMDAwMDAwMDM3MSAwMDAwMCBuIAp0cmFpbGVyPDwvU2l6ZSA2L1Jvb3QgMSAwIFI+PgpzdGFydHhyZWYKNDM0CiUlRU9G"
+  },
+  {
+   "id": 25,
+   "id_actividad": 49,
+   "nombre_archivo": "informe_actividad_49.pdf",
+   "formato": "pdf",
+   "tamano_kb": 1,
+   "ruta": "data:application/pdf;base64,JVBERi0xLjQKMSAwIG9iago8PC9UeXBlL0NhdGFsb2cvUGFnZXMgMiAwIFI+PgplbmRvYmoKMiAwIG9iago8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PgplbmRvYmoKMyAwIG9iago8PC9UeXBlL1BhZ2UvUGFyZW50IDIgMCBSL01lZGlhQm94WzAgMCA1OTUgODQyXS9Db250ZW50cyA0IDAgUi9SZXNvdXJjZXM8PC9Gb250PDwvRjEgNSAwIFI+Pj4+Pj4KZW5kb2JqCjQgMCBvYmoKPDwvTGVuZ3RoIDEwNj4+c3RyZWFtCkJUIC9GMSAxNiBUZiA2MCA3NjAgVGQgKEV2aWRlbmNpYSBkZSBkZW1vc3RyYWNpb24pIFRqIDAgLTMwIFRkIC9GMSAxMSBUZiAoQWN0aXZpZGFkIDQ5IC0gMjAyNi0xMC0wOSkgVGogRVQKZW5kc3RyZWFtCmVuZG9iago1IDAgb2JqCjw8L1R5cGUvRm9udC9TdWJ0eXBlL1R5cGUxL0Jhc2VGb250L0hlbHZldGljYT4+CmVuZG9iagp4cmVmCjAgNgowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAwMDkgMDAwMDAgbiAKMDAwMDAwMDA1NCAwMDAwMCBuIAowMDAwMDAwMTA1IDAwMDAwIG4gCjAwMDAwMDAyMTcgMDAwMDAgbiAKMDAwMDAwMDM3MSAwMDAwMCBuIAp0cmFpbGVyPDwvU2l6ZSA2L1Jvb3QgMSAwIFI+PgpzdGFydHhyZWYKNDM0CiUlRU9G"
+  },
+  {
+   "id": 26,
+   "id_actividad": 51,
+   "nombre_archivo": "informe_actividad_51.pdf",
+   "formato": "pdf",
+   "tamano_kb": 1,
+   "ruta": "data:application/pdf;base64,JVBERi0xLjQKMSAwIG9iago8PC9UeXBlL0NhdGFsb2cvUGFnZXMgMiAwIFI+PgplbmRvYmoKMiAwIG9iago8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PgplbmRvYmoKMyAwIG9iago8PC9UeXBlL1BhZ2UvUGFyZW50IDIgMCBSL01lZGlhQm94WzAgMCA1OTUgODQyXS9Db250ZW50cyA0IDAgUi9SZXNvdXJjZXM8PC9Gb250PDwvRjEgNSAwIFI+Pj4+Pj4KZW5kb2JqCjQgMCBvYmoKPDwvTGVuZ3RoIDEwNj4+c3RyZWFtCkJUIC9GMSAxNiBUZiA2MCA3NjAgVGQgKEV2aWRlbmNpYSBkZSBkZW1vc3RyYWNpb24pIFRqIDAgLTMwIFRkIC9GMSAxMSBUZiAoQWN0aXZpZGFkIDUxIC0gMjAyNi0xMC0xNSkgVGogRVQKZW5kc3RyZWFtCmVuZG9iago1IDAgb2JqCjw8L1R5cGUvRm9udC9TdWJ0eXBlL1R5cGUxL0Jhc2VGb250L0hlbHZldGljYT4+CmVuZG9iagp4cmVmCjAgNgowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAwMDkgMDAwMDAgbiAKMDAwMDAwMDA1NCAwMDAwMCBuIAowMDAwMDAwMTA1IDAwMDAwIG4gCjAwMDAwMDAyMTcgMDAwMDAgbiAKMDAwMDAwMDM3MSAwMDAwMCBuIAp0cmFpbGVyPDwvU2l6ZSA2L1Jvb3QgMSAwIFI+PgpzdGFydHhyZWYKNDM0CiUlRU9G"
+  },
+  {
+   "id": 27,
+   "id_actividad": 53,
+   "nombre_archivo": "informe_actividad_53.pdf",
+   "formato": "pdf",
+   "tamano_kb": 1,
+   "ruta": "data:application/pdf;base64,JVBERi0xLjQKMSAwIG9iago8PC9UeXBlL0NhdGFsb2cvUGFnZXMgMiAwIFI+PgplbmRvYmoKMiAwIG9iago8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PgplbmRvYmoKMyAwIG9iago8PC9UeXBlL1BhZ2UvUGFyZW50IDIgMCBSL01lZGlhQm94WzAgMCA1OTUgODQyXS9Db250ZW50cyA0IDAgUi9SZXNvdXJjZXM8PC9Gb250PDwvRjEgNSAwIFI+Pj4+Pj4KZW5kb2JqCjQgMCBvYmoKPDwvTGVuZ3RoIDEwNj4+c3RyZWFtCkJUIC9GMSAxNiBUZiA2MCA3NjAgVGQgKEV2aWRlbmNpYSBkZSBkZW1vc3RyYWNpb24pIFRqIDAgLTMwIFRkIC9GMSAxMSBUZiAoQWN0aXZpZGFkIDUzIC0gMjAyNi0xMC0yMSkgVGogRVQKZW5kc3RyZWFtCmVuZG9iago1IDAgb2JqCjw8L1R5cGUvRm9udC9TdWJ0eXBlL1R5cGUxL0Jhc2VGb250L0hlbHZldGljYT4+CmVuZG9iagp4cmVmCjAgNgowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAwMDkgMDAwMDAgbiAKMDAwMDAwMDA1NCAwMDAwMCBuIAowMDAwMDAwMTA1IDAwMDAwIG4gCjAwMDAwMDAyMTcgMDAwMDAgbiAKMDAwMDAwMDM3MSAwMDAwMCBuIAp0cmFpbGVyPDwvU2l6ZSA2L1Jvb3QgMSAwIFI+PgpzdGFydHhyZWYKNDM0CiUlRU9G"
+  },
+  {
+   "id": 28,
+   "id_actividad": 55,
+   "nombre_archivo": "informe_actividad_55.pdf",
+   "formato": "pdf",
+   "tamano_kb": 1,
+   "ruta": "data:application/pdf;base64,JVBERi0xLjQKMSAwIG9iago8PC9UeXBlL0NhdGFsb2cvUGFnZXMgMiAwIFI+PgplbmRvYmoKMiAwIG9iago8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PgplbmRvYmoKMyAwIG9iago8PC9UeXBlL1BhZ2UvUGFyZW50IDIgMCBSL01lZGlhQm94WzAgMCA1OTUgODQyXS9Db250ZW50cyA0IDAgUi9SZXNvdXJjZXM8PC9Gb250PDwvRjEgNSAwIFI+Pj4+Pj4KZW5kb2JqCjQgMCBvYmoKPDwvTGVuZ3RoIDEwNj4+c3RyZWFtCkJUIC9GMSAxNiBUZiA2MCA3NjAgVGQgKEV2aWRlbmNpYSBkZSBkZW1vc3RyYWNpb24pIFRqIDAgLTMwIFRkIC9GMSAxMSBUZiAoQWN0aXZpZGFkIDU1IC0gMjAyNi0xMC0yNykgVGogRVQKZW5kc3RyZWFtCmVuZG9iago1IDAgb2JqCjw8L1R5cGUvRm9udC9TdWJ0eXBlL1R5cGUxL0Jhc2VGb250L0hlbHZldGljYT4+CmVuZG9iagp4cmVmCjAgNgowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAwMDkgMDAwMDAgbiAKMDAwMDAwMDA1NCAwMDAwMCBuIAowMDAwMDAwMTA1IDAwMDAwIG4gCjAwMDAwMDAyMTcgMDAwMDAgbiAKMDAwMDAwMDM3MSAwMDAwMCBuIAp0cmFpbGVyPDwvU2l6ZSA2L1Jvb3QgMSAwIFI+PgpzdGFydHhyZWYKNDM0CiUlRU9G"
+  },
+  {
+   "id": 29,
+   "id_actividad": 57,
+   "nombre_archivo": "informe_actividad_57.pdf",
+   "formato": "pdf",
+   "tamano_kb": 1,
+   "ruta": "data:application/pdf;base64,JVBERi0xLjQKMSAwIG9iago8PC9UeXBlL0NhdGFsb2cvUGFnZXMgMiAwIFI+PgplbmRvYmoKMiAwIG9iago8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PgplbmRvYmoKMyAwIG9iago8PC9UeXBlL1BhZ2UvUGFyZW50IDIgMCBSL01lZGlhQm94WzAgMCA1OTUgODQyXS9Db250ZW50cyA0IDAgUi9SZXNvdXJjZXM8PC9Gb250PDwvRjEgNSAwIFI+Pj4+Pj4KZW5kb2JqCjQgMCBvYmoKPDwvTGVuZ3RoIDEwNj4+c3RyZWFtCkJUIC9GMSAxNiBUZiA2MCA3NjAgVGQgKEV2aWRlbmNpYSBkZSBkZW1vc3RyYWNpb24pIFRqIDAgLTMwIFRkIC9GMSAxMSBUZiAoQWN0aXZpZGFkIDU3IC0gMjAyNi0xMS0wMikgVGogRVQKZW5kc3RyZWFtCmVuZG9iago1IDAgb2JqCjw8L1R5cGUvRm9udC9TdWJ0eXBlL1R5cGUxL0Jhc2VGb250L0hlbHZldGljYT4+CmVuZG9iagp4cmVmCjAgNgowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAwMDkgMDAwMDAgbiAKMDAwMDAwMDA1NCAwMDAwMCBuIAowMDAwMDAwMTA1IDAwMDAwIG4gCjAwMDAwMDAyMTcgMDAwMDAgbiAKMDAwMDAwMDM3MSAwMDAwMCBuIAp0cmFpbGVyPDwvU2l6ZSA2L1Jvb3QgMSAwIFI+PgpzdGFydHhyZWYKNDM0CiUlRU9G"
+  },
+  {
+   "id": 30,
+   "id_actividad": 59,
+   "nombre_archivo": "informe_actividad_59.pdf",
+   "formato": "pdf",
+   "tamano_kb": 1,
+   "ruta": "data:application/pdf;base64,JVBERi0xLjQKMSAwIG9iago8PC9UeXBlL0NhdGFsb2cvUGFnZXMgMiAwIFI+PgplbmRvYmoKMiAwIG9iago8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PgplbmRvYmoKMyAwIG9iago8PC9UeXBlL1BhZ2UvUGFyZW50IDIgMCBSL01lZGlhQm94WzAgMCA1OTUgODQyXS9Db250ZW50cyA0IDAgUi9SZXNvdXJjZXM8PC9Gb250PDwvRjEgNSAwIFI+Pj4+Pj4KZW5kb2JqCjQgMCBvYmoKPDwvTGVuZ3RoIDEwNj4+c3RyZWFtCkJUIC9GMSAxNiBUZiA2MCA3NjAgVGQgKEV2aWRlbmNpYSBkZSBkZW1vc3RyYWNpb24pIFRqIDAgLTMwIFRkIC9GMSAxMSBUZiAoQWN0aXZpZGFkIDU5IC0gMjAyNi0xMS0wOCkgVGogRVQKZW5kc3RyZWFtCmVuZG9iago1IDAgb2JqCjw8L1R5cGUvRm9udC9TdWJ0eXBlL1R5cGUxL0Jhc2VGb250L0hlbHZldGljYT4+CmVuZG9iagp4cmVmCjAgNgowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAwMDkgMDAwMDAgbiAKMDAwMDAwMDA1NCAwMDAwMCBuIAowMDAwMDAwMTA1IDAwMDAwIG4gCjAwMDAwMDAyMTcgMDAwMDAgbiAKMDAwMDAwMDM3MSAwMDAwMCBuIAp0cmFpbGVyPDwvU2l6ZSA2L1Jvb3QgMSAwIFI+PgpzdGFydHhyZWYKNDM0CiUlRU9G"
+  },
+  {
+   "id": 31,
+   "id_actividad": 61,
+   "nombre_archivo": "informe_actividad_61.pdf",
+   "formato": "pdf",
+   "tamano_kb": 1,
+   "ruta": "data:application/pdf;base64,JVBERi0xLjQKMSAwIG9iago8PC9UeXBlL0NhdGFsb2cvUGFnZXMgMiAwIFI+PgplbmRvYmoKMiAwIG9iago8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PgplbmRvYmoKMyAwIG9iago8PC9UeXBlL1BhZ2UvUGFyZW50IDIgMCBSL01lZGlhQm94WzAgMCA1OTUgODQyXS9Db250ZW50cyA0IDAgUi9SZXNvdXJjZXM8PC9Gb250PDwvRjEgNSAwIFI+Pj4+Pj4KZW5kb2JqCjQgMCBvYmoKPDwvTGVuZ3RoIDEwNj4+c3RyZWFtCkJUIC9GMSAxNiBUZiA2MCA3NjAgVGQgKEV2aWRlbmNpYSBkZSBkZW1vc3RyYWNpb24pIFRqIDAgLTMwIFRkIC9GMSAxMSBUZiAoQWN0aXZpZGFkIDYxIC0gMjAyNi0xMS0xNCkgVGogRVQKZW5kc3RyZWFtCmVuZG9iago1IDAgb2JqCjw8L1R5cGUvRm9udC9TdWJ0eXBlL1R5cGUxL0Jhc2VGb250L0hlbHZldGljYT4+CmVuZG9iagp4cmVmCjAgNgowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAwMDkgMDAwMDAgbiAKMDAwMDAwMDA1NCAwMDAwMCBuIAowMDAwMDAwMTA1IDAwMDAwIG4gCjAwMDAwMDAyMTcgMDAwMDAgbiAKMDAwMDAwMDM3MSAwMDAwMCBuIAp0cmFpbGVyPDwvU2l6ZSA2L1Jvb3QgMSAwIFI+PgpzdGFydHhyZWYKNDM0CiUlRU9G"
+  },
+  {
+   "id": 32,
+   "id_actividad": 63,
+   "nombre_archivo": "informe_actividad_63.pdf",
+   "formato": "pdf",
+   "tamano_kb": 1,
+   "ruta": "data:application/pdf;base64,JVBERi0xLjQKMSAwIG9iago8PC9UeXBlL0NhdGFsb2cvUGFnZXMgMiAwIFI+PgplbmRvYmoKMiAwIG9iago8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PgplbmRvYmoKMyAwIG9iago8PC9UeXBlL1BhZ2UvUGFyZW50IDIgMCBSL01lZGlhQm94WzAgMCA1OTUgODQyXS9Db250ZW50cyA0IDAgUi9SZXNvdXJjZXM8PC9Gb250PDwvRjEgNSAwIFI+Pj4+Pj4KZW5kb2JqCjQgMCBvYmoKPDwvTGVuZ3RoIDEwNj4+c3RyZWFtCkJUIC9GMSAxNiBUZiA2MCA3NjAgVGQgKEV2aWRlbmNpYSBkZSBkZW1vc3RyYWNpb24pIFRqIDAgLTMwIFRkIC9GMSAxMSBUZiAoQWN0aXZpZGFkIDYzIC0gMjAyNi0wOC0xMykgVGogRVQKZW5kc3RyZWFtCmVuZG9iago1IDAgb2JqCjw8L1R5cGUvRm9udC9TdWJ0eXBlL1R5cGUxL0Jhc2VGb250L0hlbHZldGljYT4+CmVuZG9iagp4cmVmCjAgNgowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAwMDkgMDAwMDAgbiAKMDAwMDAwMDA1NCAwMDAwMCBuIAowMDAwMDAwMTA1IDAwMDAwIG4gCjAwMDAwMDAyMTcgMDAwMDAgbiAKMDAwMDAwMDM3MSAwMDAwMCBuIAp0cmFpbGVyPDwvU2l6ZSA2L1Jvb3QgMSAwIFI+PgpzdGFydHhyZWYKNDM0CiUlRU9G"
+  },
+  {
+   "id": 33,
+   "id_actividad": 65,
+   "nombre_archivo": "informe_actividad_65.pdf",
+   "formato": "pdf",
+   "tamano_kb": 1,
+   "ruta": "data:application/pdf;base64,JVBERi0xLjQKMSAwIG9iago8PC9UeXBlL0NhdGFsb2cvUGFnZXMgMiAwIFI+PgplbmRvYmoKMiAwIG9iago8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PgplbmRvYmoKMyAwIG9iago8PC9UeXBlL1BhZ2UvUGFyZW50IDIgMCBSL01lZGlhQm94WzAgMCA1OTUgODQyXS9Db250ZW50cyA0IDAgUi9SZXNvdXJjZXM8PC9Gb250PDwvRjEgNSAwIFI+Pj4+Pj4KZW5kb2JqCjQgMCBvYmoKPDwvTGVuZ3RoIDEwNj4+c3RyZWFtCkJUIC9GMSAxNiBUZiA2MCA3NjAgVGQgKEV2aWRlbmNpYSBkZSBkZW1vc3RyYWNpb24pIFRqIDAgLTMwIFRkIC9GMSAxMSBUZiAoQWN0aXZpZGFkIDY1IC0gMjAyNi0wOC0xOSkgVGogRVQKZW5kc3RyZWFtCmVuZG9iago1IDAgb2JqCjw8L1R5cGUvRm9udC9TdWJ0eXBlL1R5cGUxL0Jhc2VGb250L0hlbHZldGljYT4+CmVuZG9iagp4cmVmCjAgNgowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAwMDkgMDAwMDAgbiAKMDAwMDAwMDA1NCAwMDAwMCBuIAowMDAwMDAwMTA1IDAwMDAwIG4gCjAwMDAwMDAyMTcgMDAwMDAgbiAKMDAwMDAwMDM3MSAwMDAwMCBuIAp0cmFpbGVyPDwvU2l6ZSA2L1Jvb3QgMSAwIFI+PgpzdGFydHhyZWYKNDM0CiUlRU9G"
+  },
+  {
+   "id": 34,
+   "id_actividad": 67,
+   "nombre_archivo": "informe_actividad_67.pdf",
+   "formato": "pdf",
+   "tamano_kb": 1,
+   "ruta": "data:application/pdf;base64,JVBERi0xLjQKMSAwIG9iago8PC9UeXBlL0NhdGFsb2cvUGFnZXMgMiAwIFI+PgplbmRvYmoKMiAwIG9iago8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PgplbmRvYmoKMyAwIG9iago8PC9UeXBlL1BhZ2UvUGFyZW50IDIgMCBSL01lZGlhQm94WzAgMCA1OTUgODQyXS9Db250ZW50cyA0IDAgUi9SZXNvdXJjZXM8PC9Gb250PDwvRjEgNSAwIFI+Pj4+Pj4KZW5kb2JqCjQgMCBvYmoKPDwvTGVuZ3RoIDEwNj4+c3RyZWFtCkJUIC9GMSAxNiBUZiA2MCA3NjAgVGQgKEV2aWRlbmNpYSBkZSBkZW1vc3RyYWNpb24pIFRqIDAgLTMwIFRkIC9GMSAxMSBUZiAoQWN0aXZpZGFkIDY3IC0gMjAyNi0wOC0yNSkgVGogRVQKZW5kc3RyZWFtCmVuZG9iago1IDAgb2JqCjw8L1R5cGUvRm9udC9TdWJ0eXBlL1R5cGUxL0Jhc2VGb250L0hlbHZldGljYT4+CmVuZG9iagp4cmVmCjAgNgowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAwMDkgMDAwMDAgbiAKMDAwMDAwMDA1NCAwMDAwMCBuIAowMDAwMDAwMTA1IDAwMDAwIG4gCjAwMDAwMDAyMTcgMDAwMDAgbiAKMDAwMDAwMDM3MSAwMDAwMCBuIAp0cmFpbGVyPDwvU2l6ZSA2L1Jvb3QgMSAwIFI+PgpzdGFydHhyZWYKNDM0CiUlRU9G"
+  },
+  {
+   "id": 35,
+   "id_actividad": 69,
+   "nombre_archivo": "informe_actividad_69.pdf",
+   "formato": "pdf",
+   "tamano_kb": 1,
+   "ruta": "data:application/pdf;base64,JVBERi0xLjQKMSAwIG9iago8PC9UeXBlL0NhdGFsb2cvUGFnZXMgMiAwIFI+PgplbmRvYmoKMiAwIG9iago8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PgplbmRvYmoKMyAwIG9iago8PC9UeXBlL1BhZ2UvUGFyZW50IDIgMCBSL01lZGlhQm94WzAgMCA1OTUgODQyXS9Db250ZW50cyA0IDAgUi9SZXNvdXJjZXM8PC9Gb250PDwvRjEgNSAwIFI+Pj4+Pj4KZW5kb2JqCjQgMCBvYmoKPDwvTGVuZ3RoIDEwNj4+c3RyZWFtCkJUIC9GMSAxNiBUZiA2MCA3NjAgVGQgKEV2aWRlbmNpYSBkZSBkZW1vc3RyYWNpb24pIFRqIDAgLTMwIFRkIC9GMSAxMSBUZiAoQWN0aXZpZGFkIDY5IC0gMjAyNi0wOC0zMSkgVGogRVQKZW5kc3RyZWFtCmVuZG9iago1IDAgb2JqCjw8L1R5cGUvRm9udC9TdWJ0eXBlL1R5cGUxL0Jhc2VGb250L0hlbHZldGljYT4+CmVuZG9iagp4cmVmCjAgNgowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAwMDkgMDAwMDAgbiAKMDAwMDAwMDA1NCAwMDAwMCBuIAowMDAwMDAwMTA1IDAwMDAwIG4gCjAwMDAwMDAyMTcgMDAwMDAgbiAKMDAwMDAwMDM3MSAwMDAwMCBuIAp0cmFpbGVyPDwvU2l6ZSA2L1Jvb3QgMSAwIFI+PgpzdGFydHhyZWYKNDM0CiUlRU9G"
+  },
+  {
+   "id": 36,
+   "id_actividad": 71,
+   "nombre_archivo": "informe_actividad_71.pdf",
+   "formato": "pdf",
+   "tamano_kb": 1,
+   "ruta": "data:application/pdf;base64,JVBERi0xLjQKMSAwIG9iago8PC9UeXBlL0NhdGFsb2cvUGFnZXMgMiAwIFI+PgplbmRvYmoKMiAwIG9iago8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PgplbmRvYmoKMyAwIG9iago8PC9UeXBlL1BhZ2UvUGFyZW50IDIgMCBSL01lZGlhQm94WzAgMCA1OTUgODQyXS9Db250ZW50cyA0IDAgUi9SZXNvdXJjZXM8PC9Gb250PDwvRjEgNSAwIFI+Pj4+Pj4KZW5kb2JqCjQgMCBvYmoKPDwvTGVuZ3RoIDEwNj4+c3RyZWFtCkJUIC9GMSAxNiBUZiA2MCA3NjAgVGQgKEV2aWRlbmNpYSBkZSBkZW1vc3RyYWNpb24pIFRqIDAgLTMwIFRkIC9GMSAxMSBUZiAoQWN0aXZpZGFkIDcxIC0gMjAyNi0wOS0wNikgVGogRVQKZW5kc3RyZWFtCmVuZG9iago1IDAgb2JqCjw8L1R5cGUvRm9udC9TdWJ0eXBlL1R5cGUxL0Jhc2VGb250L0hlbHZldGljYT4+CmVuZG9iagp4cmVmCjAgNgowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAwMDkgMDAwMDAgbiAKMDAwMDAwMDA1NCAwMDAwMCBuIAowMDAwMDAwMTA1IDAwMDAwIG4gCjAwMDAwMDAyMTcgMDAwMDAgbiAKMDAwMDAwMDM3MSAwMDAwMCBuIAp0cmFpbGVyPDwvU2l6ZSA2L1Jvb3QgMSAwIFI+PgpzdGFydHhyZWYKNDM0CiUlRU9G"
+  },
+  {
+   "id": 37,
+   "id_actividad": 73,
+   "nombre_archivo": "informe_actividad_73.pdf",
+   "formato": "pdf",
+   "tamano_kb": 1,
+   "ruta": "data:application/pdf;base64,JVBERi0xLjQKMSAwIG9iago8PC9UeXBlL0NhdGFsb2cvUGFnZXMgMiAwIFI+PgplbmRvYmoKMiAwIG9iago8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PgplbmRvYmoKMyAwIG9iago8PC9UeXBlL1BhZ2UvUGFyZW50IDIgMCBSL01lZGlhQm94WzAgMCA1OTUgODQyXS9Db250ZW50cyA0IDAgUi9SZXNvdXJjZXM8PC9Gb250PDwvRjEgNSAwIFI+Pj4+Pj4KZW5kb2JqCjQgMCBvYmoKPDwvTGVuZ3RoIDEwNj4+c3RyZWFtCkJUIC9GMSAxNiBUZiA2MCA3NjAgVGQgKEV2aWRlbmNpYSBkZSBkZW1vc3RyYWNpb24pIFRqIDAgLTMwIFRkIC9GMSAxMSBUZiAoQWN0aXZpZGFkIDczIC0gMjAyNi0wOS0xMikgVGogRVQKZW5kc3RyZWFtCmVuZG9iago1IDAgb2JqCjw8L1R5cGUvRm9udC9TdWJ0eXBlL1R5cGUxL0Jhc2VGb250L0hlbHZldGljYT4+CmVuZG9iagp4cmVmCjAgNgowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAwMDkgMDAwMDAgbiAKMDAwMDAwMDA1NCAwMDAwMCBuIAowMDAwMDAwMTA1IDAwMDAwIG4gCjAwMDAwMDAyMTcgMDAwMDAgbiAKMDAwMDAwMDM3MSAwMDAwMCBuIAp0cmFpbGVyPDwvU2l6ZSA2L1Jvb3QgMSAwIFI+PgpzdGFydHhyZWYKNDM0CiUlRU9G"
+  },
+  {
+   "id": 38,
+   "id_actividad": 75,
+   "nombre_archivo": "informe_actividad_75.pdf",
+   "formato": "pdf",
+   "tamano_kb": 1,
+   "ruta": "data:application/pdf;base64,JVBERi0xLjQKMSAwIG9iago8PC9UeXBlL0NhdGFsb2cvUGFnZXMgMiAwIFI+PgplbmRvYmoKMiAwIG9iago8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PgplbmRvYmoKMyAwIG9iago8PC9UeXBlL1BhZ2UvUGFyZW50IDIgMCBSL01lZGlhQm94WzAgMCA1OTUgODQyXS9Db250ZW50cyA0IDAgUi9SZXNvdXJjZXM8PC9Gb250PDwvRjEgNSAwIFI+Pj4+Pj4KZW5kb2JqCjQgMCBvYmoKPDwvTGVuZ3RoIDEwNj4+c3RyZWFtCkJUIC9GMSAxNiBUZiA2MCA3NjAgVGQgKEV2aWRlbmNpYSBkZSBkZW1vc3RyYWNpb24pIFRqIDAgLTMwIFRkIC9GMSAxMSBUZiAoQWN0aXZpZGFkIDc1IC0gMjAyNi0wOS0xOCkgVGogRVQKZW5kc3RyZWFtCmVuZG9iago1IDAgb2JqCjw8L1R5cGUvRm9udC9TdWJ0eXBlL1R5cGUxL0Jhc2VGb250L0hlbHZldGljYT4+CmVuZG9iagp4cmVmCjAgNgowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAwMDkgMDAwMDAgbiAKMDAwMDAwMDA1NCAwMDAwMCBuIAowMDAwMDAwMTA1IDAwMDAwIG4gCjAwMDAwMDAyMTcgMDAwMDAgbiAKMDAwMDAwMDM3MSAwMDAwMCBuIAp0cmFpbGVyPDwvU2l6ZSA2L1Jvb3QgMSAwIFI+PgpzdGFydHhyZWYKNDM0CiUlRU9G"
+  },
+  {
+   "id": 39,
+   "id_actividad": 77,
+   "nombre_archivo": "informe_actividad_77.pdf",
+   "formato": "pdf",
+   "tamano_kb": 1,
+   "ruta": "data:application/pdf;base64,JVBERi0xLjQKMSAwIG9iago8PC9UeXBlL0NhdGFsb2cvUGFnZXMgMiAwIFI+PgplbmRvYmoKMiAwIG9iago8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PgplbmRvYmoKMyAwIG9iago8PC9UeXBlL1BhZ2UvUGFyZW50IDIgMCBSL01lZGlhQm94WzAgMCA1OTUgODQyXS9Db250ZW50cyA0IDAgUi9SZXNvdXJjZXM8PC9Gb250PDwvRjEgNSAwIFI+Pj4+Pj4KZW5kb2JqCjQgMCBvYmoKPDwvTGVuZ3RoIDEwNj4+c3RyZWFtCkJUIC9GMSAxNiBUZiA2MCA3NjAgVGQgKEV2aWRlbmNpYSBkZSBkZW1vc3RyYWNpb24pIFRqIDAgLTMwIFRkIC9GMSAxMSBUZiAoQWN0aXZpZGFkIDc3IC0gMjAyNi0wOS0yNCkgVGogRVQKZW5kc3RyZWFtCmVuZG9iago1IDAgb2JqCjw8L1R5cGUvRm9udC9TdWJ0eXBlL1R5cGUxL0Jhc2VGb250L0hlbHZldGljYT4+CmVuZG9iagp4cmVmCjAgNgowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAwMDkgMDAwMDAgbiAKMDAwMDAwMDA1NCAwMDAwMCBuIAowMDAwMDAwMTA1IDAwMDAwIG4gCjAwMDAwMDAyMTcgMDAwMDAgbiAKMDAwMDAwMDM3MSAwMDAwMCBuIAp0cmFpbGVyPDwvU2l6ZSA2L1Jvb3QgMSAwIFI+PgpzdGFydHhyZWYKNDM0CiUlRU9G"
+  },
+  {
+   "id": 40,
+   "id_actividad": 79,
+   "nombre_archivo": "informe_actividad_79.pdf",
+   "formato": "pdf",
+   "tamano_kb": 1,
+   "ruta": "data:application/pdf;base64,JVBERi0xLjQKMSAwIG9iago8PC9UeXBlL0NhdGFsb2cvUGFnZXMgMiAwIFI+PgplbmRvYmoKMiAwIG9iago8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PgplbmRvYmoKMyAwIG9iago8PC9UeXBlL1BhZ2UvUGFyZW50IDIgMCBSL01lZGlhQm94WzAgMCA1OTUgODQyXS9Db250ZW50cyA0IDAgUi9SZXNvdXJjZXM8PC9Gb250PDwvRjEgNSAwIFI+Pj4+Pj4KZW5kb2JqCjQgMCBvYmoKPDwvTGVuZ3RoIDEwNj4+c3RyZWFtCkJUIC9GMSAxNiBUZiA2MCA3NjAgVGQgKEV2aWRlbmNpYSBkZSBkZW1vc3RyYWNpb24pIFRqIDAgLTMwIFRkIC9GMSAxMSBUZiAoQWN0aXZpZGFkIDc5IC0gMjAyNi0wOS0zMCkgVGogRVQKZW5kc3RyZWFtCmVuZG9iago1IDAgb2JqCjw8L1R5cGUvRm9udC9TdWJ0eXBlL1R5cGUxL0Jhc2VGb250L0hlbHZldGljYT4+CmVuZG9iagp4cmVmCjAgNgowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAwMDkgMDAwMDAgbiAKMDAwMDAwMDA1NCAwMDAwMCBuIAowMDAwMDAwMTA1IDAwMDAwIG4gCjAwMDAwMDAyMTcgMDAwMDAgbiAKMDAwMDAwMDM3MSAwMDAwMCBuIAp0cmFpbGVyPDwvU2l6ZSA2L1Jvb3QgMSAwIFI+PgpzdGFydHhyZWYKNDM0CiUlRU9G"
+  },
+  {
+   "id": 41,
+   "id_actividad": 81,
+   "nombre_archivo": "informe_actividad_81.pdf",
+   "formato": "pdf",
+   "tamano_kb": 1,
+   "ruta": "data:application/pdf;base64,JVBERi0xLjQKMSAwIG9iago8PC9UeXBlL0NhdGFsb2cvUGFnZXMgMiAwIFI+PgplbmRvYmoKMiAwIG9iago8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PgplbmRvYmoKMyAwIG9iago8PC9UeXBlL1BhZ2UvUGFyZW50IDIgMCBSL01lZGlhQm94WzAgMCA1OTUgODQyXS9Db250ZW50cyA0IDAgUi9SZXNvdXJjZXM8PC9Gb250PDwvRjEgNSAwIFI+Pj4+Pj4KZW5kb2JqCjQgMCBvYmoKPDwvTGVuZ3RoIDEwNj4+c3RyZWFtCkJUIC9GMSAxNiBUZiA2MCA3NjAgVGQgKEV2aWRlbmNpYSBkZSBkZW1vc3RyYWNpb24pIFRqIDAgLTMwIFRkIC9GMSAxMSBUZiAoQWN0aXZpZGFkIDgxIC0gMjAyNi0xMC0wNikgVGogRVQKZW5kc3RyZWFtCmVuZG9iago1IDAgb2JqCjw8L1R5cGUvRm9udC9TdWJ0eXBlL1R5cGUxL0Jhc2VGb250L0hlbHZldGljYT4+CmVuZG9iagp4cmVmCjAgNgowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAwMDkgMDAwMDAgbiAKMDAwMDAwMDA1NCAwMDAwMCBuIAowMDAwMDAwMTA1IDAwMDAwIG4gCjAwMDAwMDAyMTcgMDAwMDAgbiAKMDAwMDAwMDM3MSAwMDAwMCBuIAp0cmFpbGVyPDwvU2l6ZSA2L1Jvb3QgMSAwIFI+PgpzdGFydHhyZWYKNDM0CiUlRU9G"
+  },
+  {
+   "id": 42,
+   "id_actividad": 83,
+   "nombre_archivo": "informe_actividad_83.pdf",
+   "formato": "pdf",
+   "tamano_kb": 1,
+   "ruta": "data:application/pdf;base64,JVBERi0xLjQKMSAwIG9iago8PC9UeXBlL0NhdGFsb2cvUGFnZXMgMiAwIFI+PgplbmRvYmoKMiAwIG9iago8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PgplbmRvYmoKMyAwIG9iago8PC9UeXBlL1BhZ2UvUGFyZW50IDIgMCBSL01lZGlhQm94WzAgMCA1OTUgODQyXS9Db250ZW50cyA0IDAgUi9SZXNvdXJjZXM8PC9Gb250PDwvRjEgNSAwIFI+Pj4+Pj4KZW5kb2JqCjQgMCBvYmoKPDwvTGVuZ3RoIDEwNj4+c3RyZWFtCkJUIC9GMSAxNiBUZiA2MCA3NjAgVGQgKEV2aWRlbmNpYSBkZSBkZW1vc3RyYWNpb24pIFRqIDAgLTMwIFRkIC9GMSAxMSBUZiAoQWN0aXZpZGFkIDgzIC0gMjAyNi0wOC0xMykgVGogRVQKZW5kc3RyZWFtCmVuZG9iago1IDAgb2JqCjw8L1R5cGUvRm9udC9TdWJ0eXBlL1R5cGUxL0Jhc2VGb250L0hlbHZldGljYT4+CmVuZG9iagp4cmVmCjAgNgowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAwMDkgMDAwMDAgbiAKMDAwMDAwMDA1NCAwMDAwMCBuIAowMDAwMDAwMTA1IDAwMDAwIG4gCjAwMDAwMDAyMTcgMDAwMDAgbiAKMDAwMDAwMDM3MSAwMDAwMCBuIAp0cmFpbGVyPDwvU2l6ZSA2L1Jvb3QgMSAwIFI+PgpzdGFydHhyZWYKNDM0CiUlRU9G"
+  },
+  {
+   "id": 43,
+   "id_actividad": 85,
+   "nombre_archivo": "informe_actividad_85.pdf",
+   "formato": "pdf",
+   "tamano_kb": 1,
+   "ruta": "data:application/pdf;base64,JVBERi0xLjQKMSAwIG9iago8PC9UeXBlL0NhdGFsb2cvUGFnZXMgMiAwIFI+PgplbmRvYmoKMiAwIG9iago8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PgplbmRvYmoKMyAwIG9iago8PC9UeXBlL1BhZ2UvUGFyZW50IDIgMCBSL01lZGlhQm94WzAgMCA1OTUgODQyXS9Db250ZW50cyA0IDAgUi9SZXNvdXJjZXM8PC9Gb250PDwvRjEgNSAwIFI+Pj4+Pj4KZW5kb2JqCjQgMCBvYmoKPDwvTGVuZ3RoIDEwNj4+c3RyZWFtCkJUIC9GMSAxNiBUZiA2MCA3NjAgVGQgKEV2aWRlbmNpYSBkZSBkZW1vc3RyYWNpb24pIFRqIDAgLTMwIFRkIC9GMSAxMSBUZiAoQWN0aXZpZGFkIDg1IC0gMjAyNi0wOC0xOSkgVGogRVQKZW5kc3RyZWFtCmVuZG9iago1IDAgb2JqCjw8L1R5cGUvRm9udC9TdWJ0eXBlL1R5cGUxL0Jhc2VGb250L0hlbHZldGljYT4+CmVuZG9iagp4cmVmCjAgNgowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAwMDkgMDAwMDAgbiAKMDAwMDAwMDA1NCAwMDAwMCBuIAowMDAwMDAwMTA1IDAwMDAwIG4gCjAwMDAwMDAyMTcgMDAwMDAgbiAKMDAwMDAwMDM3MSAwMDAwMCBuIAp0cmFpbGVyPDwvU2l6ZSA2L1Jvb3QgMSAwIFI+PgpzdGFydHhyZWYKNDM0CiUlRU9G"
+  },
+  {
+   "id": 44,
+   "id_actividad": 87,
+   "nombre_archivo": "informe_actividad_87.pdf",
+   "formato": "pdf",
+   "tamano_kb": 1,
+   "ruta": "data:application/pdf;base64,JVBERi0xLjQKMSAwIG9iago8PC9UeXBlL0NhdGFsb2cvUGFnZXMgMiAwIFI+PgplbmRvYmoKMiAwIG9iago8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PgplbmRvYmoKMyAwIG9iago8PC9UeXBlL1BhZ2UvUGFyZW50IDIgMCBSL01lZGlhQm94WzAgMCA1OTUgODQyXS9Db250ZW50cyA0IDAgUi9SZXNvdXJjZXM8PC9Gb250PDwvRjEgNSAwIFI+Pj4+Pj4KZW5kb2JqCjQgMCBvYmoKPDwvTGVuZ3RoIDEwNj4+c3RyZWFtCkJUIC9GMSAxNiBUZiA2MCA3NjAgVGQgKEV2aWRlbmNpYSBkZSBkZW1vc3RyYWNpb24pIFRqIDAgLTMwIFRkIC9GMSAxMSBUZiAoQWN0aXZpZGFkIDg3IC0gMjAyNi0wOC0yNSkgVGogRVQKZW5kc3RyZWFtCmVuZG9iago1IDAgb2JqCjw8L1R5cGUvRm9udC9TdWJ0eXBlL1R5cGUxL0Jhc2VGb250L0hlbHZldGljYT4+CmVuZG9iagp4cmVmCjAgNgowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAwMDkgMDAwMDAgbiAKMDAwMDAwMDA1NCAwMDAwMCBuIAowMDAwMDAwMTA1IDAwMDAwIG4gCjAwMDAwMDAyMTcgMDAwMDAgbiAKMDAwMDAwMDM3MSAwMDAwMCBuIAp0cmFpbGVyPDwvU2l6ZSA2L1Jvb3QgMSAwIFI+PgpzdGFydHhyZWYKNDM0CiUlRU9G"
+  },
+  {
+   "id": 45,
+   "id_actividad": 89,
+   "nombre_archivo": "informe_actividad_89.pdf",
+   "formato": "pdf",
+   "tamano_kb": 1,
+   "ruta": "data:application/pdf;base64,JVBERi0xLjQKMSAwIG9iago8PC9UeXBlL0NhdGFsb2cvUGFnZXMgMiAwIFI+PgplbmRvYmoKMiAwIG9iago8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PgplbmRvYmoKMyAwIG9iago8PC9UeXBlL1BhZ2UvUGFyZW50IDIgMCBSL01lZGlhQm94WzAgMCA1OTUgODQyXS9Db250ZW50cyA0IDAgUi9SZXNvdXJjZXM8PC9Gb250PDwvRjEgNSAwIFI+Pj4+Pj4KZW5kb2JqCjQgMCBvYmoKPDwvTGVuZ3RoIDEwNj4+c3RyZWFtCkJUIC9GMSAxNiBUZiA2MCA3NjAgVGQgKEV2aWRlbmNpYSBkZSBkZW1vc3RyYWNpb24pIFRqIDAgLTMwIFRkIC9GMSAxMSBUZiAoQWN0aXZpZGFkIDg5IC0gMjAyNi0wOC0zMSkgVGogRVQKZW5kc3RyZWFtCmVuZG9iago1IDAgb2JqCjw8L1R5cGUvRm9udC9TdWJ0eXBlL1R5cGUxL0Jhc2VGb250L0hlbHZldGljYT4+CmVuZG9iagp4cmVmCjAgNgowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAwMDkgMDAwMDAgbiAKMDAwMDAwMDA1NCAwMDAwMCBuIAowMDAwMDAwMTA1IDAwMDAwIG4gCjAwMDAwMDAyMTcgMDAwMDAgbiAKMDAwMDAwMDM3MSAwMDAwMCBuIAp0cmFpbGVyPDwvU2l6ZSA2L1Jvb3QgMSAwIFI+PgpzdGFydHhyZWYKNDM0CiUlRU9G"
+  },
+  {
+   "id": 46,
+   "id_actividad": 91,
+   "nombre_archivo": "informe_actividad_91.pdf",
+   "formato": "pdf",
+   "tamano_kb": 1,
+   "ruta": "data:application/pdf;base64,JVBERi0xLjQKMSAwIG9iago8PC9UeXBlL0NhdGFsb2cvUGFnZXMgMiAwIFI+PgplbmRvYmoKMiAwIG9iago8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PgplbmRvYmoKMyAwIG9iago8PC9UeXBlL1BhZ2UvUGFyZW50IDIgMCBSL01lZGlhQm94WzAgMCA1OTUgODQyXS9Db250ZW50cyA0IDAgUi9SZXNvdXJjZXM8PC9Gb250PDwvRjEgNSAwIFI+Pj4+Pj4KZW5kb2JqCjQgMCBvYmoKPDwvTGVuZ3RoIDEwNj4+c3RyZWFtCkJUIC9GMSAxNiBUZiA2MCA3NjAgVGQgKEV2aWRlbmNpYSBkZSBkZW1vc3RyYWNpb24pIFRqIDAgLTMwIFRkIC9GMSAxMSBUZiAoQWN0aXZpZGFkIDkxIC0gMjAyNi0wOS0wNikgVGogRVQKZW5kc3RyZWFtCmVuZG9iago1IDAgb2JqCjw8L1R5cGUvRm9udC9TdWJ0eXBlL1R5cGUxL0Jhc2VGb250L0hlbHZldGljYT4+CmVuZG9iagp4cmVmCjAgNgowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAwMDkgMDAwMDAgbiAKMDAwMDAwMDA1NCAwMDAwMCBuIAowMDAwMDAwMTA1IDAwMDAwIG4gCjAwMDAwMDAyMTcgMDAwMDAgbiAKMDAwMDAwMDM3MSAwMDAwMCBuIAp0cmFpbGVyPDwvU2l6ZSA2L1Jvb3QgMSAwIFI+PgpzdGFydHhyZWYKNDM0CiUlRU9G"
+  },
+  {
+   "id": 47,
+   "id_actividad": 93,
+   "nombre_archivo": "informe_actividad_93.pdf",
+   "formato": "pdf",
+   "tamano_kb": 1,
+   "ruta": "data:application/pdf;base64,JVBERi0xLjQKMSAwIG9iago8PC9UeXBlL0NhdGFsb2cvUGFnZXMgMiAwIFI+PgplbmRvYmoKMiAwIG9iago8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PgplbmRvYmoKMyAwIG9iago8PC9UeXBlL1BhZ2UvUGFyZW50IDIgMCBSL01lZGlhQm94WzAgMCA1OTUgODQyXS9Db250ZW50cyA0IDAgUi9SZXNvdXJjZXM8PC9Gb250PDwvRjEgNSAwIFI+Pj4+Pj4KZW5kb2JqCjQgMCBvYmoKPDwvTGVuZ3RoIDEwNj4+c3RyZWFtCkJUIC9GMSAxNiBUZiA2MCA3NjAgVGQgKEV2aWRlbmNpYSBkZSBkZW1vc3RyYWNpb24pIFRqIDAgLTMwIFRkIC9GMSAxMSBUZiAoQWN0aXZpZGFkIDkzIC0gMjAyNi0wOS0xMikgVGogRVQKZW5kc3RyZWFtCmVuZG9iago1IDAgb2JqCjw8L1R5cGUvRm9udC9TdWJ0eXBlL1R5cGUxL0Jhc2VGb250L0hlbHZldGljYT4+CmVuZG9iagp4cmVmCjAgNgowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAwMDkgMDAwMDAgbiAKMDAwMDAwMDA1NCAwMDAwMCBuIAowMDAwMDAwMTA1IDAwMDAwIG4gCjAwMDAwMDAyMTcgMDAwMDAgbiAKMDAwMDAwMDM3MSAwMDAwMCBuIAp0cmFpbGVyPDwvU2l6ZSA2L1Jvb3QgMSAwIFI+PgpzdGFydHhyZWYKNDM0CiUlRU9G"
+  },
+  {
+   "id": 48,
+   "id_actividad": 95,
+   "nombre_archivo": "informe_actividad_95.pdf",
+   "formato": "pdf",
+   "tamano_kb": 1,
+   "ruta": "data:application/pdf;base64,JVBERi0xLjQKMSAwIG9iago8PC9UeXBlL0NhdGFsb2cvUGFnZXMgMiAwIFI+PgplbmRvYmoKMiAwIG9iago8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PgplbmRvYmoKMyAwIG9iago8PC9UeXBlL1BhZ2UvUGFyZW50IDIgMCBSL01lZGlhQm94WzAgMCA1OTUgODQyXS9Db250ZW50cyA0IDAgUi9SZXNvdXJjZXM8PC9Gb250PDwvRjEgNSAwIFI+Pj4+Pj4KZW5kb2JqCjQgMCBvYmoKPDwvTGVuZ3RoIDEwNj4+c3RyZWFtCkJUIC9GMSAxNiBUZiA2MCA3NjAgVGQgKEV2aWRlbmNpYSBkZSBkZW1vc3RyYWNpb24pIFRqIDAgLTMwIFRkIC9GMSAxMSBUZiAoQWN0aXZpZGFkIDk1IC0gMjAyNi0wOS0xOCkgVGogRVQKZW5kc3RyZWFtCmVuZG9iago1IDAgb2JqCjw8L1R5cGUvRm9udC9TdWJ0eXBlL1R5cGUxL0Jhc2VGb250L0hlbHZldGljYT4+CmVuZG9iagp4cmVmCjAgNgowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAwMDkgMDAwMDAgbiAKMDAwMDAwMDA1NCAwMDAwMCBuIAowMDAwMDAwMTA1IDAwMDAwIG4gCjAwMDAwMDAyMTcgMDAwMDAgbiAKMDAwMDAwMDM3MSAwMDAwMCBuIAp0cmFpbGVyPDwvU2l6ZSA2L1Jvb3QgMSAwIFI+PgpzdGFydHhyZWYKNDM0CiUlRU9G"
+  },
+  {
+   "id": 49,
+   "id_actividad": 97,
+   "nombre_archivo": "informe_actividad_97.pdf",
+   "formato": "pdf",
+   "tamano_kb": 1,
+   "ruta": "data:application/pdf;base64,JVBERi0xLjQKMSAwIG9iago8PC9UeXBlL0NhdGFsb2cvUGFnZXMgMiAwIFI+PgplbmRvYmoKMiAwIG9iago8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PgplbmRvYmoKMyAwIG9iago8PC9UeXBlL1BhZ2UvUGFyZW50IDIgMCBSL01lZGlhQm94WzAgMCA1OTUgODQyXS9Db250ZW50cyA0IDAgUi9SZXNvdXJjZXM8PC9Gb250PDwvRjEgNSAwIFI+Pj4+Pj4KZW5kb2JqCjQgMCBvYmoKPDwvTGVuZ3RoIDEwNj4+c3RyZWFtCkJUIC9GMSAxNiBUZiA2MCA3NjAgVGQgKEV2aWRlbmNpYSBkZSBkZW1vc3RyYWNpb24pIFRqIDAgLTMwIFRkIC9GMSAxMSBUZiAoQWN0aXZpZGFkIDk3IC0gMjAyNi0wOS0yNCkgVGogRVQKZW5kc3RyZWFtCmVuZG9iago1IDAgb2JqCjw8L1R5cGUvRm9udC9TdWJ0eXBlL1R5cGUxL0Jhc2VGb250L0hlbHZldGljYT4+CmVuZG9iagp4cmVmCjAgNgowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAwMDkgMDAwMDAgbiAKMDAwMDAwMDA1NCAwMDAwMCBuIAowMDAwMDAwMTA1IDAwMDAwIG4gCjAwMDAwMDAyMTcgMDAwMDAgbiAKMDAwMDAwMDM3MSAwMDAwMCBuIAp0cmFpbGVyPDwvU2l6ZSA2L1Jvb3QgMSAwIFI+PgpzdGFydHhyZWYKNDM0CiUlRU9G"
+  },
+  {
+   "id": 50,
+   "id_actividad": 99,
+   "nombre_archivo": "informe_actividad_99.pdf",
+   "formato": "pdf",
+   "tamano_kb": 1,
+   "ruta": "data:application/pdf;base64,JVBERi0xLjQKMSAwIG9iago8PC9UeXBlL0NhdGFsb2cvUGFnZXMgMiAwIFI+PgplbmRvYmoKMiAwIG9iago8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PgplbmRvYmoKMyAwIG9iago8PC9UeXBlL1BhZ2UvUGFyZW50IDIgMCBSL01lZGlhQm94WzAgMCA1OTUgODQyXS9Db250ZW50cyA0IDAgUi9SZXNvdXJjZXM8PC9Gb250PDwvRjEgNSAwIFI+Pj4+Pj4KZW5kb2JqCjQgMCBvYmoKPDwvTGVuZ3RoIDEwNj4+c3RyZWFtCkJUIC9GMSAxNiBUZiA2MCA3NjAgVGQgKEV2aWRlbmNpYSBkZSBkZW1vc3RyYWNpb24pIFRqIDAgLTMwIFRkIC9GMSAxMSBUZiAoQWN0aXZpZGFkIDk5IC0gMjAyNi0wOS0zMCkgVGogRVQKZW5kc3RyZWFtCmVuZG9iago1IDAgb2JqCjw8L1R5cGUvRm9udC9TdWJ0eXBlL1R5cGUxL0Jhc2VGb250L0hlbHZldGljYT4+CmVuZG9iagp4cmVmCjAgNgowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAwMDkgMDAwMDAgbiAKMDAwMDAwMDA1NCAwMDAwMCBuIAowMDAwMDAwMTA1IDAwMDAwIG4gCjAwMDAwMDAyMTcgMDAwMDAgbiAKMDAwMDAwMDM3MSAwMDAwMCBuIAp0cmFpbGVyPDwvU2l6ZSA2L1Jvb3QgMSAwIFI+PgpzdGFydHhyZWYKNDM0CiUlRU9G"
+  },
+  {
+   "id": 51,
+   "id_actividad": 101,
+   "nombre_archivo": "informe_actividad_101.pdf",
+   "formato": "pdf",
+   "tamano_kb": 1,
+   "ruta": "data:application/pdf;base64,JVBERi0xLjQKMSAwIG9iago8PC9UeXBlL0NhdGFsb2cvUGFnZXMgMiAwIFI+PgplbmRvYmoKMiAwIG9iago8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PgplbmRvYmoKMyAwIG9iago8PC9UeXBlL1BhZ2UvUGFyZW50IDIgMCBSL01lZGlhQm94WzAgMCA1OTUgODQyXS9Db250ZW50cyA0IDAgUi9SZXNvdXJjZXM8PC9Gb250PDwvRjEgNSAwIFI+Pj4+Pj4KZW5kb2JqCjQgMCBvYmoKPDwvTGVuZ3RoIDEwNz4+c3RyZWFtCkJUIC9GMSAxNiBUZiA2MCA3NjAgVGQgKEV2aWRlbmNpYSBkZSBkZW1vc3RyYWNpb24pIFRqIDAgLTMwIFRkIC9GMSAxMSBUZiAoQWN0aXZpZGFkIDEwMSAtIDIwMjYtMTAtMDYpIFRqIEVUCmVuZHN0cmVhbQplbmRvYmoKNSAwIG9iago8PC9UeXBlL0ZvbnQvU3VidHlwZS9UeXBlMS9CYXNlRm9udC9IZWx2ZXRpY2E+PgplbmRvYmoKeHJlZgowIDYKMDAwMDAwMDAwMCA2NTUzNSBmIAowMDAwMDAwMDA5IDAwMDAwIG4gCjAwMDAwMDAwNTQgMDAwMDAgbiAKMDAwMDAwMDEwNSAwMDAwMCBuIAowMDAwMDAwMjE3IDAwMDAwIG4gCjAwMDAwMDAzNzIgMDAwMDAgbiAKdHJhaWxlcjw8L1NpemUgNi9Sb290IDEgMCBSPj4Kc3RhcnR4cmVmCjQzNQolJUVPRg=="
+  },
+  {
+   "id": 52,
+   "id_actividad": 103,
+   "nombre_archivo": "informe_actividad_103.pdf",
+   "formato": "pdf",
+   "tamano_kb": 1,
+   "ruta": "data:application/pdf;base64,JVBERi0xLjQKMSAwIG9iago8PC9UeXBlL0NhdGFsb2cvUGFnZXMgMiAwIFI+PgplbmRvYmoKMiAwIG9iago8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PgplbmRvYmoKMyAwIG9iago8PC9UeXBlL1BhZ2UvUGFyZW50IDIgMCBSL01lZGlhQm94WzAgMCA1OTUgODQyXS9Db250ZW50cyA0IDAgUi9SZXNvdXJjZXM8PC9Gb250PDwvRjEgNSAwIFI+Pj4+Pj4KZW5kb2JqCjQgMCBvYmoKPDwvTGVuZ3RoIDEwNz4+c3RyZWFtCkJUIC9GMSAxNiBUZiA2MCA3NjAgVGQgKEV2aWRlbmNpYSBkZSBkZW1vc3RyYWNpb24pIFRqIDAgLTMwIFRkIC9GMSAxMSBUZiAoQWN0aXZpZGFkIDEwMyAtIDIwMjYtMTAtMTIpIFRqIEVUCmVuZHN0cmVhbQplbmRvYmoKNSAwIG9iago8PC9UeXBlL0ZvbnQvU3VidHlwZS9UeXBlMS9CYXNlRm9udC9IZWx2ZXRpY2E+PgplbmRvYmoKeHJlZgowIDYKMDAwMDAwMDAwMCA2NTUzNSBmIAowMDAwMDAwMDA5IDAwMDAwIG4gCjAwMDAwMDAwNTQgMDAwMDAgbiAKMDAwMDAwMDEwNSAwMDAwMCBuIAowMDAwMDAwMjE3IDAwMDAwIG4gCjAwMDAwMDAzNzIgMDAwMDAgbiAKdHJhaWxlcjw8L1NpemUgNi9Sb290IDEgMCBSPj4Kc3RhcnR4cmVmCjQzNQolJUVPRg=="
+  },
+  {
+   "id": 53,
+   "id_actividad": 105,
+   "nombre_archivo": "informe_actividad_105.pdf",
+   "formato": "pdf",
+   "tamano_kb": 1,
+   "ruta": "data:application/pdf;base64,JVBERi0xLjQKMSAwIG9iago8PC9UeXBlL0NhdGFsb2cvUGFnZXMgMiAwIFI+PgplbmRvYmoKMiAwIG9iago8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PgplbmRvYmoKMyAwIG9iago8PC9UeXBlL1BhZ2UvUGFyZW50IDIgMCBSL01lZGlhQm94WzAgMCA1OTUgODQyXS9Db250ZW50cyA0IDAgUi9SZXNvdXJjZXM8PC9Gb250PDwvRjEgNSAwIFI+Pj4+Pj4KZW5kb2JqCjQgMCBvYmoKPDwvTGVuZ3RoIDEwNz4+c3RyZWFtCkJUIC9GMSAxNiBUZiA2MCA3NjAgVGQgKEV2aWRlbmNpYSBkZSBkZW1vc3RyYWNpb24pIFRqIDAgLTMwIFRkIC9GMSAxMSBUZiAoQWN0aXZpZGFkIDEwNSAtIDIwMjYtMTAtMTgpIFRqIEVUCmVuZHN0cmVhbQplbmRvYmoKNSAwIG9iago8PC9UeXBlL0ZvbnQvU3VidHlwZS9UeXBlMS9CYXNlRm9udC9IZWx2ZXRpY2E+PgplbmRvYmoKeHJlZgowIDYKMDAwMDAwMDAwMCA2NTUzNSBmIAowMDAwMDAwMDA5IDAwMDAwIG4gCjAwMDAwMDAwNTQgMDAwMDAgbiAKMDAwMDAwMDEwNSAwMDAwMCBuIAowMDAwMDAwMjE3IDAwMDAwIG4gCjAwMDAwMDAzNzIgMDAwMDAgbiAKdHJhaWxlcjw8L1NpemUgNi9Sb290IDEgMCBSPj4Kc3RhcnR4cmVmCjQzNQolJUVPRg=="
+  },
+  {
+   "id": 54,
+   "id_actividad": 107,
+   "nombre_archivo": "informe_actividad_107.pdf",
+   "formato": "pdf",
+   "tamano_kb": 1,
+   "ruta": "data:application/pdf;base64,JVBERi0xLjQKMSAwIG9iago8PC9UeXBlL0NhdGFsb2cvUGFnZXMgMiAwIFI+PgplbmRvYmoKMiAwIG9iago8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PgplbmRvYmoKMyAwIG9iago8PC9UeXBlL1BhZ2UvUGFyZW50IDIgMCBSL01lZGlhQm94WzAgMCA1OTUgODQyXS9Db250ZW50cyA0IDAgUi9SZXNvdXJjZXM8PC9Gb250PDwvRjEgNSAwIFI+Pj4+Pj4KZW5kb2JqCjQgMCBvYmoKPDwvTGVuZ3RoIDEwNz4+c3RyZWFtCkJUIC9GMSAxNiBUZiA2MCA3NjAgVGQgKEV2aWRlbmNpYSBkZSBkZW1vc3RyYWNpb24pIFRqIDAgLTMwIFRkIC9GMSAxMSBUZiAoQWN0aXZpZGFkIDEwNyAtIDIwMjYtMTAtMjQpIFRqIEVUCmVuZHN0cmVhbQplbmRvYmoKNSAwIG9iago8PC9UeXBlL0ZvbnQvU3VidHlwZS9UeXBlMS9CYXNlRm9udC9IZWx2ZXRpY2E+PgplbmRvYmoKeHJlZgowIDYKMDAwMDAwMDAwMCA2NTUzNSBmIAowMDAwMDAwMDA5IDAwMDAwIG4gCjAwMDAwMDAwNTQgMDAwMDAgbiAKMDAwMDAwMDEwNSAwMDAwMCBuIAowMDAwMDAwMjE3IDAwMDAwIG4gCjAwMDAwMDAzNzIgMDAwMDAgbiAKdHJhaWxlcjw8L1NpemUgNi9Sb290IDEgMCBSPj4Kc3RhcnR4cmVmCjQzNQolJUVPRg=="
+  },
+  {
+   "id": 55,
+   "id_actividad": 109,
+   "nombre_archivo": "informe_actividad_109.pdf",
+   "formato": "pdf",
+   "tamano_kb": 1,
+   "ruta": "data:application/pdf;base64,JVBERi0xLjQKMSAwIG9iago8PC9UeXBlL0NhdGFsb2cvUGFnZXMgMiAwIFI+PgplbmRvYmoKMiAwIG9iago8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PgplbmRvYmoKMyAwIG9iago8PC9UeXBlL1BhZ2UvUGFyZW50IDIgMCBSL01lZGlhQm94WzAgMCA1OTUgODQyXS9Db250ZW50cyA0IDAgUi9SZXNvdXJjZXM8PC9Gb250PDwvRjEgNSAwIFI+Pj4+Pj4KZW5kb2JqCjQgMCBvYmoKPDwvTGVuZ3RoIDEwNz4+c3RyZWFtCkJUIC9GMSAxNiBUZiA2MCA3NjAgVGQgKEV2aWRlbmNpYSBkZSBkZW1vc3RyYWNpb24pIFRqIDAgLTMwIFRkIC9GMSAxMSBUZiAoQWN0aXZpZGFkIDEwOSAtIDIwMjYtMTAtMzApIFRqIEVUCmVuZHN0cmVhbQplbmRvYmoKNSAwIG9iago8PC9UeXBlL0ZvbnQvU3VidHlwZS9UeXBlMS9CYXNlRm9udC9IZWx2ZXRpY2E+PgplbmRvYmoKeHJlZgowIDYKMDAwMDAwMDAwMCA2NTUzNSBmIAowMDAwMDAwMDA5IDAwMDAwIG4gCjAwMDAwMDAwNTQgMDAwMDAgbiAKMDAwMDAwMDEwNSAwMDAwMCBuIAowMDAwMDAwMjE3IDAwMDAwIG4gCjAwMDAwMDAzNzIgMDAwMDAgbiAKdHJhaWxlcjw8L1NpemUgNi9Sb290IDEgMCBSPj4Kc3RhcnR4cmVmCjQzNQolJUVPRg=="
+  },
+  {
+   "id": 56,
+   "id_actividad": 111,
+   "nombre_archivo": "informe_actividad_111.pdf",
+   "formato": "pdf",
+   "tamano_kb": 1,
+   "ruta": "data:application/pdf;base64,JVBERi0xLjQKMSAwIG9iago8PC9UeXBlL0NhdGFsb2cvUGFnZXMgMiAwIFI+PgplbmRvYmoKMiAwIG9iago8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PgplbmRvYmoKMyAwIG9iago8PC9UeXBlL1BhZ2UvUGFyZW50IDIgMCBSL01lZGlhQm94WzAgMCA1OTUgODQyXS9Db250ZW50cyA0IDAgUi9SZXNvdXJjZXM8PC9Gb250PDwvRjEgNSAwIFI+Pj4+Pj4KZW5kb2JqCjQgMCBvYmoKPDwvTGVuZ3RoIDEwNz4+c3RyZWFtCkJUIC9GMSAxNiBUZiA2MCA3NjAgVGQgKEV2aWRlbmNpYSBkZSBkZW1vc3RyYWNpb24pIFRqIDAgLTMwIFRkIC9GMSAxMSBUZiAoQWN0aXZpZGFkIDExMSAtIDIwMjYtMTEtMDUpIFRqIEVUCmVuZHN0cmVhbQplbmRvYmoKNSAwIG9iago8PC9UeXBlL0ZvbnQvU3VidHlwZS9UeXBlMS9CYXNlRm9udC9IZWx2ZXRpY2E+PgplbmRvYmoKeHJlZgowIDYKMDAwMDAwMDAwMCA2NTUzNSBmIAowMDAwMDAwMDA5IDAwMDAwIG4gCjAwMDAwMDAwNTQgMDAwMDAgbiAKMDAwMDAwMDEwNSAwMDAwMCBuIAowMDAwMDAwMjE3IDAwMDAwIG4gCjAwMDAwMDAzNzIgMDAwMDAgbiAKdHJhaWxlcjw8L1NpemUgNi9Sb290IDEgMCBSPj4Kc3RhcnR4cmVmCjQzNQolJUVPRg=="
+  },
+  {
+   "id": 57,
+   "id_actividad": 113,
+   "nombre_archivo": "informe_actividad_113.pdf",
+   "formato": "pdf",
+   "tamano_kb": 1,
+   "ruta": "data:application/pdf;base64,JVBERi0xLjQKMSAwIG9iago8PC9UeXBlL0NhdGFsb2cvUGFnZXMgMiAwIFI+PgplbmRvYmoKMiAwIG9iago8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PgplbmRvYmoKMyAwIG9iago8PC9UeXBlL1BhZ2UvUGFyZW50IDIgMCBSL01lZGlhQm94WzAgMCA1OTUgODQyXS9Db250ZW50cyA0IDAgUi9SZXNvdXJjZXM8PC9Gb250PDwvRjEgNSAwIFI+Pj4+Pj4KZW5kb2JqCjQgMCBvYmoKPDwvTGVuZ3RoIDEwNz4+c3RyZWFtCkJUIC9GMSAxNiBUZiA2MCA3NjAgVGQgKEV2aWRlbmNpYSBkZSBkZW1vc3RyYWNpb24pIFRqIDAgLTMwIFRkIC9GMSAxMSBUZiAoQWN0aXZpZGFkIDExMyAtIDIwMjYtMTEtMTEpIFRqIEVUCmVuZHN0cmVhbQplbmRvYmoKNSAwIG9iago8PC9UeXBlL0ZvbnQvU3VidHlwZS9UeXBlMS9CYXNlRm9udC9IZWx2ZXRpY2E+PgplbmRvYmoKeHJlZgowIDYKMDAwMDAwMDAwMCA2NTUzNSBmIAowMDAwMDAwMDA5IDAwMDAwIG4gCjAwMDAwMDAwNTQgMDAwMDAgbiAKMDAwMDAwMDEwNSAwMDAwMCBuIAowMDAwMDAwMjE3IDAwMDAwIG4gCjAwMDAwMDAzNzIgMDAwMDAgbiAKdHJhaWxlcjw8L1NpemUgNi9Sb290IDEgMCBSPj4Kc3RhcnR4cmVmCjQzNQolJUVPRg=="
+  },
+  {
+   "id": 58,
+   "id_actividad": 115,
+   "nombre_archivo": "informe_actividad_115.pdf",
+   "formato": "pdf",
+   "tamano_kb": 1,
+   "ruta": "data:application/pdf;base64,JVBERi0xLjQKMSAwIG9iago8PC9UeXBlL0NhdGFsb2cvUGFnZXMgMiAwIFI+PgplbmRvYmoKMiAwIG9iago8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PgplbmRvYmoKMyAwIG9iago8PC9UeXBlL1BhZ2UvUGFyZW50IDIgMCBSL01lZGlhQm94WzAgMCA1OTUgODQyXS9Db250ZW50cyA0IDAgUi9SZXNvdXJjZXM8PC9Gb250PDwvRjEgNSAwIFI+Pj4+Pj4KZW5kb2JqCjQgMCBvYmoKPDwvTGVuZ3RoIDEwNz4+c3RyZWFtCkJUIC9GMSAxNiBUZiA2MCA3NjAgVGQgKEV2aWRlbmNpYSBkZSBkZW1vc3RyYWNpb24pIFRqIDAgLTMwIFRkIC9GMSAxMSBUZiAoQWN0aXZpZGFkIDExNSAtIDIwMjYtMTEtMTcpIFRqIEVUCmVuZHN0cmVhbQplbmRvYmoKNSAwIG9iago8PC9UeXBlL0ZvbnQvU3VidHlwZS9UeXBlMS9CYXNlRm9udC9IZWx2ZXRpY2E+PgplbmRvYmoKeHJlZgowIDYKMDAwMDAwMDAwMCA2NTUzNSBmIAowMDAwMDAwMDA5IDAwMDAwIG4gCjAwMDAwMDAwNTQgMDAwMDAgbiAKMDAwMDAwMDEwNSAwMDAwMCBuIAowMDAwMDAwMjE3IDAwMDAwIG4gCjAwMDAwMDAzNzIgMDAwMDAgbiAKdHJhaWxlcjw8L1NpemUgNi9Sb290IDEgMCBSPj4Kc3RhcnR4cmVmCjQzNQolJUVPRg=="
+  },
+  {
+   "id": 59,
+   "id_actividad": 117,
+   "nombre_archivo": "informe_actividad_117.pdf",
+   "formato": "pdf",
+   "tamano_kb": 1,
+   "ruta": "data:application/pdf;base64,JVBERi0xLjQKMSAwIG9iago8PC9UeXBlL0NhdGFsb2cvUGFnZXMgMiAwIFI+PgplbmRvYmoKMiAwIG9iago8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PgplbmRvYmoKMyAwIG9iago8PC9UeXBlL1BhZ2UvUGFyZW50IDIgMCBSL01lZGlhQm94WzAgMCA1OTUgODQyXS9Db250ZW50cyA0IDAgUi9SZXNvdXJjZXM8PC9Gb250PDwvRjEgNSAwIFI+Pj4+Pj4KZW5kb2JqCjQgMCBvYmoKPDwvTGVuZ3RoIDEwNz4+c3RyZWFtCkJUIC9GMSAxNiBUZiA2MCA3NjAgVGQgKEV2aWRlbmNpYSBkZSBkZW1vc3RyYWNpb24pIFRqIDAgLTMwIFRkIC9GMSAxMSBUZiAoQWN0aXZpZGFkIDExNyAtIDIwMjYtMTEtMjMpIFRqIEVUCmVuZHN0cmVhbQplbmRvYmoKNSAwIG9iago8PC9UeXBlL0ZvbnQvU3VidHlwZS9UeXBlMS9CYXNlRm9udC9IZWx2ZXRpY2E+PgplbmRvYmoKeHJlZgowIDYKMDAwMDAwMDAwMCA2NTUzNSBmIAowMDAwMDAwMDA5IDAwMDAwIG4gCjAwMDAwMDAwNTQgMDAwMDAgbiAKMDAwMDAwMDEwNSAwMDAwMCBuIAowMDAwMDAwMjE3IDAwMDAwIG4gCjAwMDAwMDAzNzIgMDAwMDAgbiAKdHJhaWxlcjw8L1NpemUgNi9Sb290IDEgMCBSPj4Kc3RhcnR4cmVmCjQzNQolJUVPRg=="
+  },
+  {
+   "id": 60,
+   "id_actividad": 119,
+   "nombre_archivo": "informe_actividad_119.pdf",
+   "formato": "pdf",
+   "tamano_kb": 1,
+   "ruta": "data:application/pdf;base64,JVBERi0xLjQKMSAwIG9iago8PC9UeXBlL0NhdGFsb2cvUGFnZXMgMiAwIFI+PgplbmRvYmoKMiAwIG9iago8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PgplbmRvYmoKMyAwIG9iago8PC9UeXBlL1BhZ2UvUGFyZW50IDIgMCBSL01lZGlhQm94WzAgMCA1OTUgODQyXS9Db250ZW50cyA0IDAgUi9SZXNvdXJjZXM8PC9Gb250PDwvRjEgNSAwIFI+Pj4+Pj4KZW5kb2JqCjQgMCBvYmoKPDwvTGVuZ3RoIDEwNz4+c3RyZWFtCkJUIC9GMSAxNiBUZiA2MCA3NjAgVGQgKEV2aWRlbmNpYSBkZSBkZW1vc3RyYWNpb24pIFRqIDAgLTMwIFRkIC9GMSAxMSBUZiAoQWN0aXZpZGFkIDExOSAtIDIwMjYtMTEtMjkpIFRqIEVUCmVuZHN0cmVhbQplbmRvYmoKNSAwIG9iago8PC9UeXBlL0ZvbnQvU3VidHlwZS9UeXBlMS9CYXNlRm9udC9IZWx2ZXRpY2E+PgplbmRvYmoKeHJlZgowIDYKMDAwMDAwMDAwMCA2NTUzNSBmIAowMDAwMDAwMDA5IDAwMDAwIG4gCjAwMDAwMDAwNTQgMDAwMDAgbiAKMDAwMDAwMDEwNSAwMDAwMCBuIAowMDAwMDAwMjE3IDAwMDAwIG4gCjAwMDAwMDAzNzIgMDAwMDAgbiAKdHJhaWxlcjw8L1NpemUgNi9Sb290IDEgMCBSPj4Kc3RhcnR4cmVmCjQzNQolJUVPRg=="
+  },
+  {
+   "id": 61,
+   "id_actividad": 121,
+   "nombre_archivo": "informe_actividad_121.pdf",
+   "formato": "pdf",
+   "tamano_kb": 1,
+   "ruta": "data:application/pdf;base64,JVBERi0xLjQKMSAwIG9iago8PC9UeXBlL0NhdGFsb2cvUGFnZXMgMiAwIFI+PgplbmRvYmoKMiAwIG9iago8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PgplbmRvYmoKMyAwIG9iago8PC9UeXBlL1BhZ2UvUGFyZW50IDIgMCBSL01lZGlhQm94WzAgMCA1OTUgODQyXS9Db250ZW50cyA0IDAgUi9SZXNvdXJjZXM8PC9Gb250PDwvRjEgNSAwIFI+Pj4+Pj4KZW5kb2JqCjQgMCBvYmoKPDwvTGVuZ3RoIDEwNz4+c3RyZWFtCkJUIC9GMSAxNiBUZiA2MCA3NjAgVGQgKEV2aWRlbmNpYSBkZSBkZW1vc3RyYWNpb24pIFRqIDAgLTMwIFRkIC9GMSAxMSBUZiAoQWN0aXZpZGFkIDEyMSAtIDIwMjYtMTItMDUpIFRqIEVUCmVuZHN0cmVhbQplbmRvYmoKNSAwIG9iago8PC9UeXBlL0ZvbnQvU3VidHlwZS9UeXBlMS9CYXNlRm9udC9IZWx2ZXRpY2E+PgplbmRvYmoKeHJlZgowIDYKMDAwMDAwMDAwMCA2NTUzNSBmIAowMDAwMDAwMDA5IDAwMDAwIG4gCjAwMDAwMDAwNTQgMDAwMDAgbiAKMDAwMDAwMDEwNSAwMDAwMCBuIAowMDAwMDAwMjE3IDAwMDAwIG4gCjAwMDAwMDAzNzIgMDAwMDAgbiAKdHJhaWxlcjw8L1NpemUgNi9Sb290IDEgMCBSPj4Kc3RhcnR4cmVmCjQzNQolJUVPRg=="
+  },
+  {
+   "id": 62,
+   "id_actividad": 123,
+   "nombre_archivo": "informe_actividad_123.pdf",
+   "formato": "pdf",
+   "tamano_kb": 1,
+   "ruta": "data:application/pdf;base64,JVBERi0xLjQKMSAwIG9iago8PC9UeXBlL0NhdGFsb2cvUGFnZXMgMiAwIFI+PgplbmRvYmoKMiAwIG9iago8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PgplbmRvYmoKMyAwIG9iago8PC9UeXBlL1BhZ2UvUGFyZW50IDIgMCBSL01lZGlhQm94WzAgMCA1OTUgODQyXS9Db250ZW50cyA0IDAgUi9SZXNvdXJjZXM8PC9Gb250PDwvRjEgNSAwIFI+Pj4+Pj4KZW5kb2JqCjQgMCBvYmoKPDwvTGVuZ3RoIDEwNz4+c3RyZWFtCkJUIC9GMSAxNiBUZiA2MCA3NjAgVGQgKEV2aWRlbmNpYSBkZSBkZW1vc3RyYWNpb24pIFRqIDAgLTMwIFRkIC9GMSAxMSBUZiAoQWN0aXZpZGFkIDEyMyAtIDIwMjYtMDgtMTMpIFRqIEVUCmVuZHN0cmVhbQplbmRvYmoKNSAwIG9iago8PC9UeXBlL0ZvbnQvU3VidHlwZS9UeXBlMS9CYXNlRm9udC9IZWx2ZXRpY2E+PgplbmRvYmoKeHJlZgowIDYKMDAwMDAwMDAwMCA2NTUzNSBmIAowMDAwMDAwMDA5IDAwMDAwIG4gCjAwMDAwMDAwNTQgMDAwMDAgbiAKMDAwMDAwMDEwNSAwMDAwMCBuIAowMDAwMDAwMjE3IDAwMDAwIG4gCjAwMDAwMDAzNzIgMDAwMDAgbiAKdHJhaWxlcjw8L1NpemUgNi9Sb290IDEgMCBSPj4Kc3RhcnR4cmVmCjQzNQolJUVPRg=="
+  },
+  {
+   "id": 63,
+   "id_actividad": 125,
+   "nombre_archivo": "informe_actividad_125.pdf",
+   "formato": "pdf",
+   "tamano_kb": 1,
+   "ruta": "data:application/pdf;base64,JVBERi0xLjQKMSAwIG9iago8PC9UeXBlL0NhdGFsb2cvUGFnZXMgMiAwIFI+PgplbmRvYmoKMiAwIG9iago8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PgplbmRvYmoKMyAwIG9iago8PC9UeXBlL1BhZ2UvUGFyZW50IDIgMCBSL01lZGlhQm94WzAgMCA1OTUgODQyXS9Db250ZW50cyA0IDAgUi9SZXNvdXJjZXM8PC9Gb250PDwvRjEgNSAwIFI+Pj4+Pj4KZW5kb2JqCjQgMCBvYmoKPDwvTGVuZ3RoIDEwNz4+c3RyZWFtCkJUIC9GMSAxNiBUZiA2MCA3NjAgVGQgKEV2aWRlbmNpYSBkZSBkZW1vc3RyYWNpb24pIFRqIDAgLTMwIFRkIC9GMSAxMSBUZiAoQWN0aXZpZGFkIDEyNSAtIDIwMjYtMDgtMTkpIFRqIEVUCmVuZHN0cmVhbQplbmRvYmoKNSAwIG9iago8PC9UeXBlL0ZvbnQvU3VidHlwZS9UeXBlMS9CYXNlRm9udC9IZWx2ZXRpY2E+PgplbmRvYmoKeHJlZgowIDYKMDAwMDAwMDAwMCA2NTUzNSBmIAowMDAwMDAwMDA5IDAwMDAwIG4gCjAwMDAwMDAwNTQgMDAwMDAgbiAKMDAwMDAwMDEwNSAwMDAwMCBuIAowMDAwMDAwMjE3IDAwMDAwIG4gCjAwMDAwMDAzNzIgMDAwMDAgbiAKdHJhaWxlcjw8L1NpemUgNi9Sb290IDEgMCBSPj4Kc3RhcnR4cmVmCjQzNQolJUVPRg=="
+  },
+  {
+   "id": 64,
+   "id_actividad": 127,
+   "nombre_archivo": "informe_actividad_127.pdf",
+   "formato": "pdf",
+   "tamano_kb": 1,
+   "ruta": "data:application/pdf;base64,JVBERi0xLjQKMSAwIG9iago8PC9UeXBlL0NhdGFsb2cvUGFnZXMgMiAwIFI+PgplbmRvYmoKMiAwIG9iago8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PgplbmRvYmoKMyAwIG9iago8PC9UeXBlL1BhZ2UvUGFyZW50IDIgMCBSL01lZGlhQm94WzAgMCA1OTUgODQyXS9Db250ZW50cyA0IDAgUi9SZXNvdXJjZXM8PC9Gb250PDwvRjEgNSAwIFI+Pj4+Pj4KZW5kb2JqCjQgMCBvYmoKPDwvTGVuZ3RoIDEwNz4+c3RyZWFtCkJUIC9GMSAxNiBUZiA2MCA3NjAgVGQgKEV2aWRlbmNpYSBkZSBkZW1vc3RyYWNpb24pIFRqIDAgLTMwIFRkIC9GMSAxMSBUZiAoQWN0aXZpZGFkIDEyNyAtIDIwMjYtMDgtMjUpIFRqIEVUCmVuZHN0cmVhbQplbmRvYmoKNSAwIG9iago8PC9UeXBlL0ZvbnQvU3VidHlwZS9UeXBlMS9CYXNlRm9udC9IZWx2ZXRpY2E+PgplbmRvYmoKeHJlZgowIDYKMDAwMDAwMDAwMCA2NTUzNSBmIAowMDAwMDAwMDA5IDAwMDAwIG4gCjAwMDAwMDAwNTQgMDAwMDAgbiAKMDAwMDAwMDEwNSAwMDAwMCBuIAowMDAwMDAwMjE3IDAwMDAwIG4gCjAwMDAwMDAzNzIgMDAwMDAgbiAKdHJhaWxlcjw8L1NpemUgNi9Sb290IDEgMCBSPj4Kc3RhcnR4cmVmCjQzNQolJUVPRg=="
+  },
+  {
+   "id": 65,
+   "id_actividad": 129,
+   "nombre_archivo": "informe_actividad_129.pdf",
+   "formato": "pdf",
+   "tamano_kb": 1,
+   "ruta": "data:application/pdf;base64,JVBERi0xLjQKMSAwIG9iago8PC9UeXBlL0NhdGFsb2cvUGFnZXMgMiAwIFI+PgplbmRvYmoKMiAwIG9iago8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PgplbmRvYmoKMyAwIG9iago8PC9UeXBlL1BhZ2UvUGFyZW50IDIgMCBSL01lZGlhQm94WzAgMCA1OTUgODQyXS9Db250ZW50cyA0IDAgUi9SZXNvdXJjZXM8PC9Gb250PDwvRjEgNSAwIFI+Pj4+Pj4KZW5kb2JqCjQgMCBvYmoKPDwvTGVuZ3RoIDEwNz4+c3RyZWFtCkJUIC9GMSAxNiBUZiA2MCA3NjAgVGQgKEV2aWRlbmNpYSBkZSBkZW1vc3RyYWNpb24pIFRqIDAgLTMwIFRkIC9GMSAxMSBUZiAoQWN0aXZpZGFkIDEyOSAtIDIwMjYtMDgtMzEpIFRqIEVUCmVuZHN0cmVhbQplbmRvYmoKNSAwIG9iago8PC9UeXBlL0ZvbnQvU3VidHlwZS9UeXBlMS9CYXNlRm9udC9IZWx2ZXRpY2E+PgplbmRvYmoKeHJlZgowIDYKMDAwMDAwMDAwMCA2NTUzNSBmIAowMDAwMDAwMDA5IDAwMDAwIG4gCjAwMDAwMDAwNTQgMDAwMDAgbiAKMDAwMDAwMDEwNSAwMDAwMCBuIAowMDAwMDAwMjE3IDAwMDAwIG4gCjAwMDAwMDAzNzIgMDAwMDAgbiAKdHJhaWxlcjw8L1NpemUgNi9Sb290IDEgMCBSPj4Kc3RhcnR4cmVmCjQzNQolJUVPRg=="
+  },
+  {
+   "id": 66,
+   "id_actividad": 131,
+   "nombre_archivo": "informe_actividad_131.pdf",
+   "formato": "pdf",
+   "tamano_kb": 1,
+   "ruta": "data:application/pdf;base64,JVBERi0xLjQKMSAwIG9iago8PC9UeXBlL0NhdGFsb2cvUGFnZXMgMiAwIFI+PgplbmRvYmoKMiAwIG9iago8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PgplbmRvYmoKMyAwIG9iago8PC9UeXBlL1BhZ2UvUGFyZW50IDIgMCBSL01lZGlhQm94WzAgMCA1OTUgODQyXS9Db250ZW50cyA0IDAgUi9SZXNvdXJjZXM8PC9Gb250PDwvRjEgNSAwIFI+Pj4+Pj4KZW5kb2JqCjQgMCBvYmoKPDwvTGVuZ3RoIDEwNz4+c3RyZWFtCkJUIC9GMSAxNiBUZiA2MCA3NjAgVGQgKEV2aWRlbmNpYSBkZSBkZW1vc3RyYWNpb24pIFRqIDAgLTMwIFRkIC9GMSAxMSBUZiAoQWN0aXZpZGFkIDEzMSAtIDIwMjYtMDgtMTApIFRqIEVUCmVuZHN0cmVhbQplbmRvYmoKNSAwIG9iago8PC9UeXBlL0ZvbnQvU3VidHlwZS9UeXBlMS9CYXNlRm9udC9IZWx2ZXRpY2E+PgplbmRvYmoKeHJlZgowIDYKMDAwMDAwMDAwMCA2NTUzNSBmIAowMDAwMDAwMDA5IDAwMDAwIG4gCjAwMDAwMDAwNTQgMDAwMDAgbiAKMDAwMDAwMDEwNSAwMDAwMCBuIAowMDAwMDAwMjE3IDAwMDAwIG4gCjAwMDAwMDAzNzIgMDAwMDAgbiAKdHJhaWxlcjw8L1NpemUgNi9Sb290IDEgMCBSPj4Kc3RhcnR4cmVmCjQzNQolJUVPRg=="
+  },
+  {
+   "id": 67,
+   "id_actividad": 133,
+   "nombre_archivo": "informe_actividad_133.pdf",
+   "formato": "pdf",
+   "tamano_kb": 1,
+   "ruta": "data:application/pdf;base64,JVBERi0xLjQKMSAwIG9iago8PC9UeXBlL0NhdGFsb2cvUGFnZXMgMiAwIFI+PgplbmRvYmoKMiAwIG9iago8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PgplbmRvYmoKMyAwIG9iago8PC9UeXBlL1BhZ2UvUGFyZW50IDIgMCBSL01lZGlhQm94WzAgMCA1OTUgODQyXS9Db250ZW50cyA0IDAgUi9SZXNvdXJjZXM8PC9Gb250PDwvRjEgNSAwIFI+Pj4+Pj4KZW5kb2JqCjQgMCBvYmoKPDwvTGVuZ3RoIDEwNz4+c3RyZWFtCkJUIC9GMSAxNiBUZiA2MCA3NjAgVGQgKEV2aWRlbmNpYSBkZSBkZW1vc3RyYWNpb24pIFRqIDAgLTMwIFRkIC9GMSAxMSBUZiAoQWN0aXZpZGFkIDEzMyAtIDIwMjYtMDgtMTYpIFRqIEVUCmVuZHN0cmVhbQplbmRvYmoKNSAwIG9iago8PC9UeXBlL0ZvbnQvU3VidHlwZS9UeXBlMS9CYXNlRm9udC9IZWx2ZXRpY2E+PgplbmRvYmoKeHJlZgowIDYKMDAwMDAwMDAwMCA2NTUzNSBmIAowMDAwMDAwMDA5IDAwMDAwIG4gCjAwMDAwMDAwNTQgMDAwMDAgbiAKMDAwMDAwMDEwNSAwMDAwMCBuIAowMDAwMDAwMjE3IDAwMDAwIG4gCjAwMDAwMDAzNzIgMDAwMDAgbiAKdHJhaWxlcjw8L1NpemUgNi9Sb290IDEgMCBSPj4Kc3RhcnR4cmVmCjQzNQolJUVPRg=="
+  },
+  {
+   "id": 68,
+   "id_actividad": 135,
+   "nombre_archivo": "informe_actividad_135.pdf",
+   "formato": "pdf",
+   "tamano_kb": 1,
+   "ruta": "data:application/pdf;base64,JVBERi0xLjQKMSAwIG9iago8PC9UeXBlL0NhdGFsb2cvUGFnZXMgMiAwIFI+PgplbmRvYmoKMiAwIG9iago8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PgplbmRvYmoKMyAwIG9iago8PC9UeXBlL1BhZ2UvUGFyZW50IDIgMCBSL01lZGlhQm94WzAgMCA1OTUgODQyXS9Db250ZW50cyA0IDAgUi9SZXNvdXJjZXM8PC9Gb250PDwvRjEgNSAwIFI+Pj4+Pj4KZW5kb2JqCjQgMCBvYmoKPDwvTGVuZ3RoIDEwNz4+c3RyZWFtCkJUIC9GMSAxNiBUZiA2MCA3NjAgVGQgKEV2aWRlbmNpYSBkZSBkZW1vc3RyYWNpb24pIFRqIDAgLTMwIFRkIC9GMSAxMSBUZiAoQWN0aXZpZGFkIDEzNSAtIDIwMjYtMDgtMjIpIFRqIEVUCmVuZHN0cmVhbQplbmRvYmoKNSAwIG9iago8PC9UeXBlL0ZvbnQvU3VidHlwZS9UeXBlMS9CYXNlRm9udC9IZWx2ZXRpY2E+PgplbmRvYmoKeHJlZgowIDYKMDAwMDAwMDAwMCA2NTUzNSBmIAowMDAwMDAwMDA5IDAwMDAwIG4gCjAwMDAwMDAwNTQgMDAwMDAgbiAKMDAwMDAwMDEwNSAwMDAwMCBuIAowMDAwMDAwMjE3IDAwMDAwIG4gCjAwMDAwMDAzNzIgMDAwMDAgbiAKdHJhaWxlcjw8L1NpemUgNi9Sb290IDEgMCBSPj4Kc3RhcnR4cmVmCjQzNQolJUVPRg=="
+  },
+  {
+   "id": 69,
+   "id_actividad": 137,
+   "nombre_archivo": "informe_actividad_137.pdf",
+   "formato": "pdf",
+   "tamano_kb": 1,
+   "ruta": "data:application/pdf;base64,JVBERi0xLjQKMSAwIG9iago8PC9UeXBlL0NhdGFsb2cvUGFnZXMgMiAwIFI+PgplbmRvYmoKMiAwIG9iago8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PgplbmRvYmoKMyAwIG9iago8PC9UeXBlL1BhZ2UvUGFyZW50IDIgMCBSL01lZGlhQm94WzAgMCA1OTUgODQyXS9Db250ZW50cyA0IDAgUi9SZXNvdXJjZXM8PC9Gb250PDwvRjEgNSAwIFI+Pj4+Pj4KZW5kb2JqCjQgMCBvYmoKPDwvTGVuZ3RoIDEwNz4+c3RyZWFtCkJUIC9GMSAxNiBUZiA2MCA3NjAgVGQgKEV2aWRlbmNpYSBkZSBkZW1vc3RyYWNpb24pIFRqIDAgLTMwIFRkIC9GMSAxMSBUZiAoQWN0aXZpZGFkIDEzNyAtIDIwMjYtMDgtMjgpIFRqIEVUCmVuZHN0cmVhbQplbmRvYmoKNSAwIG9iago8PC9UeXBlL0ZvbnQvU3VidHlwZS9UeXBlMS9CYXNlRm9udC9IZWx2ZXRpY2E+PgplbmRvYmoKeHJlZgowIDYKMDAwMDAwMDAwMCA2NTUzNSBmIAowMDAwMDAwMDA5IDAwMDAwIG4gCjAwMDAwMDAwNTQgMDAwMDAgbiAKMDAwMDAwMDEwNSAwMDAwMCBuIAowMDAwMDAwMjE3IDAwMDAwIG4gCjAwMDAwMDAzNzIgMDAwMDAgbiAKdHJhaWxlcjw8L1NpemUgNi9Sb290IDEgMCBSPj4Kc3RhcnR4cmVmCjQzNQolJUVPRg=="
+  },
+  {
+   "id": 70,
+   "id_actividad": 139,
+   "nombre_archivo": "informe_actividad_139.pdf",
+   "formato": "pdf",
+   "tamano_kb": 1,
+   "ruta": "data:application/pdf;base64,JVBERi0xLjQKMSAwIG9iago8PC9UeXBlL0NhdGFsb2cvUGFnZXMgMiAwIFI+PgplbmRvYmoKMiAwIG9iago8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PgplbmRvYmoKMyAwIG9iago8PC9UeXBlL1BhZ2UvUGFyZW50IDIgMCBSL01lZGlhQm94WzAgMCA1OTUgODQyXS9Db250ZW50cyA0IDAgUi9SZXNvdXJjZXM8PC9Gb250PDwvRjEgNSAwIFI+Pj4+Pj4KZW5kb2JqCjQgMCBvYmoKPDwvTGVuZ3RoIDEwNz4+c3RyZWFtCkJUIC9GMSAxNiBUZiA2MCA3NjAgVGQgKEV2aWRlbmNpYSBkZSBkZW1vc3RyYWNpb24pIFRqIDAgLTMwIFRkIC9GMSAxMSBUZiAoQWN0aXZpZGFkIDEzOSAtIDIwMjYtMDktMDMpIFRqIEVUCmVuZHN0cmVhbQplbmRvYmoKNSAwIG9iago8PC9UeXBlL0ZvbnQvU3VidHlwZS9UeXBlMS9CYXNlRm9udC9IZWx2ZXRpY2E+PgplbmRvYmoKeHJlZgowIDYKMDAwMDAwMDAwMCA2NTUzNSBmIAowMDAwMDAwMDA5IDAwMDAwIG4gCjAwMDAwMDAwNTQgMDAwMDAgbiAKMDAwMDAwMDEwNSAwMDAwMCBuIAowMDAwMDAwMjE3IDAwMDAwIG4gCjAwMDAwMDAzNzIgMDAwMDAgbiAKdHJhaWxlcjw8L1NpemUgNi9Sb290IDEgMCBSPj4Kc3RhcnR4cmVmCjQzNQolJUVPRg=="
+  },
+  {
+   "id": 71,
+   "id_actividad": 141,
+   "nombre_archivo": "informe_actividad_141.pdf",
+   "formato": "pdf",
+   "tamano_kb": 1,
+   "ruta": "data:application/pdf;base64,JVBERi0xLjQKMSAwIG9iago8PC9UeXBlL0NhdGFsb2cvUGFnZXMgMiAwIFI+PgplbmRvYmoKMiAwIG9iago8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PgplbmRvYmoKMyAwIG9iago8PC9UeXBlL1BhZ2UvUGFyZW50IDIgMCBSL01lZGlhQm94WzAgMCA1OTUgODQyXS9Db250ZW50cyA0IDAgUi9SZXNvdXJjZXM8PC9Gb250PDwvRjEgNSAwIFI+Pj4+Pj4KZW5kb2JqCjQgMCBvYmoKPDwvTGVuZ3RoIDEwNz4+c3RyZWFtCkJUIC9GMSAxNiBUZiA2MCA3NjAgVGQgKEV2aWRlbmNpYSBkZSBkZW1vc3RyYWNpb24pIFRqIDAgLTMwIFRkIC9GMSAxMSBUZiAoQWN0aXZpZGFkIDE0MSAtIDIwMjYtMDktMDkpIFRqIEVUCmVuZHN0cmVhbQplbmRvYmoKNSAwIG9iago8PC9UeXBlL0ZvbnQvU3VidHlwZS9UeXBlMS9CYXNlRm9udC9IZWx2ZXRpY2E+PgplbmRvYmoKeHJlZgowIDYKMDAwMDAwMDAwMCA2NTUzNSBmIAowMDAwMDAwMDA5IDAwMDAwIG4gCjAwMDAwMDAwNTQgMDAwMDAgbiAKMDAwMDAwMDEwNSAwMDAwMCBuIAowMDAwMDAwMjE3IDAwMDAwIG4gCjAwMDAwMDAzNzIgMDAwMDAgbiAKdHJhaWxlcjw8L1NpemUgNi9Sb290IDEgMCBSPj4Kc3RhcnR4cmVmCjQzNQolJUVPRg=="
+  },
+  {
+   "id": 72,
+   "id_actividad": 143,
+   "nombre_archivo": "informe_actividad_143.pdf",
+   "formato": "pdf",
+   "tamano_kb": 1,
+   "ruta": "data:application/pdf;base64,JVBERi0xLjQKMSAwIG9iago8PC9UeXBlL0NhdGFsb2cvUGFnZXMgMiAwIFI+PgplbmRvYmoKMiAwIG9iago8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PgplbmRvYmoKMyAwIG9iago8PC9UeXBlL1BhZ2UvUGFyZW50IDIgMCBSL01lZGlhQm94WzAgMCA1OTUgODQyXS9Db250ZW50cyA0IDAgUi9SZXNvdXJjZXM8PC9Gb250PDwvRjEgNSAwIFI+Pj4+Pj4KZW5kb2JqCjQgMCBvYmoKPDwvTGVuZ3RoIDEwNz4+c3RyZWFtCkJUIC9GMSAxNiBUZiA2MCA3NjAgVGQgKEV2aWRlbmNpYSBkZSBkZW1vc3RyYWNpb24pIFRqIDAgLTMwIFRkIC9GMSAxMSBUZiAoQWN0aXZpZGFkIDE0MyAtIDIwMjYtMDktMTUpIFRqIEVUCmVuZHN0cmVhbQplbmRvYmoKNSAwIG9iago8PC9UeXBlL0ZvbnQvU3VidHlwZS9UeXBlMS9CYXNlRm9udC9IZWx2ZXRpY2E+PgplbmRvYmoKeHJlZgowIDYKMDAwMDAwMDAwMCA2NTUzNSBmIAowMDAwMDAwMDA5IDAwMDAwIG4gCjAwMDAwMDAwNTQgMDAwMDAgbiAKMDAwMDAwMDEwNSAwMDAwMCBuIAowMDAwMDAwMjE3IDAwMDAwIG4gCjAwMDAwMDAzNzIgMDAwMDAgbiAKdHJhaWxlcjw8L1NpemUgNi9Sb290IDEgMCBSPj4Kc3RhcnR4cmVmCjQzNQolJUVPRg=="
+  },
+  {
+   "id": 73,
+   "id_actividad": 145,
+   "nombre_archivo": "informe_actividad_145.pdf",
+   "formato": "pdf",
+   "tamano_kb": 1,
+   "ruta": "data:application/pdf;base64,JVBERi0xLjQKMSAwIG9iago8PC9UeXBlL0NhdGFsb2cvUGFnZXMgMiAwIFI+PgplbmRvYmoKMiAwIG9iago8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PgplbmRvYmoKMyAwIG9iago8PC9UeXBlL1BhZ2UvUGFyZW50IDIgMCBSL01lZGlhQm94WzAgMCA1OTUgODQyXS9Db250ZW50cyA0IDAgUi9SZXNvdXJjZXM8PC9Gb250PDwvRjEgNSAwIFI+Pj4+Pj4KZW5kb2JqCjQgMCBvYmoKPDwvTGVuZ3RoIDEwNz4+c3RyZWFtCkJUIC9GMSAxNiBUZiA2MCA3NjAgVGQgKEV2aWRlbmNpYSBkZSBkZW1vc3RyYWNpb24pIFRqIDAgLTMwIFRkIC9GMSAxMSBUZiAoQWN0aXZpZGFkIDE0NSAtIDIwMjYtMDktMjEpIFRqIEVUCmVuZHN0cmVhbQplbmRvYmoKNSAwIG9iago8PC9UeXBlL0ZvbnQvU3VidHlwZS9UeXBlMS9CYXNlRm9udC9IZWx2ZXRpY2E+PgplbmRvYmoKeHJlZgowIDYKMDAwMDAwMDAwMCA2NTUzNSBmIAowMDAwMDAwMDA5IDAwMDAwIG4gCjAwMDAwMDAwNTQgMDAwMDAgbiAKMDAwMDAwMDEwNSAwMDAwMCBuIAowMDAwMDAwMjE3IDAwMDAwIG4gCjAwMDAwMDAzNzIgMDAwMDAgbiAKdHJhaWxlcjw8L1NpemUgNi9Sb290IDEgMCBSPj4Kc3RhcnR4cmVmCjQzNQolJUVPRg=="
+  },
+  {
+   "id": 74,
+   "id_actividad": 147,
+   "nombre_archivo": "informe_actividad_147.pdf",
+   "formato": "pdf",
+   "tamano_kb": 1,
+   "ruta": "data:application/pdf;base64,JVBERi0xLjQKMSAwIG9iago8PC9UeXBlL0NhdGFsb2cvUGFnZXMgMiAwIFI+PgplbmRvYmoKMiAwIG9iago8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PgplbmRvYmoKMyAwIG9iago8PC9UeXBlL1BhZ2UvUGFyZW50IDIgMCBSL01lZGlhQm94WzAgMCA1OTUgODQyXS9Db250ZW50cyA0IDAgUi9SZXNvdXJjZXM8PC9Gb250PDwvRjEgNSAwIFI+Pj4+Pj4KZW5kb2JqCjQgMCBvYmoKPDwvTGVuZ3RoIDEwNz4+c3RyZWFtCkJUIC9GMSAxNiBUZiA2MCA3NjAgVGQgKEV2aWRlbmNpYSBkZSBkZW1vc3RyYWNpb24pIFRqIDAgLTMwIFRkIC9GMSAxMSBUZiAoQWN0aXZpZGFkIDE0NyAtIDIwMjYtMDktMjcpIFRqIEVUCmVuZHN0cmVhbQplbmRvYmoKNSAwIG9iago8PC9UeXBlL0ZvbnQvU3VidHlwZS9UeXBlMS9CYXNlRm9udC9IZWx2ZXRpY2E+PgplbmRvYmoKeHJlZgowIDYKMDAwMDAwMDAwMCA2NTUzNSBmIAowMDAwMDAwMDA5IDAwMDAwIG4gCjAwMDAwMDAwNTQgMDAwMDAgbiAKMDAwMDAwMDEwNSAwMDAwMCBuIAowMDAwMDAwMjE3IDAwMDAwIG4gCjAwMDAwMDAzNzIgMDAwMDAgbiAKdHJhaWxlcjw8L1NpemUgNi9Sb290IDEgMCBSPj4Kc3RhcnR4cmVmCjQzNQolJUVPRg=="
+  },
+  {
+   "id": 75,
+   "id_actividad": 149,
+   "nombre_archivo": "informe_actividad_149.pdf",
+   "formato": "pdf",
+   "tamano_kb": 1,
+   "ruta": "data:application/pdf;base64,JVBERi0xLjQKMSAwIG9iago8PC9UeXBlL0NhdGFsb2cvUGFnZXMgMiAwIFI+PgplbmRvYmoKMiAwIG9iago8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PgplbmRvYmoKMyAwIG9iago8PC9UeXBlL1BhZ2UvUGFyZW50IDIgMCBSL01lZGlhQm94WzAgMCA1OTUgODQyXS9Db250ZW50cyA0IDAgUi9SZXNvdXJjZXM8PC9Gb250PDwvRjEgNSAwIFI+Pj4+Pj4KZW5kb2JqCjQgMCBvYmoKPDwvTGVuZ3RoIDEwNz4+c3RyZWFtCkJUIC9GMSAxNiBUZiA2MCA3NjAgVGQgKEV2aWRlbmNpYSBkZSBkZW1vc3RyYWNpb24pIFRqIDAgLTMwIFRkIC9GMSAxMSBUZiAoQWN0aXZpZGFkIDE0OSAtIDIwMjYtMTAtMDMpIFRqIEVUCmVuZHN0cmVhbQplbmRvYmoKNSAwIG9iago8PC9UeXBlL0ZvbnQvU3VidHlwZS9UeXBlMS9CYXNlRm9udC9IZWx2ZXRpY2E+PgplbmRvYmoKeHJlZgowIDYKMDAwMDAwMDAwMCA2NTUzNSBmIAowMDAwMDAwMDA5IDAwMDAwIG4gCjAwMDAwMDAwNTQgMDAwMDAgbiAKMDAwMDAwMDEwNSAwMDAwMCBuIAowMDAwMDAwMjE3IDAwMDAwIG4gCjAwMDAwMDAzNzIgMDAwMDAgbiAKdHJhaWxlcjw8L1NpemUgNi9Sb290IDEgMCBSPj4Kc3RhcnR4cmVmCjQzNQolJUVPRg=="
+  },
+  {
+   "id": 76,
+   "id_actividad": 151,
+   "nombre_archivo": "informe_actividad_151.pdf",
+   "formato": "pdf",
+   "tamano_kb": 1,
+   "ruta": "data:application/pdf;base64,JVBERi0xLjQKMSAwIG9iago8PC9UeXBlL0NhdGFsb2cvUGFnZXMgMiAwIFI+PgplbmRvYmoKMiAwIG9iago8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PgplbmRvYmoKMyAwIG9iago8PC9UeXBlL1BhZ2UvUGFyZW50IDIgMCBSL01lZGlhQm94WzAgMCA1OTUgODQyXS9Db250ZW50cyA0IDAgUi9SZXNvdXJjZXM8PC9Gb250PDwvRjEgNSAwIFI+Pj4+Pj4KZW5kb2JqCjQgMCBvYmoKPDwvTGVuZ3RoIDEwNz4+c3RyZWFtCkJUIC9GMSAxNiBUZiA2MCA3NjAgVGQgKEV2aWRlbmNpYSBkZSBkZW1vc3RyYWNpb24pIFRqIDAgLTMwIFRkIC9GMSAxMSBUZiAoQWN0aXZpZGFkIDE1MSAtIDIwMjYtMTAtMDkpIFRqIEVUCmVuZHN0cmVhbQplbmRvYmoKNSAwIG9iago8PC9UeXBlL0ZvbnQvU3VidHlwZS9UeXBlMS9CYXNlRm9udC9IZWx2ZXRpY2E+PgplbmRvYmoKeHJlZgowIDYKMDAwMDAwMDAwMCA2NTUzNSBmIAowMDAwMDAwMDA5IDAwMDAwIG4gCjAwMDAwMDAwNTQgMDAwMDAgbiAKMDAwMDAwMDEwNSAwMDAwMCBuIAowMDAwMDAwMjE3IDAwMDAwIG4gCjAwMDAwMDAzNzIgMDAwMDAgbiAKdHJhaWxlcjw8L1NpemUgNi9Sb290IDEgMCBSPj4Kc3RhcnR4cmVmCjQzNQolJUVPRg=="
+  }
+ ],
+ "HistorialEstado": [
+  {
+   "id": 1,
+   "id_actividad": 1,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-08-10T18:10:00-05:00",
+   "id_responsable": 1,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 2,
+   "id_actividad": 1,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-08-12T10:25:00-05:00",
+   "id_responsable": 7,
+   "observacion": ""
+  },
+  {
+   "id": 3,
+   "id_actividad": 2,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-08-13T18:10:00-05:00",
+   "id_responsable": 1,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 4,
+   "id_actividad": 2,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-08-15T10:25:00-05:00",
+   "id_responsable": 7,
+   "observacion": ""
+  },
+  {
+   "id": 5,
+   "id_actividad": 3,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-08-16T18:10:00-05:00",
+   "id_responsable": 1,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 6,
+   "id_actividad": 3,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-08-18T10:25:00-05:00",
+   "id_responsable": 7,
+   "observacion": ""
+  },
+  {
+   "id": 7,
+   "id_actividad": 4,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-08-19T18:10:00-05:00",
+   "id_responsable": 1,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 8,
+   "id_actividad": 4,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-08-21T10:25:00-05:00",
+   "id_responsable": 7,
+   "observacion": ""
+  },
+  {
+   "id": 9,
+   "id_actividad": 5,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-08-22T18:10:00-05:00",
+   "id_responsable": 1,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 10,
+   "id_actividad": 5,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-08-24T10:25:00-05:00",
+   "id_responsable": 7,
+   "observacion": ""
+  },
+  {
+   "id": 11,
+   "id_actividad": 6,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-08-25T18:10:00-05:00",
+   "id_responsable": 1,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 12,
+   "id_actividad": 6,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-08-27T10:25:00-05:00",
+   "id_responsable": 7,
+   "observacion": ""
+  },
+  {
+   "id": 13,
+   "id_actividad": 7,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-08-28T18:10:00-05:00",
+   "id_responsable": 1,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 14,
+   "id_actividad": 7,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-08-30T10:25:00-05:00",
+   "id_responsable": 7,
+   "observacion": ""
+  },
+  {
+   "id": 15,
+   "id_actividad": 8,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-08-31T18:10:00-05:00",
+   "id_responsable": 1,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 16,
+   "id_actividad": 8,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-09-02T10:25:00-05:00",
+   "id_responsable": 7,
+   "observacion": ""
+  },
+  {
+   "id": 17,
+   "id_actividad": 9,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-09-03T18:10:00-05:00",
+   "id_responsable": 1,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 18,
+   "id_actividad": 9,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-09-05T10:25:00-05:00",
+   "id_responsable": 7,
+   "observacion": ""
+  },
+  {
+   "id": 19,
+   "id_actividad": 10,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-09-06T18:10:00-05:00",
+   "id_responsable": 1,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 20,
+   "id_actividad": 10,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-09-08T10:25:00-05:00",
+   "id_responsable": 7,
+   "observacion": ""
+  },
+  {
+   "id": 21,
+   "id_actividad": 11,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-09-09T18:10:00-05:00",
+   "id_responsable": 1,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 22,
+   "id_actividad": 11,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-09-11T10:25:00-05:00",
+   "id_responsable": 7,
+   "observacion": ""
+  },
+  {
+   "id": 23,
+   "id_actividad": 12,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-09-12T18:10:00-05:00",
+   "id_responsable": 1,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 24,
+   "id_actividad": 12,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-09-14T10:25:00-05:00",
+   "id_responsable": 7,
+   "observacion": ""
+  },
+  {
+   "id": 25,
+   "id_actividad": 13,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-09-15T18:10:00-05:00",
+   "id_responsable": 1,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 26,
+   "id_actividad": 13,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-09-17T10:25:00-05:00",
+   "id_responsable": 7,
+   "observacion": ""
+  },
+  {
+   "id": 27,
+   "id_actividad": 14,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-09-18T18:10:00-05:00",
+   "id_responsable": 1,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 28,
+   "id_actividad": 14,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-09-20T10:25:00-05:00",
+   "id_responsable": 7,
+   "observacion": ""
+  },
+  {
+   "id": 29,
+   "id_actividad": 15,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-09-21T18:10:00-05:00",
+   "id_responsable": 1,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 30,
+   "id_actividad": 15,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-09-23T10:25:00-05:00",
+   "id_responsable": 7,
+   "observacion": ""
+  },
+  {
+   "id": 31,
+   "id_actividad": 16,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-09-24T18:10:00-05:00",
+   "id_responsable": 1,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 32,
+   "id_actividad": 16,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-09-26T10:25:00-05:00",
+   "id_responsable": 7,
+   "observacion": ""
+  },
+  {
+   "id": 33,
+   "id_actividad": 17,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-09-27T18:10:00-05:00",
+   "id_responsable": 1,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 34,
+   "id_actividad": 17,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-09-29T10:25:00-05:00",
+   "id_responsable": 7,
+   "observacion": ""
+  },
+  {
+   "id": 35,
+   "id_actividad": 18,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-09-30T18:10:00-05:00",
+   "id_responsable": 1,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 36,
+   "id_actividad": 18,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-10-02T10:25:00-05:00",
+   "id_responsable": 7,
+   "observacion": ""
+  },
+  {
+   "id": 37,
+   "id_actividad": 19,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-10-03T18:10:00-05:00",
+   "id_responsable": 1,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 38,
+   "id_actividad": 19,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-10-05T10:25:00-05:00",
+   "id_responsable": 7,
+   "observacion": ""
+  },
+  {
+   "id": 39,
+   "id_actividad": 20,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-10-06T18:10:00-05:00",
+   "id_responsable": 1,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 40,
+   "id_actividad": 20,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-10-08T10:25:00-05:00",
+   "id_responsable": 7,
+   "observacion": ""
+  },
+  {
+   "id": 41,
+   "id_actividad": 21,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-10-09T18:10:00-05:00",
+   "id_responsable": 1,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 42,
+   "id_actividad": 21,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-10-11T10:25:00-05:00",
+   "id_responsable": 7,
+   "observacion": ""
+  },
+  {
+   "id": 43,
+   "id_actividad": 22,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-10-12T18:10:00-05:00",
+   "id_responsable": 1,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 44,
+   "id_actividad": 22,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-10-14T10:25:00-05:00",
+   "id_responsable": 7,
+   "observacion": ""
+  },
+  {
+   "id": 45,
+   "id_actividad": 23,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-10-15T18:10:00-05:00",
+   "id_responsable": 1,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 46,
+   "id_actividad": 23,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-10-17T10:25:00-05:00",
+   "id_responsable": 7,
+   "observacion": ""
+  },
+  {
+   "id": 47,
+   "id_actividad": 24,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-10-18T18:10:00-05:00",
+   "id_responsable": 1,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 48,
+   "id_actividad": 24,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-10-20T10:25:00-05:00",
+   "id_responsable": 7,
+   "observacion": ""
+  },
+  {
+   "id": 49,
+   "id_actividad": 25,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-10-21T18:10:00-05:00",
+   "id_responsable": 1,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 50,
+   "id_actividad": 25,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Rechazada",
+   "fecha_hora": "2026-10-23T10:25:00-05:00",
+   "id_responsable": 7,
+   "observacion": "La descripción no detalla el trabajo realizado. Especifica las tareas y adjunta evidencia."
+  },
+  {
+   "id": 51,
+   "id_actividad": 26,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-10-24T18:10:00-05:00",
+   "id_responsable": 1,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 52,
+   "id_actividad": 27,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-10-27T18:10:00-05:00",
+   "id_responsable": 1,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 53,
+   "id_actividad": 28,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-10-30T18:10:00-05:00",
+   "id_responsable": 1,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 54,
+   "id_actividad": 29,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-08-10T18:10:00-05:00",
+   "id_responsable": 2,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 55,
+   "id_actividad": 29,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-08-12T10:25:00-05:00",
+   "id_responsable": 7,
+   "observacion": ""
+  },
+  {
+   "id": 56,
+   "id_actividad": 30,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-08-13T18:10:00-05:00",
+   "id_responsable": 2,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 57,
+   "id_actividad": 30,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-08-15T10:25:00-05:00",
+   "id_responsable": 7,
+   "observacion": ""
+  },
+  {
+   "id": 58,
+   "id_actividad": 31,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-08-16T18:10:00-05:00",
+   "id_responsable": 2,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 59,
+   "id_actividad": 31,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-08-18T10:25:00-05:00",
+   "id_responsable": 7,
+   "observacion": ""
+  },
+  {
+   "id": 60,
+   "id_actividad": 32,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-08-19T18:10:00-05:00",
+   "id_responsable": 2,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 61,
+   "id_actividad": 32,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-08-21T10:25:00-05:00",
+   "id_responsable": 7,
+   "observacion": ""
+  },
+  {
+   "id": 62,
+   "id_actividad": 33,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-08-22T18:10:00-05:00",
+   "id_responsable": 2,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 63,
+   "id_actividad": 33,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-08-24T10:25:00-05:00",
+   "id_responsable": 7,
+   "observacion": ""
+  },
+  {
+   "id": 64,
+   "id_actividad": 34,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-08-25T18:10:00-05:00",
+   "id_responsable": 2,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 65,
+   "id_actividad": 34,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-08-27T10:25:00-05:00",
+   "id_responsable": 7,
+   "observacion": ""
+  },
+  {
+   "id": 66,
+   "id_actividad": 35,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-08-28T18:10:00-05:00",
+   "id_responsable": 2,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 67,
+   "id_actividad": 35,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-08-30T10:25:00-05:00",
+   "id_responsable": 7,
+   "observacion": ""
+  },
+  {
+   "id": 68,
+   "id_actividad": 36,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-08-31T18:10:00-05:00",
+   "id_responsable": 2,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 69,
+   "id_actividad": 36,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-09-02T10:25:00-05:00",
+   "id_responsable": 7,
+   "observacion": ""
+  },
+  {
+   "id": 70,
+   "id_actividad": 37,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-09-03T18:10:00-05:00",
+   "id_responsable": 2,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 71,
+   "id_actividad": 37,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-09-05T10:25:00-05:00",
+   "id_responsable": 7,
+   "observacion": ""
+  },
+  {
+   "id": 72,
+   "id_actividad": 38,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-09-06T18:10:00-05:00",
+   "id_responsable": 2,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 73,
+   "id_actividad": 38,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-09-08T10:25:00-05:00",
+   "id_responsable": 7,
+   "observacion": ""
+  },
+  {
+   "id": 74,
+   "id_actividad": 39,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-09-09T18:10:00-05:00",
+   "id_responsable": 2,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 75,
+   "id_actividad": 39,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-09-11T10:25:00-05:00",
+   "id_responsable": 7,
+   "observacion": ""
+  },
+  {
+   "id": 76,
+   "id_actividad": 40,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-09-12T18:10:00-05:00",
+   "id_responsable": 2,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 77,
+   "id_actividad": 40,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-09-14T10:25:00-05:00",
+   "id_responsable": 7,
+   "observacion": ""
+  },
+  {
+   "id": 78,
+   "id_actividad": 41,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-09-15T18:10:00-05:00",
+   "id_responsable": 2,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 79,
+   "id_actividad": 41,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-09-17T10:25:00-05:00",
+   "id_responsable": 7,
+   "observacion": ""
+  },
+  {
+   "id": 80,
+   "id_actividad": 42,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-09-18T18:10:00-05:00",
+   "id_responsable": 2,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 81,
+   "id_actividad": 42,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-09-20T10:25:00-05:00",
+   "id_responsable": 7,
+   "observacion": ""
+  },
+  {
+   "id": 82,
+   "id_actividad": 43,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-09-21T18:10:00-05:00",
+   "id_responsable": 2,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 83,
+   "id_actividad": 43,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-09-23T10:25:00-05:00",
+   "id_responsable": 7,
+   "observacion": ""
+  },
+  {
+   "id": 84,
+   "id_actividad": 44,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-09-24T18:10:00-05:00",
+   "id_responsable": 2,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 85,
+   "id_actividad": 44,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-09-26T10:25:00-05:00",
+   "id_responsable": 7,
+   "observacion": ""
+  },
+  {
+   "id": 86,
+   "id_actividad": 45,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-09-27T18:10:00-05:00",
+   "id_responsable": 2,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 87,
+   "id_actividad": 45,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-09-29T10:25:00-05:00",
+   "id_responsable": 7,
+   "observacion": ""
+  },
+  {
+   "id": 88,
+   "id_actividad": 46,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-09-30T18:10:00-05:00",
+   "id_responsable": 2,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 89,
+   "id_actividad": 46,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-10-02T10:25:00-05:00",
+   "id_responsable": 7,
+   "observacion": ""
+  },
+  {
+   "id": 90,
+   "id_actividad": 47,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-10-03T18:10:00-05:00",
+   "id_responsable": 2,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 91,
+   "id_actividad": 47,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-10-05T10:25:00-05:00",
+   "id_responsable": 7,
+   "observacion": ""
+  },
+  {
+   "id": 92,
+   "id_actividad": 48,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-10-06T18:10:00-05:00",
+   "id_responsable": 2,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 93,
+   "id_actividad": 48,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-10-08T10:25:00-05:00",
+   "id_responsable": 7,
+   "observacion": ""
+  },
+  {
+   "id": 94,
+   "id_actividad": 49,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-10-09T18:10:00-05:00",
+   "id_responsable": 2,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 95,
+   "id_actividad": 49,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-10-11T10:25:00-05:00",
+   "id_responsable": 7,
+   "observacion": ""
+  },
+  {
+   "id": 96,
+   "id_actividad": 50,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-10-12T18:10:00-05:00",
+   "id_responsable": 2,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 97,
+   "id_actividad": 50,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-10-14T10:25:00-05:00",
+   "id_responsable": 7,
+   "observacion": ""
+  },
+  {
+   "id": 98,
+   "id_actividad": 51,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-10-15T18:10:00-05:00",
+   "id_responsable": 2,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 99,
+   "id_actividad": 51,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-10-17T10:25:00-05:00",
+   "id_responsable": 7,
+   "observacion": ""
+  },
+  {
+   "id": 100,
+   "id_actividad": 52,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-10-18T18:10:00-05:00",
+   "id_responsable": 2,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 101,
+   "id_actividad": 52,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-10-20T10:25:00-05:00",
+   "id_responsable": 7,
+   "observacion": ""
+  },
+  {
+   "id": 102,
+   "id_actividad": 53,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-10-21T18:10:00-05:00",
+   "id_responsable": 2,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 103,
+   "id_actividad": 53,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-10-23T10:25:00-05:00",
+   "id_responsable": 7,
+   "observacion": ""
+  },
+  {
+   "id": 104,
+   "id_actividad": 54,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-10-24T18:10:00-05:00",
+   "id_responsable": 2,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 105,
+   "id_actividad": 54,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-10-26T10:25:00-05:00",
+   "id_responsable": 7,
+   "observacion": ""
+  },
+  {
+   "id": 106,
+   "id_actividad": 55,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-10-27T18:10:00-05:00",
+   "id_responsable": 2,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 107,
+   "id_actividad": 55,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-10-29T10:25:00-05:00",
+   "id_responsable": 7,
+   "observacion": ""
+  },
+  {
+   "id": 108,
+   "id_actividad": 56,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-10-30T18:10:00-05:00",
+   "id_responsable": 2,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 109,
+   "id_actividad": 56,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-11-01T10:25:00-05:00",
+   "id_responsable": 7,
+   "observacion": ""
+  },
+  {
+   "id": 110,
+   "id_actividad": 57,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-11-02T18:10:00-05:00",
+   "id_responsable": 2,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 111,
+   "id_actividad": 57,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-11-04T10:25:00-05:00",
+   "id_responsable": 7,
+   "observacion": ""
+  },
+  {
+   "id": 112,
+   "id_actividad": 58,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-11-05T18:10:00-05:00",
+   "id_responsable": 2,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 113,
+   "id_actividad": 58,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-11-07T10:25:00-05:00",
+   "id_responsable": 7,
+   "observacion": ""
+  },
+  {
+   "id": 114,
+   "id_actividad": 59,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-11-08T18:10:00-05:00",
+   "id_responsable": 2,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 115,
+   "id_actividad": 59,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-11-10T10:25:00-05:00",
+   "id_responsable": 7,
+   "observacion": ""
+  },
+  {
+   "id": 116,
+   "id_actividad": 60,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-11-11T18:10:00-05:00",
+   "id_responsable": 2,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 117,
+   "id_actividad": 61,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-11-14T18:10:00-05:00",
+   "id_responsable": 2,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 118,
+   "id_actividad": 62,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-08-10T18:10:00-05:00",
+   "id_responsable": 3,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 119,
+   "id_actividad": 62,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-08-12T10:25:00-05:00",
+   "id_responsable": 8,
+   "observacion": ""
+  },
+  {
+   "id": 120,
+   "id_actividad": 63,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-08-13T18:10:00-05:00",
+   "id_responsable": 3,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 121,
+   "id_actividad": 63,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-08-15T10:25:00-05:00",
+   "id_responsable": 8,
+   "observacion": ""
+  },
+  {
+   "id": 122,
+   "id_actividad": 64,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-08-16T18:10:00-05:00",
+   "id_responsable": 3,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 123,
+   "id_actividad": 64,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-08-18T10:25:00-05:00",
+   "id_responsable": 8,
+   "observacion": ""
+  },
+  {
+   "id": 124,
+   "id_actividad": 65,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-08-19T18:10:00-05:00",
+   "id_responsable": 3,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 125,
+   "id_actividad": 65,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-08-21T10:25:00-05:00",
+   "id_responsable": 8,
+   "observacion": ""
+  },
+  {
+   "id": 126,
+   "id_actividad": 66,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-08-22T18:10:00-05:00",
+   "id_responsable": 3,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 127,
+   "id_actividad": 66,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-08-24T10:25:00-05:00",
+   "id_responsable": 8,
+   "observacion": ""
+  },
+  {
+   "id": 128,
+   "id_actividad": 67,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-08-25T18:10:00-05:00",
+   "id_responsable": 3,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 129,
+   "id_actividad": 67,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-08-27T10:25:00-05:00",
+   "id_responsable": 8,
+   "observacion": ""
+  },
+  {
+   "id": 130,
+   "id_actividad": 68,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-08-28T18:10:00-05:00",
+   "id_responsable": 3,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 131,
+   "id_actividad": 68,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-08-30T10:25:00-05:00",
+   "id_responsable": 8,
+   "observacion": ""
+  },
+  {
+   "id": 132,
+   "id_actividad": 69,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-08-31T18:10:00-05:00",
+   "id_responsable": 3,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 133,
+   "id_actividad": 69,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-09-02T10:25:00-05:00",
+   "id_responsable": 8,
+   "observacion": ""
+  },
+  {
+   "id": 134,
+   "id_actividad": 70,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-09-03T18:10:00-05:00",
+   "id_responsable": 3,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 135,
+   "id_actividad": 70,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-09-05T10:25:00-05:00",
+   "id_responsable": 8,
+   "observacion": ""
+  },
+  {
+   "id": 136,
+   "id_actividad": 71,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-09-06T18:10:00-05:00",
+   "id_responsable": 3,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 137,
+   "id_actividad": 71,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-09-08T10:25:00-05:00",
+   "id_responsable": 8,
+   "observacion": ""
+  },
+  {
+   "id": 138,
+   "id_actividad": 72,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-09-09T18:10:00-05:00",
+   "id_responsable": 3,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 139,
+   "id_actividad": 72,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-09-11T10:25:00-05:00",
+   "id_responsable": 8,
+   "observacion": ""
+  },
+  {
+   "id": 140,
+   "id_actividad": 73,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-09-12T18:10:00-05:00",
+   "id_responsable": 3,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 141,
+   "id_actividad": 73,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-09-14T10:25:00-05:00",
+   "id_responsable": 8,
+   "observacion": ""
+  },
+  {
+   "id": 142,
+   "id_actividad": 74,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-09-15T18:10:00-05:00",
+   "id_responsable": 3,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 143,
+   "id_actividad": 74,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-09-17T10:25:00-05:00",
+   "id_responsable": 8,
+   "observacion": ""
+  },
+  {
+   "id": 144,
+   "id_actividad": 75,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-09-18T18:10:00-05:00",
+   "id_responsable": 3,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 145,
+   "id_actividad": 75,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-09-20T10:25:00-05:00",
+   "id_responsable": 8,
+   "observacion": ""
+  },
+  {
+   "id": 146,
+   "id_actividad": 76,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-09-21T18:10:00-05:00",
+   "id_responsable": 3,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 147,
+   "id_actividad": 76,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Rechazada",
+   "fecha_hora": "2026-09-23T10:25:00-05:00",
+   "id_responsable": 8,
+   "observacion": "La descripción no detalla el trabajo realizado. Especifica las tareas y adjunta evidencia."
+  },
+  {
+   "id": 148,
+   "id_actividad": 77,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-09-24T18:10:00-05:00",
+   "id_responsable": 3,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 149,
+   "id_actividad": 77,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Rechazada",
+   "fecha_hora": "2026-09-26T10:25:00-05:00",
+   "id_responsable": 8,
+   "observacion": "La descripción no detalla el trabajo realizado. Especifica las tareas y adjunta evidencia."
+  },
+  {
+   "id": 150,
+   "id_actividad": 78,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-09-27T18:10:00-05:00",
+   "id_responsable": 3,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 151,
+   "id_actividad": 79,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-09-30T18:10:00-05:00",
+   "id_responsable": 3,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 152,
+   "id_actividad": 80,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-10-03T18:10:00-05:00",
+   "id_responsable": 3,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 153,
+   "id_actividad": 81,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-10-06T18:10:00-05:00",
+   "id_responsable": 3,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 154,
+   "id_actividad": 82,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-08-10T18:10:00-05:00",
+   "id_responsable": 4,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 155,
+   "id_actividad": 82,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-08-12T10:25:00-05:00",
+   "id_responsable": 8,
+   "observacion": ""
+  },
+  {
+   "id": 156,
+   "id_actividad": 83,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-08-13T18:10:00-05:00",
+   "id_responsable": 4,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 157,
+   "id_actividad": 83,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-08-15T10:25:00-05:00",
+   "id_responsable": 8,
+   "observacion": ""
+  },
+  {
+   "id": 158,
+   "id_actividad": 84,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-08-16T18:10:00-05:00",
+   "id_responsable": 4,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 159,
+   "id_actividad": 84,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-08-18T10:25:00-05:00",
+   "id_responsable": 8,
+   "observacion": ""
+  },
+  {
+   "id": 160,
+   "id_actividad": 85,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-08-19T18:10:00-05:00",
+   "id_responsable": 4,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 161,
+   "id_actividad": 85,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-08-21T10:25:00-05:00",
+   "id_responsable": 8,
+   "observacion": ""
+  },
+  {
+   "id": 162,
+   "id_actividad": 86,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-08-22T18:10:00-05:00",
+   "id_responsable": 4,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 163,
+   "id_actividad": 86,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-08-24T10:25:00-05:00",
+   "id_responsable": 8,
+   "observacion": ""
+  },
+  {
+   "id": 164,
+   "id_actividad": 87,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-08-25T18:10:00-05:00",
+   "id_responsable": 4,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 165,
+   "id_actividad": 87,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-08-27T10:25:00-05:00",
+   "id_responsable": 8,
+   "observacion": ""
+  },
+  {
+   "id": 166,
+   "id_actividad": 88,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-08-28T18:10:00-05:00",
+   "id_responsable": 4,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 167,
+   "id_actividad": 88,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-08-30T10:25:00-05:00",
+   "id_responsable": 8,
+   "observacion": ""
+  },
+  {
+   "id": 168,
+   "id_actividad": 89,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-08-31T18:10:00-05:00",
+   "id_responsable": 4,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 169,
+   "id_actividad": 89,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-09-02T10:25:00-05:00",
+   "id_responsable": 8,
+   "observacion": ""
+  },
+  {
+   "id": 170,
+   "id_actividad": 90,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-09-03T18:10:00-05:00",
+   "id_responsable": 4,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 171,
+   "id_actividad": 90,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-09-05T10:25:00-05:00",
+   "id_responsable": 8,
+   "observacion": ""
+  },
+  {
+   "id": 172,
+   "id_actividad": 91,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-09-06T18:10:00-05:00",
+   "id_responsable": 4,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 173,
+   "id_actividad": 91,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-09-08T10:25:00-05:00",
+   "id_responsable": 8,
+   "observacion": ""
+  },
+  {
+   "id": 174,
+   "id_actividad": 92,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-09-09T18:10:00-05:00",
+   "id_responsable": 4,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 175,
+   "id_actividad": 92,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-09-11T10:25:00-05:00",
+   "id_responsable": 8,
+   "observacion": ""
+  },
+  {
+   "id": 176,
+   "id_actividad": 93,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-09-12T18:10:00-05:00",
+   "id_responsable": 4,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 177,
+   "id_actividad": 93,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-09-14T10:25:00-05:00",
+   "id_responsable": 8,
+   "observacion": ""
+  },
+  {
+   "id": 178,
+   "id_actividad": 94,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-09-15T18:10:00-05:00",
+   "id_responsable": 4,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 179,
+   "id_actividad": 94,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-09-17T10:25:00-05:00",
+   "id_responsable": 8,
+   "observacion": ""
+  },
+  {
+   "id": 180,
+   "id_actividad": 95,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-09-18T18:10:00-05:00",
+   "id_responsable": 4,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 181,
+   "id_actividad": 95,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-09-20T10:25:00-05:00",
+   "id_responsable": 8,
+   "observacion": ""
+  },
+  {
+   "id": 182,
+   "id_actividad": 96,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-09-21T18:10:00-05:00",
+   "id_responsable": 4,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 183,
+   "id_actividad": 96,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-09-23T10:25:00-05:00",
+   "id_responsable": 8,
+   "observacion": ""
+  },
+  {
+   "id": 184,
+   "id_actividad": 97,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-09-24T18:10:00-05:00",
+   "id_responsable": 4,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 185,
+   "id_actividad": 97,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-09-26T10:25:00-05:00",
+   "id_responsable": 8,
+   "observacion": ""
+  },
+  {
+   "id": 186,
+   "id_actividad": 98,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-09-27T18:10:00-05:00",
+   "id_responsable": 4,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 187,
+   "id_actividad": 98,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-09-29T10:25:00-05:00",
+   "id_responsable": 8,
+   "observacion": ""
+  },
+  {
+   "id": 188,
+   "id_actividad": 99,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-09-30T18:10:00-05:00",
+   "id_responsable": 4,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 189,
+   "id_actividad": 99,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-10-02T10:25:00-05:00",
+   "id_responsable": 8,
+   "observacion": ""
+  },
+  {
+   "id": 190,
+   "id_actividad": 100,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-10-03T18:10:00-05:00",
+   "id_responsable": 4,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 191,
+   "id_actividad": 100,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-10-05T10:25:00-05:00",
+   "id_responsable": 8,
+   "observacion": ""
+  },
+  {
+   "id": 192,
+   "id_actividad": 101,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-10-06T18:10:00-05:00",
+   "id_responsable": 4,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 193,
+   "id_actividad": 101,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-10-08T10:25:00-05:00",
+   "id_responsable": 8,
+   "observacion": ""
+  },
+  {
+   "id": 194,
+   "id_actividad": 102,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-10-09T18:10:00-05:00",
+   "id_responsable": 4,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 195,
+   "id_actividad": 102,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-10-11T10:25:00-05:00",
+   "id_responsable": 8,
+   "observacion": ""
+  },
+  {
+   "id": 196,
+   "id_actividad": 103,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-10-12T18:10:00-05:00",
+   "id_responsable": 4,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 197,
+   "id_actividad": 103,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-10-14T10:25:00-05:00",
+   "id_responsable": 8,
+   "observacion": ""
+  },
+  {
+   "id": 198,
+   "id_actividad": 104,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-10-15T18:10:00-05:00",
+   "id_responsable": 4,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 199,
+   "id_actividad": 104,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-10-17T10:25:00-05:00",
+   "id_responsable": 8,
+   "observacion": ""
+  },
+  {
+   "id": 200,
+   "id_actividad": 105,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-10-18T18:10:00-05:00",
+   "id_responsable": 4,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 201,
+   "id_actividad": 105,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-10-20T10:25:00-05:00",
+   "id_responsable": 8,
+   "observacion": ""
+  },
+  {
+   "id": 202,
+   "id_actividad": 106,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-10-21T18:10:00-05:00",
+   "id_responsable": 4,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 203,
+   "id_actividad": 106,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-10-23T10:25:00-05:00",
+   "id_responsable": 8,
+   "observacion": ""
+  },
+  {
+   "id": 204,
+   "id_actividad": 107,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-10-24T18:10:00-05:00",
+   "id_responsable": 4,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 205,
+   "id_actividad": 107,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-10-26T10:25:00-05:00",
+   "id_responsable": 8,
+   "observacion": ""
+  },
+  {
+   "id": 206,
+   "id_actividad": 108,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-10-27T18:10:00-05:00",
+   "id_responsable": 4,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 207,
+   "id_actividad": 108,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-10-29T10:25:00-05:00",
+   "id_responsable": 8,
+   "observacion": ""
+  },
+  {
+   "id": 208,
+   "id_actividad": 109,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-10-30T18:10:00-05:00",
+   "id_responsable": 4,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 209,
+   "id_actividad": 109,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-11-01T10:25:00-05:00",
+   "id_responsable": 8,
+   "observacion": ""
+  },
+  {
+   "id": 210,
+   "id_actividad": 110,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-11-02T18:10:00-05:00",
+   "id_responsable": 4,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 211,
+   "id_actividad": 110,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-11-04T10:25:00-05:00",
+   "id_responsable": 8,
+   "observacion": ""
+  },
+  {
+   "id": 212,
+   "id_actividad": 111,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-11-05T18:10:00-05:00",
+   "id_responsable": 4,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 213,
+   "id_actividad": 111,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-11-07T10:25:00-05:00",
+   "id_responsable": 8,
+   "observacion": ""
+  },
+  {
+   "id": 214,
+   "id_actividad": 112,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-11-08T18:10:00-05:00",
+   "id_responsable": 4,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 215,
+   "id_actividad": 112,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-11-10T10:25:00-05:00",
+   "id_responsable": 8,
+   "observacion": ""
+  },
+  {
+   "id": 216,
+   "id_actividad": 113,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-11-11T18:10:00-05:00",
+   "id_responsable": 4,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 217,
+   "id_actividad": 113,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-11-13T10:25:00-05:00",
+   "id_responsable": 8,
+   "observacion": ""
+  },
+  {
+   "id": 218,
+   "id_actividad": 114,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-11-14T18:10:00-05:00",
+   "id_responsable": 4,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 219,
+   "id_actividad": 114,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-11-16T10:25:00-05:00",
+   "id_responsable": 8,
+   "observacion": ""
+  },
+  {
+   "id": 220,
+   "id_actividad": 115,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-11-17T18:10:00-05:00",
+   "id_responsable": 4,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 221,
+   "id_actividad": 115,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-11-19T10:25:00-05:00",
+   "id_responsable": 8,
+   "observacion": ""
+  },
+  {
+   "id": 222,
+   "id_actividad": 116,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-11-20T18:10:00-05:00",
+   "id_responsable": 4,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 223,
+   "id_actividad": 116,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-11-22T10:25:00-05:00",
+   "id_responsable": 8,
+   "observacion": ""
+  },
+  {
+   "id": 224,
+   "id_actividad": 117,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-11-23T18:10:00-05:00",
+   "id_responsable": 4,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 225,
+   "id_actividad": 117,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-11-25T10:25:00-05:00",
+   "id_responsable": 8,
+   "observacion": ""
+  },
+  {
+   "id": 226,
+   "id_actividad": 118,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-11-26T18:10:00-05:00",
+   "id_responsable": 4,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 227,
+   "id_actividad": 118,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-11-28T10:25:00-05:00",
+   "id_responsable": 8,
+   "observacion": ""
+  },
+  {
+   "id": 228,
+   "id_actividad": 119,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-11-29T18:10:00-05:00",
+   "id_responsable": 4,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 229,
+   "id_actividad": 119,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-12-01T10:25:00-05:00",
+   "id_responsable": 8,
+   "observacion": ""
+  },
+  {
+   "id": 230,
+   "id_actividad": 120,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-12-02T18:10:00-05:00",
+   "id_responsable": 4,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 231,
+   "id_actividad": 120,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Rechazada",
+   "fecha_hora": "2026-12-04T10:25:00-05:00",
+   "id_responsable": 8,
+   "observacion": "La descripción no detalla el trabajo realizado. Especifica las tareas y adjunta evidencia."
+  },
+  {
+   "id": 232,
+   "id_actividad": 121,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-12-05T18:10:00-05:00",
+   "id_responsable": 4,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 233,
+   "id_actividad": 122,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-08-10T18:10:00-05:00",
+   "id_responsable": 5,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 234,
+   "id_actividad": 122,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-08-12T10:25:00-05:00",
+   "id_responsable": 7,
+   "observacion": ""
+  },
+  {
+   "id": 235,
+   "id_actividad": 123,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-08-13T18:10:00-05:00",
+   "id_responsable": 5,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 236,
+   "id_actividad": 123,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-08-15T10:25:00-05:00",
+   "id_responsable": 7,
+   "observacion": ""
+  },
+  {
+   "id": 237,
+   "id_actividad": 124,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-08-16T18:10:00-05:00",
+   "id_responsable": 5,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 238,
+   "id_actividad": 124,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-08-18T10:25:00-05:00",
+   "id_responsable": 7,
+   "observacion": ""
+  },
+  {
+   "id": 239,
+   "id_actividad": 125,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-08-19T18:10:00-05:00",
+   "id_responsable": 5,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 240,
+   "id_actividad": 125,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-08-21T10:25:00-05:00",
+   "id_responsable": 7,
+   "observacion": ""
+  },
+  {
+   "id": 241,
+   "id_actividad": 126,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-08-22T18:10:00-05:00",
+   "id_responsable": 5,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 242,
+   "id_actividad": 126,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-08-24T10:25:00-05:00",
+   "id_responsable": 7,
+   "observacion": ""
+  },
+  {
+   "id": 243,
+   "id_actividad": 127,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-08-25T18:10:00-05:00",
+   "id_responsable": 5,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 244,
+   "id_actividad": 127,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-08-27T10:25:00-05:00",
+   "id_responsable": 7,
+   "observacion": ""
+  },
+  {
+   "id": 245,
+   "id_actividad": 128,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-08-28T18:10:00-05:00",
+   "id_responsable": 5,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 246,
+   "id_actividad": 128,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Rechazada",
+   "fecha_hora": "2026-08-30T10:25:00-05:00",
+   "id_responsable": 7,
+   "observacion": "La descripción no detalla el trabajo realizado. Especifica las tareas y adjunta evidencia."
+  },
+  {
+   "id": 247,
+   "id_actividad": 129,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-08-31T18:10:00-05:00",
+   "id_responsable": 5,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 248,
+   "id_actividad": 130,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-09-03T18:10:00-05:00",
+   "id_responsable": 5,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 249,
+   "id_actividad": 131,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-08-10T18:10:00-05:00",
+   "id_responsable": 6,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 250,
+   "id_actividad": 131,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-08-12T10:25:00-05:00",
+   "id_responsable": 8,
+   "observacion": ""
+  },
+  {
+   "id": 251,
+   "id_actividad": 132,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-08-13T18:10:00-05:00",
+   "id_responsable": 6,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 252,
+   "id_actividad": 132,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-08-15T10:25:00-05:00",
+   "id_responsable": 8,
+   "observacion": ""
+  },
+  {
+   "id": 253,
+   "id_actividad": 133,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-08-16T18:10:00-05:00",
+   "id_responsable": 6,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 254,
+   "id_actividad": 133,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-08-18T10:25:00-05:00",
+   "id_responsable": 8,
+   "observacion": ""
+  },
+  {
+   "id": 255,
+   "id_actividad": 134,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-08-19T18:10:00-05:00",
+   "id_responsable": 6,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 256,
+   "id_actividad": 134,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-08-21T10:25:00-05:00",
+   "id_responsable": 8,
+   "observacion": ""
+  },
+  {
+   "id": 257,
+   "id_actividad": 135,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-08-22T18:10:00-05:00",
+   "id_responsable": 6,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 258,
+   "id_actividad": 135,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-08-24T10:25:00-05:00",
+   "id_responsable": 8,
+   "observacion": ""
+  },
+  {
+   "id": 259,
+   "id_actividad": 136,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-08-25T18:10:00-05:00",
+   "id_responsable": 6,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 260,
+   "id_actividad": 136,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-08-27T10:25:00-05:00",
+   "id_responsable": 8,
+   "observacion": ""
+  },
+  {
+   "id": 261,
+   "id_actividad": 137,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-08-28T18:10:00-05:00",
+   "id_responsable": 6,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 262,
+   "id_actividad": 137,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-08-30T10:25:00-05:00",
+   "id_responsable": 8,
+   "observacion": ""
+  },
+  {
+   "id": 263,
+   "id_actividad": 138,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-08-31T18:10:00-05:00",
+   "id_responsable": 6,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 264,
+   "id_actividad": 138,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-09-02T10:25:00-05:00",
+   "id_responsable": 8,
+   "observacion": ""
+  },
+  {
+   "id": 265,
+   "id_actividad": 139,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-09-03T18:10:00-05:00",
+   "id_responsable": 6,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 266,
+   "id_actividad": 139,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-09-05T10:25:00-05:00",
+   "id_responsable": 8,
+   "observacion": ""
+  },
+  {
+   "id": 267,
+   "id_actividad": 140,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-09-06T18:10:00-05:00",
+   "id_responsable": 6,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 268,
+   "id_actividad": 140,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-09-08T10:25:00-05:00",
+   "id_responsable": 8,
+   "observacion": ""
+  },
+  {
+   "id": 269,
+   "id_actividad": 141,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-09-09T18:10:00-05:00",
+   "id_responsable": 6,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 270,
+   "id_actividad": 141,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-09-11T10:25:00-05:00",
+   "id_responsable": 8,
+   "observacion": ""
+  },
+  {
+   "id": 271,
+   "id_actividad": 142,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-09-12T18:10:00-05:00",
+   "id_responsable": 6,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 272,
+   "id_actividad": 142,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-09-14T10:25:00-05:00",
+   "id_responsable": 8,
+   "observacion": ""
+  },
+  {
+   "id": 273,
+   "id_actividad": 143,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-09-15T18:10:00-05:00",
+   "id_responsable": 6,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 274,
+   "id_actividad": 143,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-09-17T10:25:00-05:00",
+   "id_responsable": 8,
+   "observacion": ""
+  },
+  {
+   "id": 275,
+   "id_actividad": 144,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-09-18T18:10:00-05:00",
+   "id_responsable": 6,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 276,
+   "id_actividad": 144,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-09-20T10:25:00-05:00",
+   "id_responsable": 8,
+   "observacion": ""
+  },
+  {
+   "id": 277,
+   "id_actividad": 145,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-09-21T18:10:00-05:00",
+   "id_responsable": 6,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 278,
+   "id_actividad": 145,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-09-23T10:25:00-05:00",
+   "id_responsable": 8,
+   "observacion": ""
+  },
+  {
+   "id": 279,
+   "id_actividad": 146,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-09-24T18:10:00-05:00",
+   "id_responsable": 6,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 280,
+   "id_actividad": 146,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-09-26T10:25:00-05:00",
+   "id_responsable": 8,
+   "observacion": ""
+  },
+  {
+   "id": 281,
+   "id_actividad": 147,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-09-27T18:10:00-05:00",
+   "id_responsable": 6,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 282,
+   "id_actividad": 147,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-09-29T10:25:00-05:00",
+   "id_responsable": 8,
+   "observacion": ""
+  },
+  {
+   "id": 283,
+   "id_actividad": 148,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-09-30T18:10:00-05:00",
+   "id_responsable": 6,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 284,
+   "id_actividad": 148,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-10-02T10:25:00-05:00",
+   "id_responsable": 8,
+   "observacion": ""
+  },
+  {
+   "id": 285,
+   "id_actividad": 149,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-10-03T18:10:00-05:00",
+   "id_responsable": 6,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 286,
+   "id_actividad": 149,
+   "estado_anterior": "Pendiente de validación",
+   "estado_nuevo": "Aprobada",
+   "fecha_hora": "2026-10-05T10:25:00-05:00",
+   "id_responsable": 8,
+   "observacion": ""
+  },
+  {
+   "id": 287,
+   "id_actividad": 150,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-10-06T18:10:00-05:00",
+   "id_responsable": 6,
+   "observacion": "Registro de la actividad"
+  },
+  {
+   "id": 288,
+   "id_actividad": 151,
+   "estado_anterior": "—",
+   "estado_nuevo": "Pendiente de validación",
+   "fecha_hora": "2026-10-09T18:10:00-05:00",
+   "id_responsable": 6,
+   "observacion": "Registro de la actividad"
+  }
+ ],
+ "Parametro": [
+  {
+   "clave": "horas_minimas",
+   "valor": "300"
+  },
+  {
+   "clave": "max_horas_dia",
+   "valor": "8"
+  },
+  {
+   "clave": "tipos_evidencia",
+   "valor": "pdf,jpg,jpeg,png,docx,xlsx"
+  },
+  {
+   "clave": "tamano_max_mb",
+   "valor": "5"
+  }
+ ]
+}
